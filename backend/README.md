@@ -38,11 +38,18 @@ backend/
 
 ## 1. Supabase 에 테이블 만들기 (처음 한 번)
 
+팀 프로젝트: 조직 `KingoZeta`, 프로젝트 `kingozeta`, 지역 Seoul (2026-11-29 생성). 'Grant API access to new tables automatically' 는 끄고, 'Enable RLS on new tables automatically' 는 켜고 만들었다.
+
 1. supabase.com → 팀 프로젝트 열기
 2. 왼쪽 **SQL Editor** → New query
-3. `db/schema_courses.sql` 내용을 붙여 넣고 **Run**
-4. 새 query 에 `db/seed_courses_2026.sql` 내용을 붙여 넣고 **Run** → `courses` 에 76행
+3. `db/schema_courses.sql` 내용을 붙여 넣고 **Run** → 테이블 3개 + RLS(누구나 읽기) + 읽기 권한(GRANT select)
+4. 새 query 에 `db/courses_2026_upsert.sql` 내용을 붙여 넣고 **Run** → `courses` 에 로드맵 76행 (학수번호·학점·개요 73행)
 5. 왼쪽 **Table Editor** → `courses` 에서 확인
+
+- `courses_2026_upsert.sql` 은 `roadmap_2026_with_homepage.csv` 에서 만든다: `cd backend/crawler && python to_sql.py ../db/roadmap_2026_with_homepage.csv --catalog ../db/homepage_courses_all.json > ../db/courses_2026_upsert.sql`
+- 여러 번 실행해도 안전하다 (같은 과목은 덮어씀). `seed_courses_2026.sql` 은 학수번호 없는 예전 시드라 따로 넣지 않아도 된다.
+- 웹 API(anon/authenticated)는 **읽기만** 가능하다. 데이터 추가·수정은 대시보드 SQL Editor 에서 한다.
+- DB 비밀번호와 `service_role` 키는 깃·카톡·노션에 올리지 않는다. 프론트엔드에는 `anon` 키만 `.env` 로 쓴다.
 
 > 무료 프로젝트는 일주일 동안 사용이 거의 없으면 자동으로 일시정지된다. 통합·발표 전에 대시보드에서 켜져 있는지 확인할 것.
 

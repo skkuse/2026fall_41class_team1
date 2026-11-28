@@ -33,6 +33,10 @@ create table if not exists public.courses (
 -- 예전 버전으로 이미 테이블을 만든 경우에도 새 칸이 생기도록
 alter table public.courses add column if not exists name_en   text;
 alter table public.courses add column if not exists gls_years text;
+-- 학과 홈페이지 교육과정에서 가져온 값 (2026-11-29 추가)
+alter table public.courses add column if not exists description        text;  -- 교과목 개요 (2~3줄)
+alter table public.courses add column if not exists description_source text;  -- 개요를 가져온 페이지 주소
+alter table public.courses add column if not exists homepage_offered   text;  -- 홈페이지 '개설여부' 값 그대로 (Yes/No). 어느 학기 기준인지 미확인이라 offered_status 에는 반영하지 않음
 
 -- 2) 선수과목 (과목 A 를 들으려면 과목 B 가 먼저 필요)
 create table if not exists public.course_prerequisites (
@@ -63,3 +67,9 @@ drop policy if exists "prereqs are public" on public.course_prerequisites;
 create policy "prereqs are public" on public.course_prerequisites for select using (true);
 drop policy if exists "tags are public" on public.course_tags;
 create policy "tags are public" on public.course_tags for select using (true);
+
+-- 5) API 권한: 읽기(select)만 준다. 추가·수정·삭제 권한은 주지 않는다.
+--    (프로젝트를 만들 때 'Grant API access to new tables automatically' 를 끄고 만들었으므로 직접 준다)
+--    anon = 로그인 안 한 사용자, authenticated = 로그인한 사용자. 행 단위 허용 여부는 위의 RLS 규칙이 정한다.
+grant usage on schema public to anon, authenticated;
+grant select on public.courses, public.course_prerequisites, public.course_tags to anon, authenticated;
