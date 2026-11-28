@@ -4,7 +4,7 @@
 *.pem
 *_storage_state.json
 
-# 수집 결과 (GLS 화면 원본에 개인정보가 섞일 수 있음). gls/, homepage/ 아래 폴더 포함
+# 수집 결과 (원본은 공유하지 않는다). gls/, homepage/ 아래 폴더 포함
 backend/crawler/raw*/
 backend/crawler/out*/
 backend/crawler/**/raw*/

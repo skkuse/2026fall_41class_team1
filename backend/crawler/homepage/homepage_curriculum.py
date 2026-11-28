@@ -20,9 +20,9 @@
     python homepage_curriculum.py --show       # 브라우저 창을 보면서 실행 (구조가 이상할 때 확인용)
 
 결과
-    out/homepage_courses.csv / .json   공홈 표의 모든 과목 + 개요 (JSON 은 AI팀 프롬프트 입력용, 내용은 같음)
-    out/homepage_merged.csv / .json    로드맵 76과목(seed)에 공홈 학수번호·개설여부·개요를 이름으로 맞춘 결과
-    out/homepage_report.txt    맞춘 개수, 못 맞춘 로드맵 과목, 학수번호가 GLS 결과와 다른 과목
+    out/homepage_courses.csv / .json   홈페이지 표의 모든 과목 + 개요 (JSON 은 AI팀 프롬프트 입력용, 내용은 같음)
+    out/roadmap_with_homepage.csv / .json    로드맵 76과목(seed)에 홈페이지 학수번호·개설여부·개요를 이름으로 맞춘 결과
+    out/homepage_report.txt    맞춘 개수, 못 맞춘 로드맵 과목, seed 학수번호와 다른 과목
 """
 from __future__ import annotations
 
@@ -41,11 +41,12 @@ URL = "https://cse.skku.edu/cse/dept_curriculum.do"        # 학사과정 - 교�
 GRAD_URL = "https://cse.skku.edu/cse/grad_curriculum.do"   # 대학원과정 - 교육과정 (학석공통 과목)
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))   # backend/crawler/course_names.py
-from course_names import name_key  # noqa: E402  GLS 수집과 같은 과목명 비교 규칙(네트웍=네트워크, SW=소프트웨어 등)
+from course_names import name_key  # noqa: E402  과목명 비교 규칙(네트웍=네트워크, SW=소프트웨어 등)
+from privacy import privacy_check  # noqa: E402  개인정보 검사 (GLS 수집과 공용)
 OUT_DIR = HERE / "out"
 SEED = HERE.parents[1] / "db" / "seed_courses_2026.csv"
 
-# 공홈 표의 머리글 → 저장할 칸 이름
+# 홈페이지 표의 머리글 → 저장할 칸 이름
 HEADER_MAP = {
     "학수번호": "course_code",
     "교과목명": "name",
@@ -59,7 +60,7 @@ HEADER_MAP = {
     "개설여부": "offered",
 }
 COURSE_COLUMNS = ["program"] + list(HEADER_MAP.values()) + ["description", "source_url", "collected_at"]
-PAGE_SIZE = 30          # 공홈은 한 쪽에 30과목씩 보여 준다 (주소의 pager.offset=0, 30, 60 …)
+PAGE_SIZE = 30          # 홈페이지는 한 쪽에 30과목씩 보여 준다 (주소의 pager.offset=0, 30, 60 …)
 MAX_PAGES = 20
 CODE_RE = re.compile(r"^[A-Z]{2,4}\d{4}[A-Z]?$")
 
@@ -80,15 +81,8 @@ EXTRACT_JS = r"""
 }
 """
 
-PRIVACY_PATTERNS = {
-    "이메일": re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+"),
-    "전화번호": re.compile(r"\b0\d{1,2}-\d{3,4}-\d{4}\b"),
-    "학번(10자리)": re.compile(r"\b20\d{8}\b"),
-}
-
-
 def page_url(base: str, offset: int) -> str:
-    """공홈 쪽 넘김 주소. 예) ...dept_curriculum.do?pager.offset=30&lang=All"""
+    """홈페이지 쪽 넘김 주소. 예) ...dept_curriculum.do?pager.offset=30&lang=All"""
     if "cse.skku.edu" not in base:            # 테스트용 주소는 그대로
         return base if offset == 0 else f"{base}?pager.offset={offset}"
     return f"{base.split('?')[0].split('#')[0]}?pager.offset={offset}&lang=All"
@@ -145,16 +139,6 @@ def expand_missing(page, courses, pause: float):
     return courses
 
 
-def privacy_check(rows) -> list[str]:
-    hits = []
-    for r in rows:
-        for col, v in r.items():
-            for label, pat in PRIVACY_PATTERNS.items():
-                if v and pat.search(str(v)):
-                    hits.append(f"{r.get('course_code', '')} {r.get('name', '')} [{col}] {label} 모양 발견")
-    return hits
-
-
 def write_csv(path: Path, rows, columns):
     with path.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore")
@@ -169,7 +153,7 @@ def write_json(path: Path, rows, columns):
 
 
 def merge_with_seed(courses):
-    """로드맵 76과목에 공홈 값을 과목명으로 맞춘다. 학수번호는 seed 에 이미 있으면 덮지 않는다."""
+    """로드맵 76과목에 홈페이지 값을 과목명으로 맞춘다. 학수번호는 seed 에 이미 있으면 덮지 않는다."""
     by_key = {}
     for c in courses:
         by_key.setdefault(name_key(c["name"]), []).append(c)
@@ -194,7 +178,7 @@ def merge_with_seed(courses):
             row["description"] = h["description"]
             row["description_source"] = h["source_url"] if h["description"] else ""
             if row.get("course_code") and row["course_code"] not in row["homepage_course_code"]:
-                code_diff.append(f"{s['name']}: seed/GLS {row['course_code']} vs 공홈 {row['homepage_course_code']}")
+                code_diff.append(f"{s['name']}: seed {row['course_code']} vs 홈페이지 {row['homepage_course_code']}")
             if not row.get("course_code") and (len(hits) == 1 or same):
                 row["course_code"] = h["course_code"]
         else:
@@ -258,26 +242,26 @@ def main() -> int:
     write_csv(OUT_DIR / "homepage_courses.csv", courses, COURSE_COLUMNS)
     write_json(OUT_DIR / "homepage_courses.json", courses, COURSE_COLUMNS)
     merged, cols, unmatched, code_diff = merge_with_seed(courses)
-    write_csv(OUT_DIR / "homepage_merged.csv", merged, cols)
-    write_json(OUT_DIR / "homepage_merged.json", merged, cols)
+    write_csv(OUT_DIR / "roadmap_with_homepage.csv", merged, cols)
+    write_json(OUT_DIR / "roadmap_with_homepage.json", merged, cols)
 
     with_desc = sum(1 for c in courses if c["description"])
     matched = len(merged) - len(unmatched)
     lines = [
         f"수집 시각: {collected_at}",
-        f"공홈 과목 수: {len(courses)} (학사 {sum(1 for c in courses if c['program'] == '학사')}, 대학원 {sum(1 for c in courses if c['program'] == '대학원')}; 개요 있음 {with_desc}, 개설 Yes {sum(1 for c in courses if c['offered'].lower() == 'yes')})",
-        f"로드맵 {len(merged)}과목 중 공홈과 이름이 맞은 과목: {matched}",
-        f"학수번호가 있는 로드맵 과목(seed·GLS 값 포함): {sum(1 for m in merged if m.get('course_code'))}",
+        f"홈페이지 과목 수: {len(courses)} (학사 {sum(1 for c in courses if c['program'] == '학사')}, 대학원 {sum(1 for c in courses if c['program'] == '대학원')}; 개요 있음 {with_desc}, 개설 Yes {sum(1 for c in courses if c['offered'].lower() == 'yes')})",
+        f"로드맵 {len(merged)}과목 중 홈페이지와 이름이 맞은 과목: {matched}",
+        f"학수번호가 채워진 로드맵 과목: {sum(1 for m in merged if m.get('course_code'))}",
         "",
-        "[공홈에서 못 찾은 로드맵 과목]",
+        "[홈페이지에서 못 찾은 로드맵 과목]",
         *(unmatched or ["(없음)"]),
         "",
-        "[seed/GLS 학수번호와 공홈 학수번호가 다른 과목]",
+        "[seed 에 이미 있던 학수번호와 홈페이지 학수번호가 다른 과목 (seed 에 학수번호가 있을 때만 비교)]",
         *(code_diff or ["(없음)"]),
     ]
     (OUT_DIR / "homepage_report.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines[:4]))
-    print(f"저장: {OUT_DIR}/ homepage_courses.csv·json, homepage_merged.csv·json, homepage_report.txt")
+    print(f"저장: {OUT_DIR}/ homepage_courses.csv·json, roadmap_with_homepage.csv·json, homepage_report.txt")
     return 0
 
 
