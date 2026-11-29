@@ -46,6 +46,9 @@ create table if not exists public.course_prerequisites (
   primary key (course_id, prereq_course_id),
   check (course_id <> prereq_course_id)
 );
+alter table public.course_prerequisites add column if not exists label text;  -- 계획서 칸 이름 그대로: 선이수과목 / 선이수과목(권장) (2026-11-29 추가)
+alter table public.course_prerequisites add column if not exists listed_sections smallint;  -- 이 선수과목을 적은 분반 수
+alter table public.course_prerequisites add column if not exists read_sections smallint;    -- 그 과목에서 읽은 계획서(분반) 수
 
 -- 3) 추천 점수용 과목 태그 (분야·직무·세부 분야). 값 목록은 팀에서 확정 후 채운다.
 create table if not exists public.course_tags (
