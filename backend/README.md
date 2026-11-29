@@ -1,21 +1,27 @@
 # 교과목 DB + 교육과정 수집 도구
 
-담당: 김규성 (백엔드). KingoZeta 교과 추천에 쓰는 교과목 DB 를 Supabase 에 만들고, 학과 홈페이지(cse.skku.edu) 교육과정에서 학수번호·개설 여부·교과목 개요를 채운다. 로그인이 필요한 교내 시스템(GLS)은 자동·주기 수집하지 않는다(디자인 명세서 9.4). GLS 교육과정 표는 필요할 때 사람이 직접 로그인해서 한 번 읽는 도구(`gls/`)만 둔다.
-`db/schema_courses.sql` 은 팀 검토 전 **초안**이다.
+담당: 김규성 (백엔드) · 기준: 2026-11-29 · 브랜치 `kyusung/crawler` (main 아님)
+
+KingoZeta 교과 추천에 쓰는 교과목 DB 를 Supabase 에 만들고, 학과 홈페이지(cse.skku.edu) 교육과정에서 학수번호·학점·개설 여부·교과목 개요를 채운다.
+로그인이 필요한 교내 시스템(GLS)은 자동·주기 수집하지 않는다. GLS 는 필요할 때 사람이 직접 로그인해서 한 번 읽는 도구(`gls/`)만 둔다.
+
+**팀이 쓸 교과목 파일은 `db/roadmap_2026_with_homepage.csv/.json` 하나다** (로드맵 76과목 + 학수번호·학점·개설 여부·개요, 73/76 채움). Supabase 에 넣는 SQL 은 `db/courses_2026_upsert.sql` 이다.
 
 ```
 backend/
 ├─ db/
-│  ├─ schema_courses.sql       # 테이블 만들기 (courses, course_prerequisites, course_tags)
-│  ├─ seed_courses_2026.csv    # 2026 로드맵 76과목 (과목명·구분·학년·학기·분야 태그)
-│  ├─ seed_courses_2026.sql    # 위 CSV 를 넣는 INSERT 문
-│  ├─ courses_2026_gls.csv/.sql   # 로드맵 76과목 + 11/24 GLS 교육과정 학수번호 (56/76)
-│  ├─ roadmap_2026_with_homepage.csv/.json  # 로드맵 76과목 줄에 홈페이지 학수번호·개설 여부·개요를 붙인 것 (73/76)
-│  └─ homepage_courses_all.json        # 홈페이지 교육과정 전체 131과목 + 개요 (AI 프롬프트용)
+│  ├─ schema_courses.sql                 # 테이블 만들기 (courses, course_prerequisites, course_tags) + RLS + 읽기 권한
+│  ├─ courses_2026_upsert.sql            # courses 에 로드맵 76과목 넣기 (학수번호·학점·개요 73과목). 여러 번 실행해도 안전
+│  ├─ roadmap_2026_with_homepage.csv/.json  # ★ 로드맵 76과목 + 홈페이지 학수번호·학점·개설 여부·개요 (73/76)
+│  ├─ homepage_courses_all.json          # 홈페이지 교육과정 전체 131과목 + 개요 (로드맵에 없는 과목 포함)
+│  ├─ prereqs_2026-2_premapping.csv      # 2026-2 수업계획서 선이수과목 원문 (한 줄에 하나, 매칭표 적용 전)
+│  ├─ prereqs_2026-2_premapping_report.txt  # 위 파일의 요약 (계획서 수, 양식별 개수, ABEEK 구분)
+│  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
+│  └─ courses_2026_gls.csv/.sql          # 11/24 GLS 결과 (56/76). 예전 결과, 참고용
 └─ crawler/
    ├─ requirements.txt
    ├─ course_names.py          # 과목명 비교 규칙 (띄어쓰기·괄호 무시, 네트웍=네트워크 등)
-   ├─ to_sql.py                # courses 형식 CSV → Supabase INSERT 문
+   ├─ to_sql.py                # courses 형식 CSV → Supabase INSERT/UPSERT 문 (--catalog 로 학점·개요 채움)
    ├─ privacy.py               # 저장 전 개인정보 검사 (이메일·전화번호·학번 모양) — 공용
    ├─ gls/
    │  ├─ gls_curriculum.py     # GLS 교육과정 표 읽기 (사람이 직접 로그인, 결과 파일만 저장)
@@ -26,15 +32,46 @@ backend/
 
 ## 데이터 출처
 
-| 항목 | 출처 | 상태 |
+### 출처별 정리
+
+| 출처 | 로그인 | 가져온 것 | 도구 | 수집일 · 결과 | 다시 모으는 주기 |
+|---|---|---|---|---|---|
+| 2026 소프트웨어학과 로드맵 이미지 (학과 홈페이지 > 교육 > 학사과정 > 로드맵, 노션 1120 회의록에도 첨부) | 없음 | 과목명, 구분(교양·기초필수·전공코어·전공심화·학석공통 등), 로드맵 학년·학기 | 사람이 옮겨 적음 | 76과목 → `seed_courses_2026.csv` | 로드맵이 바뀔 때 |
+| 노션 "교과목 커버리지"·"SW-MBTI" 페이지 (팀 분류) | — | 분야 태그(`field_main`), 공통·이론(`modifier`) | 사람이 옮겨 적음 | 46과목 분야 태그 + 나머지 공통·이론·빈칸 | 팀 분류가 바뀔 때 |
+| 학과 홈페이지 교육과정 ([학사](https://cse.skku.edu/cse/dept_curriculum.do) · [대학원](https://cse.skku.edu/cse/grad_curriculum.do)) | 없음 | 학수번호, 과목명, 학점, 영역, 학위, 이수학년, 개설여부, 교과목 개요(2~3줄) | `homepage/homepage_curriculum.py` | 2026-11-28 · 131과목 읽음, 로드맵 76과목 중 73과목 연결 | 학기마다 (**주 출처**) |
+| GLS 학사과정·대학원-교육과정 | 직접 로그인 | 학수번호, 교과목명, 배정학점, 영역구분, 이수구분, 이수학년, 과목구분 | `gls/gls_curriculum.py` | 2026-11-29 · 학사 60과목이 홈페이지와 모두 같음, 로드맵 학수번호 65개가 홈페이지 값과 모두 같음 | 교차 확인용, 필요할 때 |
+| GLS 수업계획서 | 직접 로그인 + 직접 클릭 | 학년도/학기, 교과목명(학수번호), 선이수과목, ABEEK 영역구분·인증구분 | `gls/gls_prereqs.py` | 2026-11-29 · 2026-2 계획서 60개(45과목), 선이수과목이 적힌 과목 11개 | 1년에 한 번 (8월쯤, 1·2학기 계획서) |
+| 챌린지스퀘어 (비교과) | 확인 안 함 | — | 아직 없음 | — | 활동이 주 1회 정도 갱신됨 (1128 회의) |
+
+- 교수님 자문은 DB 에 넣지 않는다. 추천 결과를 검증하는 정답 자료로만 쓴다 (1128 전체 회의).
+- `course_tags` 테이블은 만들어만 두었고 비어 있다.
+
+### `courses` 칸별 출처
+
+| 칸 | 출처 | 비고 |
 |---|---|---|
-| 과목명, 구분(기초필수·전공코어·전공심화·실험실습·학석공통 등), 로드맵 학년·학기 | 2026 소프트웨어학과 로드맵 이미지 (노션 1120 회의록) | 시드에 들어 있음 |
-| 분야 태그 A/E/W/C, 공통·이론 | 노션 "교과목 커버리지"·"SW-MBTI" 페이지의 팀 분류 | 시드에 들어 있음 (팀 임시 분류) |
-| 학수번호, 학점, 이수학년, 개설 여부, 교과목 개요 | 학과 홈페이지 학사과정·대학원과정 교육과정 (cse.skku.edu) | `homepage/` 로 수집. 로드맵 76과목 중 73과목 연결 (못 찾음: 교양 2, 컴퓨터공학세미나) |
-| 개설 여부의 기준 학기 | 홈페이지에 설명 없음 | **확인 필요** (`homepage_offered` 는 홈페이지 값 그대로) |
-| 학수번호 (교차 확인) | GLS 학사과정-교육과정 (로그인 필요) | `gls/` 로 필요할 때 수동 실행. 11/24: 56과목, 홈페이지 값과 모두 같음 |
-| 선이수과목 | GLS 수업계획서의 '선이수과목' 칸 (교육과정 표·홈페이지에는 없음) | `gls/gls_prereqs.py` 로 1년에 한 번 수동 수집 |
-| 추천 점수용 태그, 교수님 우선순위 | 교수님 자문 | `course_tags` 테이블만 만들어 둠 |
+| `name`, `category`, `roadmap_year`, `roadmap_term` | 로드맵 이미지 | |
+| `field_main`, `modifier` | 팀 분류 (노션) | 지금 값은 A/E/W/C. 1128 회의에서 분야 코드를 **A/S/W/X** 로 확정했으므로 바꿔야 한다 (E→S, C→X) |
+| `course_code`, `credits` | 학과 홈페이지 | 못 찾은 3과목: 프로그래밍기초와실습(C)·공학컴퓨터프로그래밍(C++) (교양), 컴퓨터공학세미나 |
+| `description` | 학과 홈페이지 교과목 개요 | `description_source` 에 읽은 페이지 주소 |
+| `homepage_offered` | 학과 홈페이지 개설여부 (Yes/No) | 어느 학기 기준인지 홈페이지에 설명이 없어 `offered_status` 에는 반영하지 않음 |
+| `input_method`, `source`, `collected_at` | 수집 기록 | 홈페이지 값이 들어간 줄은 `crawl`, 나머지는 `manual`. `source` 에 출처 이름을 이어 적음 |
+
+### 선이수과목 (`course_prerequisites`)
+
+- 출처는 GLS 수업계획서의 선이수과목 칸뿐이다 (교육과정 표·홈페이지에는 없음).
+- 양식이 두 가지다: 공학인증 양식 **선이수과목**(36개) / 일반 양식 **선이수과목(권장)**(24개). 어느 칸에서 읽었는지 `prerequisite_label` 에 남긴다.
+- 분반마다 다르게 적힌 과목이 있다 (예: 컴퓨터구조개론 "C Programming, System Programming" / "논리회로"). 교수님이 자유롭게 적어서 영어나 분야 이름으로 적힌 경우도 있다.
+- 그래서 원문을 사람이 보고 과목에 연결한다. `prereqs_2026-2_premapping.csv` 는 연결 전 원문이고, 연결이 확정된 것만 원문·학기·분반을 근거로 `course_prerequisites` 에 넣는다. **지금 `course_prerequisites` 는 비어 있다.**
+
+### 팀 확인이 필요한 것
+
+- 추천 후보 범위: 로드맵 76과목만인지, 교육과정 전체인지
+- "선이수과목(권장)" 을 필수 선이수와 같이 볼지
+- 학부생 수강 가능 여부: ESW7001~7008 (GLS 2026 소프트웨어융합대학 교육과정에 없음), ESW5067·5068 (홈페이지 학위가 석사/박사)
+- 컴퓨터공학세미나 학수번호 (홈페이지·GLS 모두 없음)
+- 홈페이지 개설여부의 기준 학기
+- ABEEK(공학인증) 구분을 추천에 쓸지 (지금은 저장만)
 
 ## 1. Supabase 에 테이블 만들기 (처음 한 번)
 
@@ -44,7 +81,7 @@ backend/
 2. 왼쪽 **SQL Editor** → New query
 3. `db/schema_courses.sql` 내용을 붙여 넣고 **Run** → 테이블 3개 + RLS(누구나 읽기) + 읽기 권한(GRANT select)
 4. 새 query 에 `db/courses_2026_upsert.sql` 내용을 붙여 넣고 **Run** → `courses` 에 로드맵 76행 (학수번호·학점·개요 73행)
-5. 왼쪽 **Table Editor** → `courses` 에서 확인
+5. 확인: 새 query 에 `select count(*) from public.courses;` 를 Run 해서 76 이 나오면 정상. 왼쪽 **Table Editor** → `courses` 에서 표로 봐도 된다
 
 - `courses_2026_upsert.sql` 은 `roadmap_2026_with_homepage.csv` 에서 만든다: `cd backend/crawler && python to_sql.py ../db/roadmap_2026_with_homepage.csv --catalog ../db/homepage_courses_all.json > ../db/courses_2026_upsert.sql`
 - 여러 번 실행해도 안전하다 (같은 과목은 덮어씀). `seed_courses_2026.sql` 은 학수번호 없는 예전 시드라 따로 넣지 않아도 된다.
