@@ -7,6 +7,8 @@ KingoZeta 교과 추천에 쓰는 교과목 DB 를 Supabase 에 만들고, 학�
 
 **팀이 쓸 교과목 파일은 `db/roadmap_2026_with_homepage.csv/.json` 하나다** (로드맵 76과목 + 학수번호·학점·개설 여부·개요, 73/76 채움). Supabase 에 넣는 SQL 은 `db/courses_2026_upsert.sql` 이다.
 
+학석공통 28과목 중 ESW5067(사회문제해결팀연구프로젝트)·ESW5068(글로벌인턴십프로젝트)은 GLS 에서 석사/박사 과정이라 `note` 에 "GLS상 석사/박사 과정, 학부생 추천 제외" 를 적어 두었다. 데이터는 남기고, 추천에서 뺄지는 앱이 정한다.
+
 ```
 backend/
 ├─ db/
@@ -19,7 +21,7 @@ backend/
 │  ├─ prereqs_2026-1_premapping.csv / _report.txt  # 2026-1 수업계획서 선이수과목 원문 (도구 결과 그대로)
 │  ├─ prereqs_2026-2_premapping.csv / _report.txt  # 2026-2 수업계획서 선이수과목 원문 (도구 결과 그대로)
 │  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
-│  └─ courses_2026_gls.csv/.sql          # 11/24 GLS 결과 (56/76). 예전 결과, 참고용
+│  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73/76
 └─ crawler/
    ├─ requirements.txt
    ├─ course_names.py          # 과목명 비교 규칙 (띄어쓰기·괄호 무시, 네트웍=네트워크 등)
