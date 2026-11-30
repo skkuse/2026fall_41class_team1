@@ -7,7 +7,8 @@
 동작 방식
 - 쿠키·로그인 상태를 저장하지 않는 새 브라우저로 연다. 로그인은 하지 않는다.
 - 목록 페이지의 '신청 중인 비교과 프로그램 리스트' 보드에서 '학부' 열의 카드만 읽는다.
-  열 안의 '더보기'를 끝까지 누르고, 열 머리칸의 숫자(예: 학부 63)와 모은 개수를 비교해 보고서에 적는다.
+  열 안의 'Load more'를 끝까지 누르고, 열 머리칸의 숫자(예: 학부 63)와 모은 개수를 비교해 보고서에 적는다.
+  카드는 링크(a 태그)가 아니라서, 카드 속성에 페이지 ID가 있으면 그걸 쓰고 없으면 카드를 하나씩 눌러 이동한 주소를 읽는다.
   (목록 페이지에는 지난 프로그램·달력 등 링크가 800개 넘게 있어서, 열을 가리지 않으면 엉뚱한 페이지까지 연다)
 - 상세 페이지를 하나씩 열어 칸(운영기간, 수강신청 상태, 참여대상, 핵심역량, 주관부서,
   신청 시작일·마감일, 원본페이지 링크, 신청방법, 키워드)과 본문을 읽는다. 페이지마다 1.5초 쉰다.
@@ -116,45 +117,56 @@ EXTRACT_JS = r"""
 
 LINKS_JS = "() => [...document.querySelectorAll('a[href]')].map(a => a.href)"
 
-# 보드(칸반)에서 한 묶음(예: '학부') 열의 카드 주소만 읽는다.
-# 1) 글자가 정확히 '학부'인 요소를 찾고, 폭이 150px 이상이 될 때까지 부모로 올라가 그 열의 머리칸을 정한다.
-# 2) 머리칸에서 위로 올라가 '대학원' 머리칸과 카드 링크가 함께 들어 있는 가장 작은 요소 = 보드 전체.
-# 3) 보드 안의 링크 중, 가운데 x 좌표가 머리칸 폭 안에 있고 머리칸보다 아래 있는 것만 고른다.
-#    (노션 보드는 머리칸 줄과 카드 줄이 따로 그려지는 경우가 있어서 화면 위치로 맞춘다)
-COLUMN_JS = r"""
-([group, others, click]) => {
+# 보드(칸반)의 한 열(예: '학부')에서 카드를 찾는다. 이 사이트의 카드는 링크(a 태그)가 아니라 누르면 이동하는 상자다.
+# 1) 글자가 정확히 '학부'인 요소에서 폭 150px 이상이 될 때까지 부모로 올라가 그 열의 머리칸을 정한다.
+# 2) 머리칸 아래, 같은 x 범위에 있는 'Load more' 버튼을 찾고, 그 버튼에서 위로 올라가 폭이 머리칸의 1.5배를 넘지 않는
+#    가장 큰 요소를 '열'로 본다. (버튼이 없으면 머리칸 바로 아래 지점의 요소에서 같은 방법으로 찾는다)
+# 3) 열 안에서 마우스 모양이 손가락(cursor: pointer)이고 폭이 열의 60% 이상인 가장 바깥 요소를 카드로 본다.
+# 4) 카드 안 속성값에 노션 페이지 ID(32자리 16진수) 모양이 있으면 그걸로 주소를 만든다. 없으면 파이썬 쪽에서 눌러 본다.
+# click_more 가 true 면 열 안의 'Load more' 를 누른다.
+CARDS_JS = r"""
+([group, clickMore]) => {
   const clean = s => (s || '').replace(/\s+/g, ' ').trim();
-  const leafWith = (root, t) => [...root.querySelectorAll('*')].some(e => e.children.length === 0 && clean(e.textContent) === t);
-  const heads = [...document.querySelectorAll('body *')].filter(e => e.children.length === 0 && clean(e.textContent) === group);
-  const found = [];
+  const isMore = e => e.children.length === 0 && clean(e.textContent).length <= 20 && /(더\s*보기|더\s*불러오기|Load\s*more|Show\s*more)/i.test(clean(e.textContent));
+  const ID_RE = /([0-9a-f]{8}-?[0-9a-f]{4}-?[0-9a-f]{4}-?[0-9a-f]{4}-?[0-9a-f]{12})/i;
+  const all = [...document.querySelectorAll('body *')];
+  const heads = all.filter(e => e.children.length === 0 && clean(e.textContent) === group);
+  const mores = all.filter(isMore);
   for (const h of heads) {
     let cell = h;
     while (cell.parentElement && cell.getBoundingClientRect().width < 150) cell = cell.parentElement;
     const hr = cell.getBoundingClientRect();
-    const isBoard = el => others.some(o => leafWith(el, o)) && el.querySelector('a[href]');
-    let board = cell;
-    while (board.parentElement && !isBoard(board)) board = board.parentElement;
-    if (!isBoard(board)) continue;      // 다른 묶음 머리칸과 카드 링크가 함께 있어야 보드
     const m = clean(cell.textContent).match(new RegExp(group + '\\s*(\\d+)'));
-    const links = [...board.querySelectorAll('a[href]')].filter(a => {
-      const r = a.getBoundingClientRect(); const cx = r.left + r.width / 2;
-      return r.width > 0 && cx >= hr.left && cx <= hr.right && r.top >= hr.top;
-    }).map(a => a.href);
-    // click 이 true 면 이 열 안의 '더보기' 버튼을 누른다
-    let clicked = 0;
-    if (click) {
-      for (const leaf of board.querySelectorAll('*')) {
-        const t = clean(leaf.textContent);
-        if (leaf.children.length || t.length > 20 || !/(더\s*보기|더\s*불러오기|Load\s*more|Show\s*more)/i.test(t)) continue;
-        const b = leaf.closest('button,[role=button]') || leaf;
-        const r = b.getBoundingClientRect(); const cx = r.left + r.width / 2;
-        if (r.width > 0 && cx >= hr.left && cx <= hr.right && r.top >= hr.top) { b.click(); clicked++; }
-      }
+    if (!m) continue;                                   // 숫자가 붙은 머리칸(예: '학부 63')만 본다
+    const inCol = e => { const r = e.getBoundingClientRect(); const cx = r.left + r.width / 2; return r.width > 0 && cx >= hr.left && cx <= hr.right && r.top >= hr.bottom - 2; };
+    const more = mores.filter(inCol).sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)[0] || null;
+    let start = more;
+    if (!start) {
+      const x = hr.left + hr.width / 2, y = hr.bottom + 40;
+      start = (y > 0 && y < innerHeight) ? document.elementFromPoint(x, y) : null;
     }
-    found.push({count: m ? Number(m[1]) : null, links, clicked, left: hr.left, right: hr.right, top: hr.top});
+    if (!start) return {count: Number(m[1]), cards: [], more: false, need_scroll: hr.bottom + scrollY};
+    let col = start;
+    while (col.parentElement && col.parentElement.getBoundingClientRect().width < hr.width * 1.5) col = col.parentElement;
+    const cw = col.getBoundingClientRect().width;
+    const ptr = [...col.querySelectorAll('*')].filter(e => {
+      const r = e.getBoundingClientRect();
+      return r.width >= cw * 0.6 && r.height >= 20 && getComputedStyle(e).cursor === 'pointer'
+        && clean(e.innerText).length >= 4 && !(more && e.contains(more)) && !isMore(e);
+    });
+    const cards = ptr.filter(e => !ptr.some(o => o !== e && o.contains(e)));
+    const out = cards.map((c, i) => {
+      c.setAttribute('data-kz-card', String(i));
+      const ids = new Set();
+      for (const el of [c, ...c.querySelectorAll('*')]) for (const a of el.attributes) { const mm = (a.value || '').match(ID_RE); if (mm) ids.add(mm[1].replace(/-/g, '').toLowerCase()); }
+      const a = c.closest('a[href]') || c.querySelector('a[href]');
+      return {title: clean(c.innerText).slice(0, 150), ids: [...ids], href: a ? a.href : ''};
+    });
+    let clicked = false;
+    if (clickMore && more) { (more.closest('button,[role=button]') || more.parentElement || more).click(); clicked = true; }
+    return {count: Number(m[1]), cards: out, more: !!more, clicked};
   }
-  found.sort((a, b) => b.links.length - a.links.length);
-  return found[0] || null;
+  return null;
 }
 """
 
@@ -228,32 +240,86 @@ DEBUG_BOARD_JS = r"""
 """
 
 
-def collect_column_links(page, list_url: str, group: str, others: list[str], pause: float):
-    """보드의 한 열(예: '학부')에서 '더보기'를 끝까지 누르고 카드 주소를 모은다. ({page_id: url}, 머리칸 숫자)"""
-    page.goto(list_url, wait_until="networkidle")
-    links: dict[str, str] = {}
-    expected = None
-    stable = 0
-    for _ in range(40):
-        col = page.evaluate(COLUMN_JS, [group, others, True])
-        if not col:
-            page.mouse.wheel(0, 1500)          # 보드가 아직 안 그려졌으면 조금 내려 본다
+def _cards(page, group: str, click_more: bool):
+    return page.evaluate(CARDS_JS, [group, click_more])
+
+
+def expand_column(page, group: str, pause: float, want: int | None = None):
+    """열 안의 'Load more' 를 눌러 카드를 늘린다. want 개 이상이 되거나 버튼이 없어질 때까지. 마지막 결과를 돌려준다."""
+    res = None
+    for _ in range(30):
+        res = _cards(page, group, False)
+        if res is None or (not res["cards"] and res.get("need_scroll") is not None):
+            page.mouse.wheel(0, 600)                    # 보드가 화면 밖이면 조금 내려서 다시 찾는다
             page.wait_for_timeout(int(pause * 1000))
             continue
-        expected = col["count"] or expected
-        before = len(links)
-        for href in col["links"]:
-            pid = page_id(href)
-            if pid:
-                links.setdefault(pid, href.split("?")[0].split("#")[0])
-        if expected and len(links) >= expected:
-            break
-        stable = stable + 1 if (col["clicked"] == 0 and len(links) == before) else 0
-        if stable >= 3:
-            break
-        page.mouse.wheel(0, 1200)               # 열 아래쪽 카드가 나중에 그려지는 경우를 위해 조금씩 내린다
+        target = want if want is not None else res["count"]
+        if len(res["cards"]) >= target or not res["more"]:
+            return res
+        _cards(page, group, True)                       # Load more 누르기
         page.wait_for_timeout(int(pause * 1000))
-    return links, expected
+    return res
+
+
+def click_card_url(page, title: str, list_url: str, pause: float) -> str:
+    """제목이 같은 카드를 눌러서 이동한 주소를 알아낸다. 새 탭으로 열리면 그 탭 주소를 읽고 닫는다."""
+    js = """(t) => { const c = [...document.querySelectorAll('[data-kz-card]')].find(e => (e.innerText || '').replace(/\\s+/g, ' ').trim().startsWith(t.slice(0, 60)));
+                     if (!c) return false; c.scrollIntoView({block: 'center'}); c.click(); return true; }"""
+    ctx = page.context
+    new_pages = []
+
+    def on_page(p):
+        new_pages.append(p)
+
+    ctx.on("page", on_page)
+    try:
+        if not page.evaluate(js, title):
+            return ""
+        for _ in range(40):                     # 최대 8초: 같은 창에서 이동했는지, 새 탭이 열렸는지 확인
+            page.wait_for_timeout(200)
+            if new_pages:
+                p = new_pages[-1]
+                p.wait_for_load_state()
+                url = p.url
+                p.close()
+                return url
+            if page.url.split("#")[0] != list_url:
+                return page.url
+        return ""
+    finally:
+        ctx.remove_listener("page", on_page)
+
+
+def collect_column_links(page, list_url: str, group: str, others: list[str], pause: float):
+    """보드의 한 열(예: '학부')에서 카드 주소를 모은다. ({page_id: url}, 머리칸 숫자, 카드 제목 {page_id: title})"""
+    page.goto(list_url, wait_until="networkidle")
+    res = expand_column(page, group, pause)
+    if not res:
+        return {}, None, {}
+    expected, cards = res["count"], res["cards"]
+    print(f"  학부 열 카드 {len(cards)}개 찾음 (머리칸 숫자 {expected})")
+    links, titles, need_click = {}, {}, []
+    for c in cards:
+        pid = page_id(c["href"]) if c["href"] else None
+        pid = pid or (c["ids"][0] if len(c["ids"]) == 1 else None)
+        if pid:
+            links.setdefault(pid, f"{SITE}/{pid}")
+            titles[pid] = c["title"]
+        else:
+            need_click.append(c["title"])
+    if need_click:
+        print(f"  카드 안에 주소가 없어 {len(need_click)}개를 하나씩 눌러서 주소를 확인합니다 (몇 분 걸림)")
+    for i, title in enumerate(need_click):
+        page.goto(list_url, wait_until="networkidle")
+        expand_column(page, group, pause, want=len(cards))
+        url = click_card_url(page, title, list_url, pause)
+        pid = page_id(url) if url else None
+        if pid:
+            links.setdefault(pid, url.split("?")[0].split("#")[0])
+            titles[pid] = title
+        print(f"    [{i + 1}/{len(need_click)}] {'OK ' if pid else '실패'} {title[:40]}")
+        page.wait_for_timeout(int(pause * 1000))
+    return links, expected, titles
 
 
 def to_date(s: str) -> str:
@@ -386,7 +452,7 @@ def main():
             links = collect_links(page, args.url, args.pause)
         else:
             others = [g for g in ("학부", "대학원", "외국인") if g != args.group]
-            links, expected = collect_column_links(page, args.url, args.group, others, args.pause)
+            links, expected, _titles = collect_column_links(page, args.url, args.group, others, args.pause)
         print(f"목록에서 찾은 페이지 주소: {len(links)}개" + (f" (보드 '{args.group}' 머리칸 숫자: {expected})" if expected else ""))
         if not links:
             print("주소를 하나도 못 찾았습니다. --show 로 화면을 보거나 --all-links 로 다시 해 보세요.")
