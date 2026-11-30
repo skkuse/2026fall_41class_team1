@@ -153,6 +153,8 @@ CARDS_JS = r"""
         c.setAttribute('data-kz-card', String(i));
         return {title: clean(c.innerText).slice(0, 150), ids: [c.getAttribute('data-block-id').replace(/-/g, '').toLowerCase()], href: ''};
       });
+      document.querySelectorAll('[data-kz-more]').forEach(e => e.removeAttribute('data-kz-more'));
+      if (btn) (btn.closest('button,[role=button]') || btn).setAttribute('data-kz-more', '1');   // 파이썬 쪽에서 진짜 마우스로 누른다
       let clicked = false;
       if (clickMore && btn) { (btn.closest('button,[role=button]') || btn).click(); clicked = true; }
       return {count: Number(m[1]), cards: out, more: !!btn, clicked};
@@ -182,6 +184,8 @@ CARDS_JS = r"""
       const a = c.closest('a[href]') || c.querySelector('a[href]');
       return {title: clean(c.innerText).slice(0, 150), ids: [...ids], href: a ? a.href : ''};
     });
+    document.querySelectorAll('[data-kz-more]').forEach(e => e.removeAttribute('data-kz-more'));
+    if (more) (more.closest('button,[role=button]') || more.parentElement || more).setAttribute('data-kz-more', '1');
     let clicked = false;
     if (clickMore && more) { (more.closest('button,[role=button]') || more.parentElement || more).click(); clicked = true; }
     return {count: Number(m[1]), cards: out, more: !!more, clicked};
@@ -276,7 +280,18 @@ def expand_column(page, group: str, pause: float, want: int | None = None):
         target = want if want is not None else res["count"]
         if len(res["cards"]) >= target or not res["more"]:
             return res
-        _cards(page, group, True)                       # Load more 누르기
+        before = len(res["cards"])
+        try:                                            # Load more 를 진짜 마우스로 누르기 (화면에 보이게 스크롤한 뒤)
+            btn = page.locator('[data-kz-more="1"]').first
+            btn.scroll_into_view_if_needed(timeout=5000)
+            btn.click(timeout=5000)
+        except Exception:
+            _cards(page, group, True)                   # 안 되면 스크립트로 누르기
+        for _ in range(20):                             # 최대 6초: 카드가 늘어날 때까지 기다린다
+            page.wait_for_timeout(300)
+            now = _cards(page, group, False)
+            if now and len(now["cards"]) > before:
+                break
         page.wait_for_timeout(int(pause * 1000))
     return res
 
