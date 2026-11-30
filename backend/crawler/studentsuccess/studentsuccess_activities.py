@@ -118,6 +118,9 @@ EXTRACT_JS = r"""
 LINKS_JS = "() => [...document.querySelectorAll('a[href]')].map(a => a.href)"
 
 # 보드(칸반)의 한 열(예: '학부')에서 카드를 찾는다. 이 사이트의 카드는 링크(a 태그)가 아니라 누르면 이동하는 상자다.
+# 실제 구조(debug_board 로 확인): 열 .notion-board-group 안에 카드 .notion-collection-item[data-block-id] 와
+# button[aria-label="Load more"] 가 있다. data-block-id 가 곧 상세 페이지 ID 라서 누르지 않고 주소를 만든다.
+# 아래 1)~4)는 이 구조가 바뀌었을 때 쓰는 예비 방법이다.
 # 1) 글자가 정확히 '학부'인 요소에서 폭 150px 이상이 될 때까지 부모로 올라가 그 열의 머리칸을 정한다.
 # 2) 머리칸 아래, 같은 x 범위에 있는 'Load more' 버튼을 찾고, 그 버튼에서 위로 올라가 폭이 머리칸의 1.5배를 넘지 않는
 #    가장 큰 요소를 '열'로 본다. (버튼이 없으면 머리칸 바로 아래 지점의 요소에서 같은 방법으로 찾는다)
@@ -139,6 +142,22 @@ CARDS_JS = r"""
     const m = clean(cell.textContent).match(new RegExp(group + '\\s*(\\d+)'));
     if (!m) continue;                                   // 숫자가 붙은 머리칸(예: '학부 63')만 본다
     const inCol = e => { const r = e.getBoundingClientRect(); const cx = r.left + r.width / 2; return r.width > 0 && cx >= hr.left && cx <= hr.right && r.top >= hr.bottom - 2; };
+    // (A) 노션 보드 구조(확인됨, 2026-12-01): 열 = .notion-board-group, 카드 = .notion-collection-item[data-block-id],
+    //     버튼 = button[aria-label="Load more"]. 머리칸과 x 위치가 같고 바로 아래 있는 열을 고른다.
+    const bg = [...document.querySelectorAll('.notion-board-group')].filter(inCol)
+      .sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)[0];
+    if (bg) {
+      const items = [...bg.querySelectorAll('.notion-collection-item[data-block-id]')];
+      const btn = bg.querySelector('button[aria-label="Load more"]') || [...bg.querySelectorAll('*')].find(isMore);
+      const out = items.map((c, i) => {
+        c.setAttribute('data-kz-card', String(i));
+        return {title: clean(c.innerText).slice(0, 150), ids: [c.getAttribute('data-block-id').replace(/-/g, '').toLowerCase()], href: ''};
+      });
+      let clicked = false;
+      if (clickMore && btn) { (btn.closest('button,[role=button]') || btn).click(); clicked = true; }
+      return {count: Number(m[1]), cards: out, more: !!btn, clicked};
+    }
+    // (B) 구조가 바뀌었을 때를 위한 예비 방법: Load more 버튼과 손가락 커서로 찾는다.
     const more = mores.filter(inCol).sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top)[0] || null;
     let start = more;
     if (!start) {
@@ -158,7 +177,8 @@ CARDS_JS = r"""
     const out = cards.map((c, i) => {
       c.setAttribute('data-kz-card', String(i));
       const ids = new Set();
-      for (const el of [c, ...c.querySelectorAll('*')]) for (const a of el.attributes) { const mm = (a.value || '').match(ID_RE); if (mm) ids.add(mm[1].replace(/-/g, '').toLowerCase()); }
+      const holder = c.closest('[data-block-id]');
+      for (const el of [...(holder ? [holder] : []), c, ...c.querySelectorAll('*')]) for (const a of el.attributes) { const mm = (a.value || '').match(ID_RE); if (mm) ids.add(mm[1].replace(/-/g, '').toLowerCase()); }
       const a = c.closest('a[href]') || c.querySelector('a[href]');
       return {title: clean(c.innerText).slice(0, 150), ids: [...ids], href: a ? a.href : ''};
     });
@@ -303,7 +323,7 @@ def collect_column_links(page, list_url: str, group: str, others: list[str], pau
         pid = page_id(c["href"]) if c["href"] else None
         pid = pid or (c["ids"][0] if len(c["ids"]) == 1 else None)
         if pid:
-            links.setdefault(pid, f"{SITE}/{pid}")
+            links.setdefault(pid, f"{SITE}/{pid[:8]}-{pid[8:12]}-{pid[12:16]}-{pid[16:20]}-{pid[20:]}")   # 사이트 주소 모양(8-4-4-4-12)
             titles[pid] = c["title"]
         else:
             need_click.append(c["title"])
