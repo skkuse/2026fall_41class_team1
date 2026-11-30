@@ -20,6 +20,7 @@ backend/
 │  ├─ prereqs_2026_mapping.csv           # 선이수과목 원문 → 과목 연결표 (1·2학기 합침, 43줄: 연결 30 / 제외 13, 줄마다 이유)
 │  ├─ prereqs_2026-1_premapping.csv / _report.txt  # 2026-1 수업계획서 선이수과목 원문 (도구 결과 그대로)
 │  ├─ prereqs_2026-2_premapping.csv / _report.txt  # 2026-2 수업계획서 선이수과목 원문 (도구 결과 그대로)
+│  ├─ activities_undergrad.csv/.json     # 비교과: 학생성공센터 비교과 가이드 학부 대상·진행 중·마감 전 프로그램 (AI팀 입력용)
 │  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
 │  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73/76
 └─ crawler/
@@ -47,7 +48,7 @@ backend/
 | 학과 홈페이지 교육과정 ([학사](https://cse.skku.edu/cse/dept_curriculum.do) · [대학원](https://cse.skku.edu/cse/grad_curriculum.do)) | 없음 | 학수번호, 과목명, 학점, 영역, 학위, 이수학년, 개설여부, 교과목 개요(2~3줄) | `homepage/homepage_curriculum.py` | 2026-11-28 · 131과목 읽음, 로드맵 76과목 중 73과목 연결 | 학기마다 (**주 출처**) |
 | GLS 학사과정·대학원-교육과정 | 직접 로그인 | 학수번호, 교과목명, 배정학점, 영역구분, 이수구분, 이수학년, 과목구분 | `gls/gls_curriculum.py` | 2026-11-29 · 학사 60과목이 홈페이지와 모두 같음, 로드맵 학수번호 65개가 홈페이지 값과 모두 같음 | 교차 확인용, 필요할 때 |
 | GLS 수업계획서 | 직접 로그인 + 직접 클릭 | 학년도/학기, 교과목명(학수번호), 선이수과목, ABEEK 영역구분·인증구분 | `gls/gls_prereqs.py` | 2026-11-29 · 2026-1 계획서 54개(40과목) + 2026-2 계획서 60개(45과목), 합쳐서 58과목. 선이수과목이 적힌 과목 17개 | 1년에 한 번 (8월쯤, 1·2학기 계획서) |
-| [학생성공센터 SKKU 비교과 가이드](https://studentsuccess.oopy.io/17091056-74bf-806d-8ba8-de94fd3d2466) (비교과, 챌린지스퀘어 프로그램 안내) | 없음 | 제목, 운영기간, 수강신청 상태, 참여대상, 핵심역량, 주관부서, 신청 시작일·마감일, 원본페이지 링크, 신청방법, 키워드, 본문(접속 정보·연락처 줄 제외) | `studentsuccess/studentsuccess_activities.py` | 아직 실행 전 | 주 1회 (1128 회의: 챌린지스퀘어 갱신 주기 약 1주) |
+| [학생성공센터 SKKU 비교과 가이드](https://studentsuccess.oopy.io/17091056-74bf-806d-8ba8-de94fd3d2466) (비교과, 챌린지스퀘어 프로그램 안내) | 없음 | 제목, 운영기간, 수강신청 상태, 참여대상, 핵심역량, 주관부서, 신청 시작일·마감일, 원본페이지 링크, 신청방법, 키워드, 본문(접속 정보·연락처 줄 제외) | `studentsuccess/studentsuccess_activities.py` | 2026-12-01 · 학부 열 63개 중 56개(학부·진행 중/시작 전·마감 전) → `db/activities_undergrad.*` | 주 1회 (1128 회의: 챌린지스퀘어 갱신 주기 약 1주) |
 
 - 교수님 자문은 DB 에 넣지 않는다. 추천 결과를 검증하는 정답 자료로만 쓴다 (1128 전체 회의).
 - `course_tags` 테이블은 만들어만 두었고 비어 있다.
@@ -197,6 +198,8 @@ cat out/activities_report.txt
 - 본문은 텍스트로 저장하되 회의 ID·암호, 화상회의 링크, 이메일·전화번호, 문의·담당자 줄은 지운다. 이미지는 저장하지 않는다.
 - 결과: `out/activities_undergrad.csv·json` (참여대상에 학부가 있고, 상태가 '진행 중'·'시작 전'이고, 마감이 안 지난 것 → AI팀에 넘길 후보), `out/activities_all.json` (대학원·완료 포함 전체, 확인용), `out/activities_report.txt`
 - 학교 전체 프로그램이라 소프트웨어와 관계없는 것도 섞여 있다. 학생에게 맞는 활동을 고르는 건 AI(GPT) 단계에서 한다.
+- 사이트에서 '진행 중'으로 둔 채 행사 날짜가 지난 글(마감일 칸이 빈 글)이 일부 섞여 있다. 일부러 걸러내지 않았다(팀 결정, 12/1). AI 에 넘길 때 `collected_at`·`apply_end`·`period`·본문 날짜를 보고 지난 활동은 추천하지 않도록 한다.
+- 확인한 결과만 `db/activities_undergrad.csv·json` 으로 복사해서 올린다 (`out/` 은 커밋되지 않음).
 - 화면 구조가 바뀌어 칸이 비면 `--show` 로 창을 보거나 `--debug-page` 로 `out/debug_page.txt` 를 만들어 확인한다.
 
 ## 개인정보·보안 규칙
