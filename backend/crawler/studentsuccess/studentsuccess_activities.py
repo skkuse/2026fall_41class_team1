@@ -68,8 +68,11 @@ EXTRA_LABELS = ["생성 일시", "상세 정보 보기"]      # 읽지는 않지
 COLUMNS = ["activity_id", "title", "category", *LABELS.values(), "body", "page_url", "source", "collected_at"]
 KEEP_STATUS = {"진행 중", "시작 전"}
 PAGE_ID_RE = re.compile(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|[0-9a-f]{32})")
-MORE_RE = re.compile(r"^\s*(더\s*보기|Load\s*more|Show\s*more)\s*$", re.I)
+MORE_RE = re.compile(r"^\s*(\d+\s*개\s*)?(더\s*보기|더\s*불러오기|Load\s*more|Show\s*more)\s*$", re.I)
 FOOTER_MARKERS = ("COPYRIGHT", "Copyright", "ALL RIGHTS RESERVED", "Powered by oopy")
+UI_TAIL = {"TOP", "Today", "맨 위로", "목차"}             # 본문 끝에 붙는 화면 버튼 글자
+MEETING_RE = re.compile(r"(zoom\.us/|webex\.com/|meet\.google\.com/|teams\.microsoft\.com/l/meetup)", re.I)
+CONTACT_OMITTED = "(연락처 생략 - 원본페이지 링크 참고)"
 
 # 본문에서 지울 줄: 화상회의 접속 정보, 연락처, 문의·담당자
 DROP_LINE_RES = [
@@ -141,7 +144,8 @@ COLUMN_JS = r"""
     let clicked = 0;
     if (click) {
       for (const leaf of board.querySelectorAll('*')) {
-        if (leaf.children.length || !/^(더\s*보기|Load\s*more|Show\s*more)$/i.test(clean(leaf.textContent))) continue;
+        const t = clean(leaf.textContent);
+        if (leaf.children.length || t.length > 20 || !/(더\s*보기|더\s*불러오기|Load\s*more|Show\s*more)/i.test(t)) continue;
         const b = leaf.closest('button,[role=button]') || leaf;
         const r = b.getBoundingClientRect(); const cx = r.left + r.width / 2;
         if (r.width > 0 && cx >= hr.left && cx <= hr.right && r.top >= hr.top) { b.click(); clicked++; }
@@ -249,8 +253,19 @@ def clean_body(text: str, field_texts: list[str]) -> tuple[str, int]:
             dropped += 1
             continue
         body.append(ln)
+    while body and (not body[-1] or body[-1] in UI_TAIL or body[-1].isdigit()):
+        body.pop()                              # 'Today', '3', 'TOP' 같은 화면 버튼 글자 지우기
     out = re.sub(r"\n{3,}", "\n\n", "\n".join(body)).strip()
     return out, dropped
+
+
+def sanitize_field(value: str) -> str:
+    """칸 값에 이메일·전화번호·학번 모양이나 화상회의 링크가 있으면 값을 지운다(본문 줄 지우기와 같은 기준)."""
+    if any(p.search(value) for p in PRIVACY_PATTERNS.values()) or value.lower().startswith("mailto:"):
+        return CONTACT_OMITTED
+    if MEETING_RE.search(value):
+        return "(화상회의 링크 생략 - 원본페이지 링크 참고)"
+    return value
 
 
 def parse_detail(page, url: str, collected_at: str) -> tuple[dict | None, int]:
@@ -266,6 +281,8 @@ def parse_detail(page, url: str, collected_at: str) -> tuple[dict | None, int]:
             row[col] = (v["hrefs"] or v["texts"] or [""])[0]
         else:
             row[col] = "; ".join(v["texts"])
+    for col in LABELS.values():
+        row[col] = sanitize_field(row[col]) if row[col] else ""
     row["apply_start"], row["apply_end"] = to_date(row["apply_start"]), to_date(row["apply_end"])
     row["status"] = row["status"].replace("●", "").strip()
     row["title"] = data["title"]
@@ -336,6 +353,8 @@ def main():
         print(f"목록에서 찾은 페이지 주소: {len(links)}개" + (f" (보드 '{args.group}' 머리칸 숫자: {expected})" if expected else ""))
         if not links:
             print("주소를 하나도 못 찾았습니다. --show 로 화면을 보거나 --all-links 로 다시 해 보세요.")
+        elif expected and len(links) < expected:
+            print(f"  ! 머리칸 숫자({expected})보다 {expected - len(links)}개 적습니다. 열 맨 아래의 버튼 글자를 확인해 주세요 (--show 로 볼 수 있음).")
         targets = list(links.values())[: args.limit or None]
         for i, url in enumerate(targets, 1):
             try:
