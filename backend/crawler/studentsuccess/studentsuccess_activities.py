@@ -73,14 +73,21 @@ MORE_RE = re.compile(r"^\s*(\d+\s*개\s*)?(더\s*보기|더\s*불러오기|Load\
 FOOTER_MARKERS = ("COPYRIGHT", "Copyright", "ALL RIGHTS RESERVED", "Powered by oopy")
 UI_TAIL = {"TOP", "Today", "맨 위로", "목차"}             # 본문 끝에 붙는 화면 버튼 글자
 MEETING_RE = re.compile(r"(zoom\.us/|webex\.com/|meet\.google\.com/|teams\.microsoft\.com/l/meetup)", re.I)
+REGISTER_RE = re.compile(r"/(webinar|meeting)/register", re.I)     # 화상회의 '신청서' 링크는 접속 정보가 아니라서 남긴다
+# 제목 앞 대괄호 중 분류로 쓰는 것만 category 로 읽는다 (나머지는 [학생성공센터] 같은 부서·날짜 표시)
+KNOWN_CATEGORIES = {"행사/세미나", "채용/모집", "장학", "학사", "취업", "입학", "창업", "공모전", "봉사"}
+# 본문에서 '■ 문의' 처럼 연락처 제목만 있는 줄: 이 줄과 바로 아래 담당자·번호 줄(빈 줄 전까지, 최대 3줄)을 지운다
+CONTACT_HEADER_RE = re.compile(r"^\s*[-·•※*■□◎○●▶▣☞★\d.)]*\s*(문의(처)?|담당자?|연락처|Contact)(\s*(및\s*안내|처))?\s*[:：]?\s*$", re.I)
 CONTACT_OMITTED = "(연락처 생략 - 원본페이지 링크 참고)"
 
 # 본문에서 지울 줄: 화상회의 접속 정보, 연락처, 문의·담당자
 DROP_LINE_RES = [
     re.compile(r"(회의\s*ID|미팅\s*ID|Meeting\s*ID|암호|비밀번호|패스워드|passcode|password|\bPW\b)", re.I),
     re.compile(r"(zoom\.us/(j|w|launch|my)/|webex\.com/meet|meet\.google\.com/|pwd=)", re.I),
-    re.compile(r"^\s*[-·•※*]?\s*(문의|담당자?|연락처|Contact)\b", re.I),
+    re.compile(r"^\s*[-·•※*■□◎○●▶▣☞★]?\s*(문의(처)?|담당자?|연락처|Contact)\s*[:：]", re.I),   # '문의: 홍길동 …'
     re.compile(r"\(?\b0\d{1,2}\)?[\s.-]?\d{3,4}[\s.-]\d{4}\b"),     # 02-760-0000, 031)290-0000, 010 0000 0000
+    re.compile(r"\+82[\s.-]?\(?0?\d{1,2}\)?[\s.-]?\d{3,4}[\s.-]?\d{4}"),  # +82-10-0000-0000
+    re.compile(r"\b01[016789]\d{7,8}\b"),                            # 01000000000
     *PRIVACY_PATTERNS.values(),
 ]
 
@@ -373,10 +380,24 @@ def clean_body(text: str, field_texts: list[str]) -> tuple[str, int]:
         if ln in markers:
             first.setdefault(ln, i)
     start = max(first.values(), default=-1) + 1
-    body, dropped = [], 0
+    body, dropped, skip = [], 0, 0
+    field_set = {t for t in field_texts if t}
     for ln in lines[start:]:
         if any(m in ln for m in FOOTER_MARKERS):
             break
+        if not body and ln in field_set:        # 본문 맨 앞에 붙은 키워드 태그 글자(예: '글로벌')
+            continue
+        if skip:
+            if not ln or ln.startswith(("■", "□", "▣", "◎", "○", "[", "※")):
+                skip = 0
+            else:
+                skip -= 1
+                dropped += 1
+                continue
+        if CONTACT_HEADER_RE.match(ln):
+            skip = 3
+            dropped += 1
+            continue
         if any(p.search(ln) for p in DROP_LINE_RES):
             dropped += 1
             continue
@@ -391,8 +412,20 @@ def sanitize_field(value: str) -> str:
     """칸 값에 이메일·전화번호·학번 모양이나 화상회의 링크가 있으면 값을 지운다(본문 줄 지우기와 같은 기준)."""
     if any(p.search(value) for p in PRIVACY_PATTERNS.values()) or value.lower().startswith("mailto:"):
         return CONTACT_OMITTED
-    if MEETING_RE.search(value):
+    if MEETING_RE.search(value) and not REGISTER_RE.search(value):
         return "(화상회의 링크 생략 - 원본페이지 링크 참고)"
+    return value
+
+
+def tidy_apply(value: str) -> str:
+    """신청방법 칸에 링크 대신 글이 적혀 있으면, 사이트가 그 글을 가짜 주소로 바꿔 둔 것을 다시 글로 되돌린다.
+    예) https://studentsuccess.oopy.io/%EC%B1%8C… → '챌린지스퀘어 → 비교과 프로그램 → 수강신청 → …'"""
+    from urllib.parse import unquote
+    if value.startswith(SITE + "/") and not page_id(value):
+        return unquote(value[len(SITE) + 1:]).strip()
+    m = re.match(r"^https?://(.+)$", value)
+    if m and re.search(r"[가-힣\s]", m[1].split("/")[0]):   # 'http://챌린지스퀘어 → …' 처럼 주소가 아닌 글
+        return m[1].strip()
     return value
 
 
@@ -409,13 +442,14 @@ def parse_detail(page, url: str, collected_at: str) -> tuple[dict | None, int]:
             row[col] = (v["hrefs"] or v["texts"] or [""])[0]
         else:
             row[col] = "; ".join(v["texts"])
+    row["apply_url"] = tidy_apply(row["apply_url"]) if row["apply_url"] else ""
     for col in LABELS.values():
         row[col] = sanitize_field(row[col]) if row[col] else ""
     row["apply_start"], row["apply_end"] = to_date(row["apply_start"]), to_date(row["apply_end"])
     row["status"] = row["status"].replace("●", "").strip()
     row["title"] = data["title"]
     m = re.match(r"^\s*\[([^\]]+)\]", row["title"])
-    row["category"] = m[1].strip() if m else ""
+    row["category"] = m[1].strip() if m and m[1].strip() in KNOWN_CATEGORIES else ""
     all_texts = [t for v in f.values() for t in v["texts"]] + [data["title"]]
     row["body"], dropped = clean_body(data["text"], all_texts)
     row["activity_id"] = page_id(url) or ""

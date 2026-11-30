@@ -10,6 +10,7 @@ import re
 PRIVACY_PATTERNS = {
     "이메일": re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+"),
     "전화번호": re.compile(r"\b0\d{1,2}-\d{3,4}-\d{4}\b"),
+    "전화번호(국제)": re.compile(r"\+82[\s.-]?\(?0?\d{1,2}\)?[\s.-]?\d{3,4}[\s.-]?\d{4}"),
     "학번(10자리)": re.compile(r"\b20\d{8}\b"),
 }
 
