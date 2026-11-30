@@ -201,6 +201,33 @@ def collect_links(page, list_url: str, pause: float) -> dict[str, str]:
     return links
 
 
+# 구조 확인용: '학부' 머리칸 후보들과, 그 아래 'Load more' 버튼이 들어 있는 열의 HTML 을 꺼낸다.
+# (script·style·svg 는 빼고, 글자는 카드 제목처럼 공개된 것만 있다)
+DEBUG_BOARD_JS = r"""
+([group]) => {
+  const clean = s => (s || '').replace(/\s+/g, ' ').trim();
+  const box = e => { const r = e.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.top + scrollY), Math.round(r.width), Math.round(r.height)]; };
+  const heads = [...document.querySelectorAll('body *')].filter(e => e.children.length === 0 && clean(e.textContent) === group);
+  const mores = [...document.querySelectorAll('body *')].filter(e => e.children.length === 0 && /Load\s*more|더\s*보기/i.test(clean(e.textContent)) && clean(e.textContent).length <= 20);
+  const info = {heads: heads.map(h => { let c = h; while (c.parentElement && c.getBoundingClientRect().width < 150) c = c.parentElement; return {text: clean(c.textContent).slice(0, 40), box: box(c), tag: c.tagName, cls: c.className && String(c.className).slice(0, 80)}; }),
+                mores: mores.map(m => ({text: clean(m.textContent), box: box(m), tag: m.tagName, parentTag: m.parentElement.tagName, cls: String(m.parentElement.className).slice(0, 80)}))};
+  let html = '';
+  if (heads.length && mores.length) {
+    let c = heads[0]; while (c.parentElement && c.getBoundingClientRect().width < 150) c = c.parentElement;
+    const hl = c.getBoundingClientRect().left, hr = c.getBoundingClientRect().right;
+    const m = mores.find(m => { const r = m.getBoundingClientRect(); const cx = r.left + r.width / 2; return cx >= hl && cx <= hr; }) || mores[0];
+    let col = m;
+    while (col.parentElement && col.parentElement.getBoundingClientRect().width < (hr - hl) * 1.5) col = col.parentElement;
+    const copy = col.cloneNode(true);
+    copy.querySelectorAll('script,style,svg,img').forEach(e => e.remove());
+    html = copy.outerHTML.slice(0, 60000);
+    info.column = {box: box(col), tag: col.tagName, cls: String(col.className).slice(0, 80), anchors: col.querySelectorAll('a[href]').length, children: col.children.length};
+  }
+  return {info, html};
+}
+"""
+
+
 def collect_column_links(page, list_url: str, group: str, others: list[str], pause: float):
     """보드의 한 열(예: '학부')에서 '더보기'를 끝까지 누르고 카드 주소를 모은다. ({page_id: url}, 머리칸 숫자)"""
     page.goto(list_url, wait_until="networkidle")
@@ -319,6 +346,7 @@ def main():
     ap.add_argument("--group", default="학부", help="보드에서 읽을 열 이름 (기본: 학부)")
     ap.add_argument("--all-links", action="store_true", help="열을 가리지 않고 목록 페이지의 모든 링크를 열기 (예전 방식)")
     ap.add_argument("--only", default="", help="상세 페이지 하나만 읽어서 결과를 화면에 보여 주기 (구조 확인용)")
+    ap.add_argument("--debug-board", action="store_true", help="목록 보드의 '학부' 열 구조를 out/debug_board.html·.json 으로 저장 (구조 확인용)")
     args = ap.parse_args()
 
     OUT_DIR.mkdir(exist_ok=True)
@@ -343,6 +371,15 @@ def main():
                 print(json.dumps(shown, ensure_ascii=False, indent=2))
                 print(f"본문에서 지운 줄: {dropped}")
             print("out/debug_page.txt 저장 (공유 전에 개인정보가 없는지 확인해 주세요)")
+            return
+        if args.debug_board:
+            page.goto(args.url, wait_until="networkidle")
+            res = page.evaluate(DEBUG_BOARD_JS, [args.group])
+            browser.close()
+            (OUT_DIR / "debug_board.html").write_text(res["html"], encoding="utf-8")
+            (OUT_DIR / "debug_board.json").write_text(json.dumps(res["info"], ensure_ascii=False, indent=2), encoding="utf-8")
+            print(json.dumps(res["info"], ensure_ascii=False, indent=2)[:3000])
+            print("out/debug_board.html · debug_board.json 저장")
             return
         expected = None
         if args.all_links:
