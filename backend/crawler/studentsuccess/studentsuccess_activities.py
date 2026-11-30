@@ -1,0 +1,300 @@
+"""학생성공센터 'SKKU 비교과 가이드'(studentsuccess.oopy.io)에서 비교과 프로그램을 수집하는 도구.
+
+대상 (로그인이 필요 없는 공개 페이지)
+    https://studentsuccess.oopy.io/17091056-74bf-806d-8ba8-de94fd3d2466   참여 가능한 프로그램 목록
+    robots.txt: 전체 허용(/_private/ 만 제외). sitemap.xml 에는 첫 화면만 있어서 목록을 직접 연다.
+
+동작 방식
+- 쿠키·로그인 상태를 저장하지 않는 새 브라우저로 연다. 로그인은 하지 않는다.
+- 목록 페이지에서 '더보기' 버튼이 더 없을 때까지 누르고, 화면에 나온 상세 페이지 주소를 모두 모은다.
+- 상세 페이지를 하나씩 열어 칸(운영기간, 수강신청 상태, 참여대상, 핵심역량, 주관부서,
+  신청 시작일·마감일, 원본페이지 링크, 신청방법, 키워드)과 본문을 읽는다. 페이지마다 1.5초 쉰다.
+- 칸이 없는 페이지('비교과 프로그램이란?' 같은 안내 페이지)는 건너뛴다.
+- 본문은 텍스트로 저장하되, 회의 ID·암호, 화상회의 접속 링크, 이메일·전화번호, 문의·담당자 줄은 지운다.
+  이미지는 저장하지 않는다.
+- 결과는 out/ 폴더에 저장된다. out/ 은 .gitignore 에 들어 있어 커밋되지 않는다.
+  (확인한 뒤 팀에 공유할 파일만 backend/db/ 로 옮긴다)
+- 저장 전에 이메일·전화번호·학번(10자리 숫자) 모양이 남아 있는지 한 번 더 검사하고, 있으면 저장하지 않고 멈춘다.
+
+사용법 (backend/crawler/studentsuccess 폴더에서, venv 를 켠 상태로)
+    python studentsuccess_activities.py                # 화면 없이 실행
+    python studentsuccess_activities.py --show         # 브라우저 창을 보면서 실행
+    python studentsuccess_activities.py --limit 3      # 상세 페이지 3개만 열어 보기 (처음 시험용)
+    python studentsuccess_activities.py --debug-page   # 첫 상세 페이지의 화면 글자를 out/debug_page.txt 로 저장 (구조 확인용)
+
+결과
+    out/activities_undergrad.csv / .json   학부생 대상 + '완료' 아님 + 마감 안 지난 것 (AI팀에 넘길 후보)
+    out/activities_all.json                칸을 읽은 모든 상세 페이지 (대학원·완료 포함, 확인용)
+    out/activities_report.txt              모은 주소 수, 건너뛴 페이지, 참여대상·상태별 개수, 지운 본문 줄 수
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import sys
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+LIST_URL = "https://studentsuccess.oopy.io/17091056-74bf-806d-8ba8-de94fd3d2466"
+SITE = "https://studentsuccess.oopy.io"
+SOURCE = "학생성공센터 SKKU 비교과 가이드"
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))   # backend/crawler/privacy.py
+from privacy import PRIVACY_PATTERNS, privacy_check  # noqa: E402  개인정보 검사 (공용)
+OUT_DIR = HERE / "out"
+
+# 상세 페이지의 칸 이름 → 저장할 칸 이름
+LABELS = {
+    "운영기간": "period",
+    "수강신청 상태": "status",
+    "참여대상": "audience",
+    "핵심역량": "competencies",
+    "주관부서": "department",
+    "신청 시작일": "apply_start",
+    "신청 마감일": "apply_end",
+    "원본페이지 링크": "source_url",
+    "신청방법": "apply_url",
+    "키워드": "keywords",
+}
+EXTRA_LABELS = ["생성 일시", "상세 정보 보기"]      # 읽지는 않지만 본문 시작 위치를 찾을 때 쓴다
+COLUMNS = ["activity_id", "title", "category", *LABELS.values(), "body", "page_url", "source", "collected_at"]
+KEEP_STATUS = {"진행 중", "시작 전"}
+PAGE_ID_RE = re.compile(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|[0-9a-f]{32})")
+MORE_RE = re.compile(r"^\s*(더\s*보기|Load\s*more|Show\s*more)\s*$", re.I)
+FOOTER_MARKERS = ("COPYRIGHT", "Copyright", "ALL RIGHTS RESERVED", "Powered by oopy")
+
+# 본문에서 지울 줄: 화상회의 접속 정보, 연락처, 문의·담당자
+DROP_LINE_RES = [
+    re.compile(r"(회의\s*ID|미팅\s*ID|Meeting\s*ID|암호|비밀번호|패스워드|passcode|password|\bPW\b)", re.I),
+    re.compile(r"(zoom\.us/(j|w|launch|my)/|webex\.com/meet|meet\.google\.com/|pwd=)", re.I),
+    re.compile(r"^\s*[-·•※*]?\s*(문의|담당자?|연락처|Contact)\b", re.I),
+    re.compile(r"\(?\b0\d{1,2}\)?[\s.-]?\d{3,4}[\s.-]\d{4}\b"),     # 02-760-0000, 031)290-0000, 010 0000 0000
+    *PRIVACY_PATTERNS.values(),
+]
+
+# 상세 페이지에서 칸 이름(라벨) 옆의 값을 읽는다.
+# 라벨 글자만 들어 있는 가장 안쪽 요소를 찾고, 그 요소(또는 부모)의 바로 다음 형제 요소를 값으로 본다.
+# 값 안의 가장 안쪽 요소 글자를 하나씩 모아서, '학부' '대학원' 처럼 여러 개인 값을 나눠 읽는다.
+EXTRACT_JS = r"""
+(labels) => {
+  const clean = s => (s || '').replace(/\s+/g, ' ').trim();
+  const leaves = [...document.querySelectorAll('body *')].filter(e => e.children.length === 0);
+  const isLabel = t => labels.includes(clean(t));
+  const out = {};
+  for (const label of labels) {
+    const el = leaves.find(e => clean(e.textContent) === label);
+    if (!el) continue;
+    let value = null;
+    for (let node = el, i = 0; node && i < 4; node = node.parentElement, i++) {
+      const sib = node.nextElementSibling;
+      if (sib) { value = sib; break; }
+    }
+    if (!value) { out[label] = {texts: [], hrefs: []}; continue; }
+    const parts = [...value.querySelectorAll('*')].filter(e => e.children.length === 0)
+      .map(e => clean(e.textContent)).filter(Boolean);
+    if (!parts.length && clean(value.textContent)) parts.push(clean(value.textContent));
+    // 값 칸이 비어 있어 옆 칸의 라벨을 잘못 집은 경우는 빈 값으로 둔다
+    if (parts.some(isLabel)) { out[label] = {texts: [], hrefs: []}; continue; }
+    const hrefs = [...value.querySelectorAll('a[href]')].map(a => a.href);
+    out[label] = {texts: [...new Set(parts)], hrefs: [...new Set(hrefs)]};
+  }
+  const h1 = document.querySelector('h1');
+  return {fields: out, title: clean(h1 ? h1.textContent : document.title), text: document.body.innerText};
+}
+"""
+
+LINKS_JS = "() => [...document.querySelectorAll('a[href]')].map(a => a.href)"
+
+
+def page_id(url: str) -> str | None:
+    if not url.startswith(SITE):
+        return None
+    m = PAGE_ID_RE.search(url.split("?")[0].split("#")[0])
+    return m.group(1).replace("-", "") if m else None
+
+
+def collect_links(page, list_url: str, pause: float) -> dict[str, str]:
+    """목록 페이지에서 '더보기'를 끝까지 누르고 상세 페이지 주소를 모은다. {page_id: url}"""
+    page.goto(list_url, wait_until="networkidle")
+    links: dict[str, str] = {}
+    self_id = page_id(list_url)
+    stable = 0
+    for _ in range(60):                       # 무한히 누르지 않도록 최대 60번
+        for href in page.evaluate(LINKS_JS):
+            pid = page_id(href)
+            if pid and pid != self_id:
+                links.setdefault(pid, href.split("?")[0].split("#")[0])
+        page.mouse.wheel(0, 20000)
+        clicked = 0
+        buttons = page.get_by_text(MORE_RE)
+        for i in range(buttons.count()):
+            b = buttons.nth(i)
+            try:
+                if b.is_visible():
+                    b.click(timeout=3000)
+                    clicked += 1
+                    page.wait_for_timeout(int(pause * 1000))
+            except Exception:
+                pass
+        before = len(links)
+        for href in page.evaluate(LINKS_JS):
+            pid = page_id(href)
+            if pid and pid != self_id:
+                links.setdefault(pid, href.split("?")[0].split("#")[0])
+        stable = stable + 1 if (clicked == 0 and len(links) == before) else 0
+        if stable >= 2:
+            break
+        page.wait_for_timeout(500)
+    return links
+
+
+def to_date(s: str) -> str:
+    """'2026년 11월 25일' → '2026-11-25'. 모양이 다르면 원문 그대로."""
+    m = re.search(r"(\d{4})\s*[년./-]\s*(\d{1,2})\s*[월./-]\s*(\d{1,2})", s or "")
+    return f"{int(m[1]):04d}-{int(m[2]):02d}-{int(m[3]):02d}" if m else (s or "")
+
+
+def clean_body(text: str, field_texts: list[str]) -> tuple[str, int]:
+    """페이지 글자에서 칸 영역 뒤의 본문만 남기고, 지워야 할 줄을 지운다. (본문, 지운 줄 수)"""
+    lines = [ln.strip() for ln in text.splitlines()]
+    markers = set(LABELS) | set(EXTRA_LABELS) | {t for t in field_texts if t}
+    # 칸 이름·값이 처음 나온 위치 중 가장 뒤 = 칸 영역의 끝. (본문에 신청 링크가 다시 나와도 그 뒤로 밀리지 않게 '처음' 위치만 본다)
+    first: dict[str, int] = {}
+    for i, ln in enumerate(lines[:150]):
+        if ln in markers:
+            first.setdefault(ln, i)
+    start = max(first.values(), default=-1) + 1
+    body, dropped = [], 0
+    for ln in lines[start:]:
+        if any(m in ln for m in FOOTER_MARKERS):
+            break
+        if any(p.search(ln) for p in DROP_LINE_RES):
+            dropped += 1
+            continue
+        body.append(ln)
+    out = re.sub(r"\n{3,}", "\n\n", "\n".join(body)).strip()
+    return out, dropped
+
+
+def parse_detail(page, url: str, collected_at: str) -> tuple[dict | None, int]:
+    page.goto(url, wait_until="networkidle")
+    data = page.evaluate(EXTRACT_JS, list(LABELS) + EXTRA_LABELS)
+    f = data["fields"]
+    if not any(label in f for label in ("참여대상", "신청 마감일", "수강신청 상태")):
+        return None, 0                         # 비교과 상세 페이지가 아님 (안내 페이지 등)
+    row = {c: "" for c in COLUMNS}
+    for label, col in LABELS.items():
+        v = f.get(label, {"texts": [], "hrefs": []})
+        if col in ("source_url", "apply_url"):
+            row[col] = (v["hrefs"] or v["texts"] or [""])[0]
+        else:
+            row[col] = "; ".join(v["texts"])
+    row["apply_start"], row["apply_end"] = to_date(row["apply_start"]), to_date(row["apply_end"])
+    row["status"] = row["status"].replace("●", "").strip()
+    row["title"] = data["title"]
+    m = re.match(r"^\s*\[([^\]]+)\]", row["title"])
+    row["category"] = m[1].strip() if m else ""
+    all_texts = [t for v in f.values() for t in v["texts"]] + [data["title"]]
+    row["body"], dropped = clean_body(data["text"], all_texts)
+    row["activity_id"] = page_id(url) or ""
+    row["page_url"], row["source"], row["collected_at"] = url, SOURCE, collected_at
+    return row, dropped
+
+
+def keep_for_undergrad(r: dict, today: str) -> bool:
+    audience = [a.strip() for a in r["audience"].split(";")]
+    not_expired = not re.match(r"\d{4}-\d{2}-\d{2}$", r["apply_end"]) or r["apply_end"] >= today
+    return "학부" in audience and r["status"] in KEEP_STATUS and not_expired
+
+
+def save_csv(path: Path, rows: list[dict]):
+    with path.open("w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=COLUMNS)
+        w.writeheader()
+        w.writerows(rows)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--url", default=LIST_URL, help="목록 페이지 주소")
+    ap.add_argument("--show", action="store_true", help="브라우저 창을 띄워서 실행")
+    ap.add_argument("--limit", type=int, default=0, help="상세 페이지를 이 개수만 열기 (0 = 전부)")
+    ap.add_argument("--pause", type=float, default=1.5, help="페이지 사이에 쉬는 초")
+    ap.add_argument("--debug-page", action="store_true", help="첫 상세 페이지 글자를 out/debug_page.txt 로 저장")
+    ap.add_argument("--browser", default="", help="크롬 실행 파일 경로 (playwright 브라우저 대신 쓸 때)")
+    args = ap.parse_args()
+
+    OUT_DIR.mkdir(exist_ok=True)
+    collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    today = date.today().isoformat()
+    rows, skipped, dropped_total = [], [], 0
+
+    with sync_playwright() as p:
+        launch = {"headless": not args.show}
+        if args.browser:
+            launch["executable_path"] = args.browser
+        browser = p.chromium.launch(**launch)
+        page = browser.new_context().new_page()     # 쿠키·로그인 상태를 저장하지 않는 새 창
+        links = collect_links(page, args.url, args.pause)
+        print(f"목록에서 찾은 페이지 주소: {len(links)}개")
+        targets = list(links.values())[: args.limit or None]
+        for i, url in enumerate(targets, 1):
+            try:
+                row, dropped = parse_detail(page, url, collected_at)
+            except Exception as e:                   # 한 페이지가 실패해도 나머지는 계속
+                skipped.append(f"{url} (오류 {e.__class__.__name__})")
+                continue
+            if args.debug_page and i == 1:
+                (OUT_DIR / "debug_page.txt").write_text(page.evaluate("() => document.body.innerText"), encoding="utf-8")
+                print("out/debug_page.txt 저장 (공유 전에 개인정보가 없는지 확인해 주세요)")
+            if row is None:
+                skipped.append(f"{url} (비교과 칸 없음)")
+            else:
+                rows.append(row)
+                dropped_total += dropped
+                print(f"  [{i}/{len(targets)}] {row['status'] or '-'} | {row['audience'] or '-'} | {row['title'][:40]}")
+            page.wait_for_timeout(int(args.pause * 1000))
+        browser.close()
+
+    hits = privacy_check(rows, code_col="activity_id", name_col="title")
+    if hits:
+        print("개인정보로 보이는 값이 남아 있어 저장하지 않았습니다. 위치:")
+        print("\n".join("  - " + h for h in hits[:30]))
+        sys.exit(1)
+
+    undergrad = [r for r in rows if keep_for_undergrad(r, today)]
+    save_csv(OUT_DIR / "activities_undergrad.csv", undergrad)
+    (OUT_DIR / "activities_undergrad.json").write_text(json.dumps(undergrad, ensure_ascii=False, indent=2), encoding="utf-8")
+    (OUT_DIR / "activities_all.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    def count(col):
+        c: dict[str, int] = {}
+        for r in rows:
+            for v in (r[col].split("; ") if r[col] else ["(빈칸)"]):
+                c[v] = c.get(v, 0) + 1
+        return ", ".join(f"{k} {n}" for k, n in sorted(c.items(), key=lambda x: -x[1]))
+
+    empty = {col: sum(1 for r in rows if not r[col]) for col in COLUMNS}
+    report = [
+        f"수집 시각: {collected_at}",
+        f"목록 주소: {args.url}",
+        f"찾은 페이지 주소: {len(links)} / 연 페이지: {len(targets)}",
+        f"칸을 읽은 비교과: {len(rows)} / 학부 대상·진행 중·마감 전: {len(undergrad)}",
+        f"참여대상: {count('audience')}",
+        f"수강신청 상태: {count('status')}",
+        f"본문에서 지운 줄(접속 정보·연락처 등): {dropped_total}",
+        "빈 칸 개수: " + ", ".join(f"{k} {v}" for k, v in empty.items() if v),
+        f"건너뛴 페이지 {len(skipped)}개:",
+        *("  - " + s for s in skipped),
+    ]
+    (OUT_DIR / "activities_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
+    print("\n".join(report[:8]))
+    print(f"저장: {OUT_DIR}/activities_undergrad.csv · .json, activities_all.json, activities_report.txt")
+
+
+if __name__ == "__main__":
+    main()
