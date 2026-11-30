@@ -184,14 +184,16 @@ python gls_prereqs.py           # 학기는 계획서 창의 '학년도/학기' 
 
 ```bash
 cd backend/crawler/studentsuccess
-python studentsuccess_activities.py --limit 3 --debug-page   # 처음: 3개만 열어 결과 모양 확인
+python studentsuccess_activities.py --only <상세 페이지 주소>   # 처음: 한 페이지만 읽어 칸이 잘 읽히는지 확인
+python studentsuccess_activities.py --limit 3                # 학부 열에서 3개만 열어 보기
 python studentsuccess_activities.py                          # 전체
 cat out/activities_report.txt
 ```
 
 - 챌린지스퀘어는 킹고 로그인이 필요하지만, 학생성공센터가 같은 프로그램을 공개 페이지(노션 기반 oopy 사이트)에 정리해 둔다. 노션 Term project 의 Structure > 비교과에도 이 사이트가 링크돼 있다.
 - robots.txt: 전체 허용(`/_private/` 만 제외), 쉬는 시간 지정 없음. sitemap.xml 에는 첫 화면만 있어서 목록 페이지를 직접 연다.
-- 목록에서 '더보기'를 끝까지 누른 뒤 상세 페이지를 하나씩 연다(페이지마다 1.5초 쉼). 칸이 없는 안내 페이지는 건너뛴다.
+- 목록 페이지의 '신청 중인 비교과 프로그램 리스트' 보드에서 **'학부' 열의 카드만** 읽는다(열 안의 '더보기'를 끝까지 누름). 목록 페이지 전체에는 지난 프로그램·달력 등 링크가 800개 넘게 있어서 열로 거른다. 보고서에 열 머리칸 숫자(예: 학부 63)와 모은 개수를 같이 적는다.
+- 상세 페이지는 하나씩 연다(페이지마다 1.5초 쉼). 칸이 없는 안내 페이지는 건너뛴다.
 - 본문은 텍스트로 저장하되 회의 ID·암호, 화상회의 링크, 이메일·전화번호, 문의·담당자 줄은 지운다. 이미지는 저장하지 않는다.
 - 결과: `out/activities_undergrad.csv·json` (참여대상에 학부가 있고, 상태가 '진행 중'·'시작 전'이고, 마감이 안 지난 것 → AI팀에 넘길 후보), `out/activities_all.json` (대학원·완료 포함 전체, 확인용), `out/activities_report.txt`
 - 학교 전체 프로그램이라 소프트웨어와 관계없는 것도 섞여 있다. 학생에게 맞는 활동을 고르는 건 AI(GPT) 단계에서 한다.

@@ -6,7 +6,9 @@
 
 동작 방식
 - 쿠키·로그인 상태를 저장하지 않는 새 브라우저로 연다. 로그인은 하지 않는다.
-- 목록 페이지에서 '더보기' 버튼이 더 없을 때까지 누르고, 화면에 나온 상세 페이지 주소를 모두 모은다.
+- 목록 페이지의 '신청 중인 비교과 프로그램 리스트' 보드에서 '학부' 열의 카드만 읽는다.
+  열 안의 '더보기'를 끝까지 누르고, 열 머리칸의 숫자(예: 학부 63)와 모은 개수를 비교해 보고서에 적는다.
+  (목록 페이지에는 지난 프로그램·달력 등 링크가 800개 넘게 있어서, 열을 가리지 않으면 엉뚱한 페이지까지 연다)
 - 상세 페이지를 하나씩 열어 칸(운영기간, 수강신청 상태, 참여대상, 핵심역량, 주관부서,
   신청 시작일·마감일, 원본페이지 링크, 신청방법, 키워드)과 본문을 읽는다. 페이지마다 1.5초 쉰다.
 - 칸이 없는 페이지('비교과 프로그램이란?' 같은 안내 페이지)는 건너뛴다.
@@ -20,7 +22,9 @@
     python studentsuccess_activities.py                # 화면 없이 실행
     python studentsuccess_activities.py --show         # 브라우저 창을 보면서 실행
     python studentsuccess_activities.py --limit 3      # 상세 페이지 3개만 열어 보기 (처음 시험용)
+    python studentsuccess_activities.py --only <상세 페이지 주소>   # 한 페이지만 읽어 결과를 화면에 보여 주기 (구조 확인용)
     python studentsuccess_activities.py --debug-page   # 첫 상세 페이지의 화면 글자를 out/debug_page.txt 로 저장 (구조 확인용)
+    python studentsuccess_activities.py --all-links    # 열을 가리지 않고 모든 링크를 여는 예전 방식 (열을 못 찾을 때만)
 
 결과
     out/activities_undergrad.csv / .json   학부생 대상 + '완료' 아님 + 마감 안 지난 것 (AI팀에 넘길 후보)
@@ -109,6 +113,47 @@ EXTRACT_JS = r"""
 
 LINKS_JS = "() => [...document.querySelectorAll('a[href]')].map(a => a.href)"
 
+# 보드(칸반)에서 한 묶음(예: '학부') 열의 카드 주소만 읽는다.
+# 1) 글자가 정확히 '학부'인 요소를 찾고, 폭이 150px 이상이 될 때까지 부모로 올라가 그 열의 머리칸을 정한다.
+# 2) 머리칸에서 위로 올라가 '대학원' 머리칸과 카드 링크가 함께 들어 있는 가장 작은 요소 = 보드 전체.
+# 3) 보드 안의 링크 중, 가운데 x 좌표가 머리칸 폭 안에 있고 머리칸보다 아래 있는 것만 고른다.
+#    (노션 보드는 머리칸 줄과 카드 줄이 따로 그려지는 경우가 있어서 화면 위치로 맞춘다)
+COLUMN_JS = r"""
+([group, others, click]) => {
+  const clean = s => (s || '').replace(/\s+/g, ' ').trim();
+  const leafWith = (root, t) => [...root.querySelectorAll('*')].some(e => e.children.length === 0 && clean(e.textContent) === t);
+  const heads = [...document.querySelectorAll('body *')].filter(e => e.children.length === 0 && clean(e.textContent) === group);
+  const found = [];
+  for (const h of heads) {
+    let cell = h;
+    while (cell.parentElement && cell.getBoundingClientRect().width < 150) cell = cell.parentElement;
+    const hr = cell.getBoundingClientRect();
+    const isBoard = el => others.some(o => leafWith(el, o)) && el.querySelector('a[href]');
+    let board = cell;
+    while (board.parentElement && !isBoard(board)) board = board.parentElement;
+    if (!isBoard(board)) continue;      // 다른 묶음 머리칸과 카드 링크가 함께 있어야 보드
+    const m = clean(cell.textContent).match(new RegExp(group + '\\s*(\\d+)'));
+    const links = [...board.querySelectorAll('a[href]')].filter(a => {
+      const r = a.getBoundingClientRect(); const cx = r.left + r.width / 2;
+      return r.width > 0 && cx >= hr.left && cx <= hr.right && r.top >= hr.top;
+    }).map(a => a.href);
+    // click 이 true 면 이 열 안의 '더보기' 버튼을 누른다
+    let clicked = 0;
+    if (click) {
+      for (const leaf of board.querySelectorAll('*')) {
+        if (leaf.children.length || !/^(더\s*보기|Load\s*more|Show\s*more)$/i.test(clean(leaf.textContent))) continue;
+        const b = leaf.closest('button,[role=button]') || leaf;
+        const r = b.getBoundingClientRect(); const cx = r.left + r.width / 2;
+        if (r.width > 0 && cx >= hr.left && cx <= hr.right && r.top >= hr.top) { b.click(); clicked++; }
+      }
+    }
+    found.push({count: m ? Number(m[1]) : null, links, clicked, left: hr.left, right: hr.right, top: hr.top});
+  }
+  found.sort((a, b) => b.links.length - a.links.length);
+  return found[0] || null;
+}
+"""
+
 
 def page_id(url: str) -> str | None:
     if not url.startswith(SITE):
@@ -150,6 +195,34 @@ def collect_links(page, list_url: str, pause: float) -> dict[str, str]:
             break
         page.wait_for_timeout(500)
     return links
+
+
+def collect_column_links(page, list_url: str, group: str, others: list[str], pause: float):
+    """보드의 한 열(예: '학부')에서 '더보기'를 끝까지 누르고 카드 주소를 모은다. ({page_id: url}, 머리칸 숫자)"""
+    page.goto(list_url, wait_until="networkidle")
+    links: dict[str, str] = {}
+    expected = None
+    stable = 0
+    for _ in range(40):
+        col = page.evaluate(COLUMN_JS, [group, others, True])
+        if not col:
+            page.mouse.wheel(0, 1500)          # 보드가 아직 안 그려졌으면 조금 내려 본다
+            page.wait_for_timeout(int(pause * 1000))
+            continue
+        expected = col["count"] or expected
+        before = len(links)
+        for href in col["links"]:
+            pid = page_id(href)
+            if pid:
+                links.setdefault(pid, href.split("?")[0].split("#")[0])
+        if expected and len(links) >= expected:
+            break
+        stable = stable + 1 if (col["clicked"] == 0 and len(links) == before) else 0
+        if stable >= 3:
+            break
+        page.mouse.wheel(0, 1200)               # 열 아래쪽 카드가 나중에 그려지는 경우를 위해 조금씩 내린다
+        page.wait_for_timeout(int(pause * 1000))
+    return links, expected
 
 
 def to_date(s: str) -> str:
@@ -226,6 +299,9 @@ def main():
     ap.add_argument("--pause", type=float, default=1.5, help="페이지 사이에 쉬는 초")
     ap.add_argument("--debug-page", action="store_true", help="첫 상세 페이지 글자를 out/debug_page.txt 로 저장")
     ap.add_argument("--browser", default="", help="크롬 실행 파일 경로 (playwright 브라우저 대신 쓸 때)")
+    ap.add_argument("--group", default="학부", help="보드에서 읽을 열 이름 (기본: 학부)")
+    ap.add_argument("--all-links", action="store_true", help="열을 가리지 않고 목록 페이지의 모든 링크를 열기 (예전 방식)")
+    ap.add_argument("--only", default="", help="상세 페이지 하나만 읽어서 결과를 화면에 보여 주기 (구조 확인용)")
     args = ap.parse_args()
 
     OUT_DIR.mkdir(exist_ok=True)
@@ -239,8 +315,27 @@ def main():
             launch["executable_path"] = args.browser
         browser = p.chromium.launch(**launch)
         page = browser.new_context().new_page()     # 쿠키·로그인 상태를 저장하지 않는 새 창
-        links = collect_links(page, args.url, args.pause)
-        print(f"목록에서 찾은 페이지 주소: {len(links)}개")
+        if args.only:
+            row, dropped = parse_detail(page, args.only, collected_at)
+            (OUT_DIR / "debug_page.txt").write_text(page.evaluate("() => document.body.innerText"), encoding="utf-8")
+            browser.close()
+            if row is None:
+                print("이 페이지에서 비교과 칸(참여대상·신청 마감일·수강신청 상태)을 찾지 못했습니다. out/debug_page.txt 를 확인해 주세요.")
+            else:
+                shown = {k: (v[:300] + " …") if k == "body" and len(v) > 300 else v for k, v in row.items()}
+                print(json.dumps(shown, ensure_ascii=False, indent=2))
+                print(f"본문에서 지운 줄: {dropped}")
+            print("out/debug_page.txt 저장 (공유 전에 개인정보가 없는지 확인해 주세요)")
+            return
+        expected = None
+        if args.all_links:
+            links = collect_links(page, args.url, args.pause)
+        else:
+            others = [g for g in ("학부", "대학원", "외국인") if g != args.group]
+            links, expected = collect_column_links(page, args.url, args.group, others, args.pause)
+        print(f"목록에서 찾은 페이지 주소: {len(links)}개" + (f" (보드 '{args.group}' 머리칸 숫자: {expected})" if expected else ""))
+        if not links:
+            print("주소를 하나도 못 찾았습니다. --show 로 화면을 보거나 --all-links 로 다시 해 보세요.")
         targets = list(links.values())[: args.limit or None]
         for i, url in enumerate(targets, 1):
             try:
@@ -282,7 +377,7 @@ def main():
     report = [
         f"수집 시각: {collected_at}",
         f"목록 주소: {args.url}",
-        f"찾은 페이지 주소: {len(links)} / 연 페이지: {len(targets)}",
+        f"찾은 페이지 주소: {len(links)}" + (f" (보드 머리칸 숫자 {expected})" if expected else "") + f" / 연 페이지: {len(targets)}",
         f"칸을 읽은 비교과: {len(rows)} / 학부 대상·진행 중·마감 전: {len(undergrad)}",
         f"참여대상: {count('audience')}",
         f"수강신청 상태: {count('status')}",
@@ -293,6 +388,9 @@ def main():
     ]
     (OUT_DIR / "activities_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
     print("\n".join(report[:8]))
+    if skipped:
+        print(f"건너뛴 페이지 {len(skipped)}개 (앞의 5개):")
+        print("\n".join("  - " + x for x in skipped[:5]))
     print(f"저장: {OUT_DIR}/activities_undergrad.csv · .json, activities_all.json, activities_report.txt")
 
 
