@@ -1,0 +1,39 @@
+{
+  "mapping": [
+    {
+      "student_id": "S006",
+      "conditions": {
+        "A": "on",
+        "B": "off"
+      }
+    },
+    {
+      "student_id": "S012",
+      "conditions": {
+        "A": "on",
+        "B": "off"
+      }
+    },
+    {
+      "student_id": "S013",
+      "conditions": {
+        "A": "on",
+        "B": "off"
+      }
+    },
+    {
+      "student_id": "S009",
+      "conditions": {
+        "A": "off",
+        "B": "on"
+      }
+    },
+    {
+      "student_id": "S015",
+      "conditions": {
+        "A": "off",
+        "B": "on"
+      }
+    }
+  ]
+}

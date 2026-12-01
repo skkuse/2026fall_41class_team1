@@ -1,0 +1,123 @@
+{
+  "courses": [
+    {
+      "course_id": "SWE3025",
+      "fit_reason": "소프트웨어 취약점과 공격을 보안의 기본 원리부터 살펴보며, 악성 앱을 잡아내고 싶다는 관심을 구체화할 수 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "정보 보안의 가장 기본적인 주제(암호학, 네트워크 프로토콜, 소프트웨어 취약점 및 공격 등)"
+      ]
+    },
+    {
+      "course_id": "SWE3004",
+      "fit_reason": "프로세스와 메모리, 운영체제의 보안 관리를 통해 관심 분야인 시스템의 정상 동작과 보호 경계를 이해하는 기반을 쌓습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리, 보안 관리"
+      ]
+    },
+    {
+      "course_id": "SWE2024",
+      "fit_reason": "이수한 C·C++ 프로그래밍을 바탕으로 파일과 프로세스, 통신을 다뤄 보며 시스템 보안 분석의 실습 기반을 넓힙니다.",
+      "priority": "core",
+      "description_evidence": [
+        "파일 입출력, 프로세스, 프로세스 통신, 소켓, 쓰레드를 이용한 프로그램 개발"
+      ]
+    },
+    {
+      "course_id": "ESW4010",
+      "fit_reason": "인증과 접근 통제의 원리부터 공격·방어 실습까지 연결해 시스템 보호 경계에 관한 관심을 심화할 수 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "인증 및 엑세스 컨트등의 기초 이론",
+        "CTF를 통한 공격 및 방어 실습"
+      ]
+    },
+    {
+      "course_id": "ESW4012",
+      "fit_reason": "선택한 보이스피싱과 악성 앱 문제를 피싱, 악성코드 행위 및 실행 파일 분석이라는 공격자 관점에서 살펴봅니다.",
+      "priority": "core",
+      "description_evidence": [
+        "피싱/파밍/스미싱",
+        "악성코드 행위: 웜, 백도어, 키로거, 랜섬웨어, APT"
+      ]
+    },
+    {
+      "course_id": "LOCAL2026-d24160a029db",
+      "fit_reason": "정적·동적 분석 기법의 장단점을 비교하고 취약점을 찾아보며 악성 동작과 소프트웨어 약점을 분석하는 관심을 발전시킵니다.",
+      "priority": "core",
+      "description_evidence": [
+        "소프트웨어를 자동으로 분석하는 다양한 정적 및 동적 분석 기술",
+        "각 기술의 장단점 및 활용처"
+      ]
+    },
+    {
+      "course_id": "LOCAL2026-28b7099fbd99",
+      "fit_reason": "바이너리 리버싱부터 취약점 패치까지 이어지는 실습이 시스템의 약점을 직접 찾아보고 싶다는 관심과 맞닿아 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "바이너리 리버싱, 취약점 분석, 공격코드 작성, 취약점 패치 기술"
+      ]
+    },
+    {
+      "course_id": "SWE2001",
+      "fit_reason": "이미 배운 C·C++와 자료구조를 바탕으로 링커와 로더 등 시스템 소프트웨어를 이해해 실행 파일 분석의 기초를 다집니다.",
+      "priority": "support",
+      "description_evidence": [
+        "어셈블러, 전처리기(마이크로 프로세서), 링커/로우더",
+        "자료구조와 C/C++프로그래밍 언어에 대한 기본 지식이 도움이 될 것이다"
+      ]
+    },
+    {
+      "course_id": "SWE3005",
+      "fit_reason": "명령 실행과 프로세서 구조를 살펴보며 시스템 보안에서 실행 파일의 동작을 이해할 기반을 보완합니다.",
+      "priority": "support",
+      "description_evidence": [
+        "중앙처리 장치의 명령 실행 규칙을 지배하고 있는 계산 모델"
+      ]
+    },
+    {
+      "course_id": "SWE3022",
+      "fit_reason": "컴퓨터 간 통신과 프로토콜을 익혀 악성 앱의 통신이나 서버 보호를 이해하는 기반으로 연결할 수 있습니다.",
+      "priority": "support",
+      "description_evidence": [
+        "컴퓨터 대 컴퓨터 통신, 다양한 표준 인터페이스와 이들 을 보조하는 프로토콜"
+      ]
+    },
+    {
+      "course_id": "SWE3047",
+      "fit_reason": "악성 앱에 대한 관심과 1순위인 화면·앱 개발을 함께 고려해, 안드로이드 앱의 UX와 통신 구조를 직접 다뤄볼 수 있습니다.",
+      "priority": "support",
+      "description_evidence": [
+        "안드로이드 환경에서 자바를 이용한 모바일 앱",
+        "안드로이드 앱에서의 UX 디자인, 통신 방법"
+      ]
+    },
+    {
+      "course_id": "SWE3009",
+      "fit_reason": "인증과 키 관리에 쓰이는 암호 원리를 살펴보며 앱과 서버의 보호 경계에 관한 관심을 보완합니다.",
+      "priority": "support",
+      "description_evidence": [
+        "개인식별, 인증, 디지털 서명, 키 관리 등의 서비스들"
+      ]
+    },
+    {
+      "course_id": "LOCAL2026-6718f556a095",
+      "fit_reason": "악성코드 행위 탐지와 취약점 탐지에 딥러닝을 적용하는 연구를 살펴보며 악성 앱 분석 관심을 확장합니다.",
+      "priority": "explore",
+      "description_evidence": [
+        "악성코드 패밀리 분류 - 악성코드 행위 탐지",
+        "소스코드 상에서 알려진 취약점 탐지"
+      ]
+    },
+    {
+      "course_id": "LOCAL2026-ff29e85a9d29",
+      "fit_reason": "신뢰 실행 환경의 보안 메커니즘과 공격을 비교하며 격리와 보호 경계의 우회 조건에 관한 질문을 확장할 수 있습니다.",
+      "priority": "explore",
+      "description_evidence": [
+        "신뢰 실행 환경(TEE) 기술을 통한 민감데이터 및 AI 연산의 보호",
+        "TEE 기반 보안 메커니즘과 공격 기법"
+      ]
+    }
+  ]
+}

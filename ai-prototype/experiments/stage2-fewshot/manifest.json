@@ -1,0 +1,2308 @@
+{
+  "run_id": "live-2026-11-29T05-38-22-029Z-5f666e",
+  "started_at": "2026-11-29T05:38:22.123Z",
+  "status": "completed",
+  "cohort": "validation",
+  "student_ids": [
+    "S006",
+    "S012",
+    "S013",
+    "S009",
+    "S015"
+  ],
+  "repeats": 2,
+  "config": {
+    "model": "gpt-6.1-terra",
+    "effort": "high"
+  },
+  "stage1_fewshot": true,
+  "treatment": "2차 plan_few_shot on/off만 변경",
+  "planned_calls": 45,
+  "frozen_hashes": {
+    "ai/activities.mjs": "eaaa0df098adcbd6244bf952ae4c182fd46d741bbdcc9383968052d6ac152053",
+    "ai/cli.mjs": "3ca924667071bb7542eb78974c06f887ae68d7472265857acb702c86c397290f",
+    "ai/context.mjs": "a4f9d554a99f177b904db463396fbcc388b1fda7adbd5e6662fb1c8a103fddfa",
+    "ai/contracts.mjs": "530a927e3f336aa3eab0e7229a6fd3db1aafdc857e6c3a1170622eb14bfde0e6",
+    "ai/decision-examples.json": "e1e262ea72ff3c5b672a4e5498ffe2035b3f790e72162c0265a4c55a7968cc05",
+    "ai/evaluation.mjs": "b29d75a09213958d053b91a96e7cf82b53f8e36bbf9f3697e04a38c85adba6d9",
+    "ai/gate.mjs": "631b6cd2c3e80e27164b5375779a96c2b4a6caac8f61b9b47ae54d3791f4ecd2",
+    "ai/index.mjs": "3d0cfc4bb31b97aa6485cba16b8778840a0ea46442552a80370cdf7af463425c",
+    "ai/prepare.mjs": "cde6b035411367954090c64e856dda376785f80429b85526a3e245ceacce422e",
+    "ai/prompts/chat.txt": "a471d789f40296244f3701f352eff926d46ebd0df4776431f0cb957a326e53be",
+    "ai/prompts/explain.txt": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+    "ai/prompts/plan-grad.txt": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+    "ai/prompts/plan-industry.txt": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+    "ai/prompts/plan.txt": "a04deb93303f02769986aaa66cce50ef3b0b972b713a6276cd541d25b13ab77a",
+    "ai/prompts/select.txt": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+    "ai/README.md": "af4ab3df6b547a4a5af194bfd96f8639865aebe9cc1c636b459ec0bb4d0081ea",
+    "ai/request.mjs": "af22162c646a35c9dfd05ad4dda6daea92cf7eb9410dc9aa7945b9f672622b0a",
+    "data/courses.json": "d8ead6eedd0c643c4eda22ca918f9feaf94de8923709b27772676f048e925471",
+    "data/evaluation-split.json": "72cc037a7a05e765db7258bc8cc203ac4f7d8084675d6b04afc36bc0c38f1784",
+    "data/interest-definitions.json": "0c5b0f1155f84388c4050b55afe0e05b1df396ecd7f487c07f3f889d98be2302",
+    "data/survey.json": "634e70ff235c7fa02de59d3ed4ce21bf3bd7d8782fb9d2a060a224f0b5727c47",
+    "data/synthetic-students-50.json": "a0449b64323db656f7b7b7eeb01c25108338cd052ccadd0236e1bea7e0ca8103"
+  },
+  "quality_labels_available": false,
+  "cases": [
+    {
+      "student_id": "S006",
+      "field": "A",
+      "type": "JS",
+      "status": "completed",
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "student": {
+        "approach": {
+          "sum": -5,
+          "label": "S",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": -0.4166666666666667
+        },
+        "career": {
+          "sum": 3,
+          "label": "J",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.25
+        },
+        "field": "A",
+        "subfield_tags": [
+          "CV"
+        ],
+        "roles": [
+          "K",
+          "P"
+        ],
+        "semester": "2-1",
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "scenes": [
+        {
+          "id": "SC01",
+          "text": "자율주행차가 보행자를 알아보게 하기",
+          "field": "A",
+          "tag": "CV"
+        }
+      ],
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62"
+    },
+    {
+      "student_id": "S012",
+      "field": "E",
+      "type": "GS",
+      "status": "completed",
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "student": {
+        "approach": {
+          "sum": -3,
+          "label": "S",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": -0.25
+        },
+        "career": {
+          "sum": 0,
+          "label": "G",
+          "clarity": "경계",
+          "clarity_level": 1,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0
+        },
+        "field": "E",
+        "subfield_tags": [
+          "OS"
+        ],
+        "roles": [],
+        "semester": "4-1",
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "scenes": [
+        {
+          "id": "SC12",
+          "text": "컴퓨터가 더 빨리 켜지는 운영체제 만들기",
+          "field": "E",
+          "tag": "OS"
+        }
+      ],
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007"
+    },
+    {
+      "student_id": "S013",
+      "field": "W",
+      "type": "GM",
+      "status": "completed",
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "student": {
+        "approach": {
+          "sum": 4,
+          "label": "M",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.3333333333333333
+        },
+        "career": {
+          "sum": -2,
+          "label": "G",
+          "clarity": "경계",
+          "clarity_level": 1,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": -0.16666666666666666
+        },
+        "field": "W",
+        "subfield_tags": [
+          "Visualization"
+        ],
+        "roles": [],
+        "semester": "2-1",
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "scenes": [
+        {
+          "id": "SC13",
+          "text": "데이터를 한눈에 보는 대시보드 만들기",
+          "field": "W",
+          "tag": "Visualization"
+        },
+        {
+          "id": "SC01",
+          "text": "자율주행차가 보행자를 알아보게 하기",
+          "field": "A",
+          "tag": "CV"
+        }
+      ],
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e"
+    },
+    {
+      "student_id": "S009",
+      "field": "C",
+      "type": "JM",
+      "status": "completed",
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-2",
+        "horizon": 3,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "student": {
+        "approach": {
+          "sum": 4,
+          "label": "M",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.3333333333333333
+        },
+        "career": {
+          "sum": 1,
+          "label": "J",
+          "clarity": "경계",
+          "clarity_level": 1,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.08333333333333333
+        },
+        "field": "C",
+        "subfield_tags": [
+          "시스템 보안"
+        ],
+        "roles": [
+          "U",
+          "K"
+        ],
+        "semester": "3-2",
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "scenes": [
+        {
+          "id": "SC09",
+          "text": "악성 앱·보이스피싱 잡아내기",
+          "field": "C",
+          "tag": "시스템 보안"
+        }
+      ],
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681"
+    },
+    {
+      "student_id": "S015",
+      "field": "T",
+      "type": "GM",
+      "status": "completed",
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "student": {
+        "approach": {
+          "sum": 2,
+          "label": "M",
+          "clarity": "경계",
+          "clarity_level": 1,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.16666666666666666
+        },
+        "career": {
+          "sum": -1,
+          "label": "G",
+          "clarity": "경계",
+          "clarity_level": 1,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": -0.08333333333333333
+        },
+        "field": "T",
+        "subfield_tags": [
+          "양자컴퓨팅"
+        ],
+        "roles": [],
+        "semester": "3-1",
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "scenes": [
+        {
+          "id": "SC10",
+          "text": "양자컴퓨터에서 도는 프로그램 연구하기",
+          "field": "T",
+          "tag": "양자컴퓨팅"
+        }
+      ],
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72"
+    }
+  ],
+  "calls": [
+    {
+      "name": "S006.select",
+      "student_id": "S006",
+      "stage": "select",
+      "status": "completed",
+      "request_hash": "2c94b95caeaa781e0001c7243cbf97b9971d21323a6871959d0e36d6f36695a5",
+      "usage": [
+        {
+          "stage": "select",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+          "few_shot_count": 1,
+          "usage": {
+            "input_tokens": 26036,
+            "input_tokens_details": {
+              "cache_write_tokens": 24658,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 24658
+              },
+              "cached_tokens": 1375
+            },
+            "output_tokens": 1869,
+            "output_tokens_details": {
+              "reasoning_tokens": 798
+            },
+            "total_tokens": 27905
+          },
+          "response_id": "resp_0c854cda92585860016b0bba4f38c487d0a196bd5e12d4db1d",
+          "elapsed_ms": 23791,
+          "queue_wait_ms": 0,
+          "output_budget": 4500
+        }
+      ],
+      "started_at": "2026-11-29T05:38:22.172Z",
+      "completed_at": "2026-11-29T05:38:45.965Z"
+    },
+    {
+      "name": "S015.select",
+      "student_id": "S015",
+      "stage": "select",
+      "status": "completed",
+      "request_hash": "0e8d60a94dfe2ee9a9962b69003fdb8366e65a8fe38092c24822a6b5818c4993",
+      "usage": [
+        {
+          "stage": "select",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+          "few_shot_count": 1,
+          "usage": {
+            "input_tokens": 25809,
+            "input_tokens_details": {
+              "cache_write_tokens": 24431,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 24431
+              },
+              "cached_tokens": 1375
+            },
+            "output_tokens": 1421,
+            "output_tokens_details": {
+              "reasoning_tokens": 348
+            },
+            "total_tokens": 27230
+          },
+          "response_id": "resp_0ae8282a9d50b6ca016b0bba4f24bc87d098df274a6ffdbdca",
+          "elapsed_ms": 18986,
+          "queue_wait_ms": 0,
+          "output_budget": 4500
+        }
+      ],
+      "started_at": "2026-11-29T05:38:22.175Z",
+      "completed_at": "2026-11-29T05:38:41.165Z"
+    },
+    {
+      "name": "S009.select",
+      "student_id": "S009",
+      "stage": "select",
+      "status": "completed",
+      "request_hash": "6401cd398c7b394c6a40c901a1d448a74654e4925d3e64a46c31d96d402a292e",
+      "usage": [
+        {
+          "stage": "select",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+          "few_shot_count": 1,
+          "usage": {
+            "input_tokens": 26013,
+            "input_tokens_details": {
+              "cache_write_tokens": 24635,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 24635
+              },
+              "cached_tokens": 1375
+            },
+            "output_tokens": 1809,
+            "output_tokens_details": {
+              "reasoning_tokens": 568
+            },
+            "total_tokens": 27822
+          },
+          "response_id": "resp_02b0a4bd8b2e6f72016b0bba60fb0087d09cf75f6f5bbbe3da",
+          "elapsed_ms": 21584,
+          "queue_wait_ms": 18981,
+          "output_budget": 4500
+        }
+      ],
+      "started_at": "2026-11-29T05:38:41.160Z",
+      "completed_at": "2026-11-29T05:39:02.745Z"
+    },
+    {
+      "name": "S012.select",
+      "student_id": "S012",
+      "stage": "select",
+      "status": "completed",
+      "request_hash": "ddd5295f1fd414afe3d347a460c716c4dd47e49c1d2f26316ce3fb24b11f717b",
+      "usage": [
+        {
+          "stage": "select",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+          "few_shot_count": 1,
+          "usage": {
+            "input_tokens": 25808,
+            "input_tokens_details": {
+              "cache_write_tokens": 24430,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 24430
+              },
+              "cached_tokens": 1375
+            },
+            "output_tokens": 1244,
+            "output_tokens_details": {
+              "reasoning_tokens": 315
+            },
+            "total_tokens": 27052
+          },
+          "response_id": "resp_0582e81452b9c53d016b0bba65cc3887d080dabcc419e4fecc",
+          "elapsed_ms": 15202,
+          "queue_wait_ms": 23728,
+          "output_budget": 4500
+        }
+      ],
+      "started_at": "2026-11-29T05:38:45.961Z",
+      "completed_at": "2026-11-29T05:39:01.167Z"
+    },
+    {
+      "name": "S013.select",
+      "student_id": "S013",
+      "stage": "select",
+      "status": "completed",
+      "request_hash": "57d0d8471643de721d4dc71d24063f81c3f961facf2453fce009fde945cbe06e",
+      "usage": [
+        {
+          "stage": "select",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+          "few_shot_count": 1,
+          "usage": {
+            "input_tokens": 25998,
+            "input_tokens_details": {
+              "cache_write_tokens": 24620,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 24620
+              },
+              "cached_tokens": 1375
+            },
+            "output_tokens": 2238,
+            "output_tokens_details": {
+              "reasoning_tokens": 935
+            },
+            "total_tokens": 28236
+          },
+          "response_id": "resp_0f6f436b30c8a207016b0bba74fd3087d0b194f080379e2f86",
+          "elapsed_ms": 26045,
+          "queue_wait_ms": 38914,
+          "output_budget": 4500
+        }
+      ],
+      "started_at": "2026-11-29T05:39:01.161Z",
+      "completed_at": "2026-11-29T05:39:27.205Z"
+    },
+    {
+      "name": "S006.industry.on.r1",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "08961d75de6ee0593e6a9e9ad2a34048913da045c89e99ae5987059bfebda5cd",
+      "status": "completed",
+      "request_hash": "b623dd1474afb644b7310a6493f0813e74944c3b06f7eae2c71498bb737498c2",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7584,
+            "input_tokens_details": {
+              "cache_write_tokens": 7581,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7581
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1198,
+            "output_tokens_details": {
+              "reasoning_tokens": 886
+            },
+            "total_tokens": 8782
+          },
+          "response_id": "resp_039a322dcee57a99016b0bba8f9af487d0b6a9fec4604c58e8",
+          "elapsed_ms": 14897,
+          "queue_wait_ms": 0,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:39:27.448Z",
+      "completed_at": "2026-11-29T05:39:42.352Z"
+    },
+    {
+      "name": "S006.industry.off.r1",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "08961d75de6ee0593e6a9e9ad2a34048913da045c89e99ae5987059bfebda5cd",
+      "status": "completed",
+      "request_hash": "b278bae97577d6b3baba708f48c3a1c45a8cda63f3be642c47f5d5a97c91f633",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4471,
+            "input_tokens_details": {
+              "cache_write_tokens": 4468,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4468
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 810,
+            "output_tokens_details": {
+              "reasoning_tokens": 504
+            },
+            "total_tokens": 5281
+          },
+          "response_id": "resp_0e1a68cfd3da000f016b0bba8fa4c487d08cde1b98f0d06a22",
+          "elapsed_ms": 10814,
+          "queue_wait_ms": 0,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:39:27.441Z",
+      "completed_at": "2026-11-29T05:39:38.259Z"
+    },
+    {
+      "name": "S006.grad.on.r1",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "ea496f2b9443ba067a74a2ec13407bd3e3f9742cff1552058de14e0150d9596f",
+      "status": "completed",
+      "request_hash": "65adbf8de379be4b595246f15a602fe70e3d73debfb13163ff05ba5f9521bbf0",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7610,
+            "input_tokens_details": {
+              "cache_write_tokens": 7607,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7607
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1089,
+            "output_tokens_details": {
+              "reasoning_tokens": 770
+            },
+            "total_tokens": 8699
+          },
+          "response_id": "resp_0556d5adedfadf99016b0bba9e30a487d0b754ea4c57538233",
+          "elapsed_ms": 13329,
+          "queue_wait_ms": 14895,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:39:42.345Z",
+      "completed_at": "2026-11-29T05:39:55.679Z"
+    },
+    {
+      "name": "S006.grad.off.r1",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "ea496f2b9443ba067a74a2ec13407bd3e3f9742cff1552058de14e0150d9596f",
+      "status": "completed",
+      "request_hash": "bd9622a597bf8ff1fa9e27ab56cffff09c3c8ccc4c6dc8f39f6153c60cd76ecf",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4473,
+            "input_tokens_details": {
+              "cache_write_tokens": 4470,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4470
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1166,
+            "output_tokens_details": {
+              "reasoning_tokens": 737
+            },
+            "total_tokens": 5639
+          },
+          "response_id": "resp_05e2fe3a99f14a90016b0bba9a0e4887d0aa858e7d12897671",
+          "elapsed_ms": 14396,
+          "queue_wait_ms": 10805,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:39:38.254Z",
+      "completed_at": "2026-11-29T05:39:52.651Z"
+    },
+    {
+      "name": "S006.industry.off.r2",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "08961d75de6ee0593e6a9e9ad2a34048913da045c89e99ae5987059bfebda5cd",
+      "status": "completed",
+      "request_hash": "b278bae97577d6b3baba708f48c3a1c45a8cda63f3be642c47f5d5a97c91f633",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4471,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4468
+            },
+            "output_tokens": 774,
+            "output_tokens_details": {
+              "reasoning_tokens": 482
+            },
+            "total_tokens": 5245
+          },
+          "response_id": "resp_0cb444963b3b8aca016b0bbaa8744887d08a48ad5b2c050561",
+          "elapsed_ms": 10363,
+          "queue_wait_ms": 25193,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:39:52.648Z",
+      "completed_at": "2026-11-29T05:40:03.014Z"
+    },
+    {
+      "name": "S006.industry.on.r2",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "08961d75de6ee0593e6a9e9ad2a34048913da045c89e99ae5987059bfebda5cd",
+      "status": "completed",
+      "request_hash": "b623dd1474afb644b7310a6493f0813e74944c3b06f7eae2c71498bb737498c2",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7584,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7581
+            },
+            "output_tokens": 789,
+            "output_tokens_details": {
+              "reasoning_tokens": 516
+            },
+            "total_tokens": 8373
+          },
+          "response_id": "resp_0fbe6c86eb561fe1016b0bbab2d13c87d08e9d22672a67c621",
+          "elapsed_ms": 10069,
+          "queue_wait_ms": 35547,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:03.009Z",
+      "completed_at": "2026-11-29T05:40:13.083Z"
+    },
+    {
+      "name": "S006.grad.off.r2",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "ea496f2b9443ba067a74a2ec13407bd3e3f9742cff1552058de14e0150d9596f",
+      "status": "completed",
+      "request_hash": "bd9622a597bf8ff1fa9e27ab56cffff09c3c8ccc4c6dc8f39f6153c60cd76ecf",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4473,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4470
+            },
+            "output_tokens": 1197,
+            "output_tokens_details": {
+              "reasoning_tokens": 822
+            },
+            "total_tokens": 5670
+          },
+          "response_id": "resp_0d0476dccc3711be016b0bbaab72cc87d0a0ac6e5dae36e418",
+          "elapsed_ms": 15356,
+          "queue_wait_ms": 28213,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:39:55.673Z",
+      "completed_at": "2026-11-29T05:40:11.030Z"
+    },
+    {
+      "name": "S006.grad.on.r2",
+      "student_id": "S006",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+      "common_input_hash": "ea496f2b9443ba067a74a2ec13407bd3e3f9742cff1552058de14e0150d9596f",
+      "status": "completed",
+      "request_hash": "65adbf8de379be4b595246f15a602fe70e3d73debfb13163ff05ba5f9521bbf0",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7610,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7607
+            },
+            "output_tokens": 823,
+            "output_tokens_details": {
+              "reasoning_tokens": 516
+            },
+            "total_tokens": 8433
+          },
+          "response_id": "resp_0bb9a90840b6e5f1016b0bbabad3f087d0b0c11abc3f529828",
+          "elapsed_ms": 10691,
+          "queue_wait_ms": 43560,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:11.028Z",
+      "completed_at": "2026-11-29T05:40:21.722Z"
+    },
+    {
+      "name": "S012.industry.on.r1",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "037bb4ebc4f151d1bc03eb346e253fabe63d004848dcfbd4ab3a4a5e22e50ef2",
+      "status": "completed",
+      "request_hash": "adcfcec6b542c9e700884b191cfc40d4393ab740525995815b338a85d9def5ca",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 6940,
+            "input_tokens_details": {
+              "cache_write_tokens": 6937,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 6937
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 549,
+            "output_tokens_details": {
+              "reasoning_tokens": 362
+            },
+            "total_tokens": 7489
+          },
+          "response_id": "resp_0cbaf34b0bb89cde016b0bbac4ef6087d0a65e28643fe6020b",
+          "elapsed_ms": 7459,
+          "queue_wait_ms": 53573,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:21.043Z",
+      "completed_at": "2026-11-29T05:40:28.504Z"
+    },
+    {
+      "name": "S012.industry.off.r1",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "037bb4ebc4f151d1bc03eb346e253fabe63d004848dcfbd4ab3a4a5e22e50ef2",
+      "status": "completed",
+      "request_hash": "caa8adaaafba3c9bff435298906b4f4de258a733fceef45ffbe111010e68aef9",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 3827,
+            "input_tokens_details": {
+              "cache_write_tokens": 3824,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 3824
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 610,
+            "output_tokens_details": {
+              "reasoning_tokens": 393
+            },
+            "total_tokens": 4437
+          },
+          "response_id": "resp_0d4905ee276b14d0016b0bbabce1a887d0bec9c78b3ef1a4cd",
+          "elapsed_ms": 7969,
+          "queue_wait_ms": 45607,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:13.076Z",
+      "completed_at": "2026-11-29T05:40:21.048Z"
+    },
+    {
+      "name": "S012.grad.off.r1",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "0df857db7108097fbe1c2c18ae154c6fe4030a175b40e807fd906447a8ebd389",
+      "status": "completed",
+      "request_hash": "500df9a73b08c00063c64d03926a6b3413c7dc8f9c439b874467ba4b1bdda713",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 3831,
+            "input_tokens_details": {
+              "cache_write_tokens": 3828,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 3828
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 675,
+            "output_tokens_details": {
+              "reasoning_tokens": 441
+            },
+            "total_tokens": 4506
+          },
+          "response_id": "resp_0648c2bf7dd25319016b0bbac583ac87d0bed4896dbe2bfa48",
+          "elapsed_ms": 8669,
+          "queue_wait_ms": 54246,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:21.718Z",
+      "completed_at": "2026-11-29T05:40:30.389Z"
+    },
+    {
+      "name": "S012.grad.on.r1",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "0df857db7108097fbe1c2c18ae154c6fe4030a175b40e807fd906447a8ebd389",
+      "status": "completed",
+      "request_hash": "720206ff414771a4c181101244a8824a8a268108a4471d43dcdf020433720cb9",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 6968,
+            "input_tokens_details": {
+              "cache_write_tokens": 6965,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 6965
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 671,
+            "output_tokens_details": {
+              "reasoning_tokens": 459
+            },
+            "total_tokens": 7639
+          },
+          "response_id": "resp_009d6ed7dffa4bc0016b0bbacc526c87d0abd7dcf878b84e46",
+          "elapsed_ms": 10917,
+          "queue_wait_ms": 61016,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:28.501Z",
+      "completed_at": "2026-11-29T05:40:39.425Z"
+    },
+    {
+      "name": "S012.industry.off.r2",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "037bb4ebc4f151d1bc03eb346e253fabe63d004848dcfbd4ab3a4a5e22e50ef2",
+      "status": "completed",
+      "request_hash": "caa8adaaafba3c9bff435298906b4f4de258a733fceef45ffbe111010e68aef9",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 3827,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 3824
+            },
+            "output_tokens": 539,
+            "output_tokens_details": {
+              "reasoning_tokens": 306
+            },
+            "total_tokens": 4366
+          },
+          "response_id": "resp_0e33f4cd5b53347c016b0bbad7369487d0801705b9d069f620",
+          "elapsed_ms": 7131,
+          "queue_wait_ms": 71927,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:39.416Z",
+      "completed_at": "2026-11-29T05:40:46.549Z"
+    },
+    {
+      "name": "S012.industry.on.r2",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "037bb4ebc4f151d1bc03eb346e253fabe63d004848dcfbd4ab3a4a5e22e50ef2",
+      "status": "completed",
+      "request_hash": "adcfcec6b542c9e700884b191cfc40d4393ab740525995815b338a85d9def5ca",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 6940,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 6937
+            },
+            "output_tokens": 641,
+            "output_tokens_details": {
+              "reasoning_tokens": 458
+            },
+            "total_tokens": 7581
+          },
+          "response_id": "resp_097ac95734e4a172016b0bbad521ac87d0ab4ae49e9d7fef28",
+          "elapsed_ms": 8092,
+          "queue_wait_ms": 69840,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:37.328Z",
+      "completed_at": "2026-11-29T05:40:45.424Z"
+    },
+    {
+      "name": "S012.grad.on.r2",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "0df857db7108097fbe1c2c18ae154c6fe4030a175b40e807fd906447a8ebd389",
+      "status": "completed",
+      "request_hash": "720206ff414771a4c181101244a8824a8a268108a4471d43dcdf020433720cb9",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 6968,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 6965
+            },
+            "output_tokens": 508,
+            "output_tokens_details": {
+              "reasoning_tokens": 275
+            },
+            "total_tokens": 7476
+          },
+          "response_id": "resp_09749fb45660ab62016b0bbace2f6487d08ffc5031c10f5218",
+          "elapsed_ms": 6944,
+          "queue_wait_ms": 62898,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:30.385Z",
+      "completed_at": "2026-11-29T05:40:37.349Z"
+    },
+    {
+      "name": "S012.grad.off.r2",
+      "student_id": "S012",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "ac75c6a15b9253a25efee694b4a4479e08b6841c1b63c0ba419138e311bb6007",
+      "common_input_hash": "0df857db7108097fbe1c2c18ae154c6fe4030a175b40e807fd906447a8ebd389",
+      "status": "completed",
+      "request_hash": "500df9a73b08c00063c64d03926a6b3413c7dc8f9c439b874467ba4b1bdda713",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 3831,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 3828
+            },
+            "output_tokens": 599,
+            "output_tokens_details": {
+              "reasoning_tokens": 350
+            },
+            "total_tokens": 4430
+          },
+          "response_id": "resp_0616145e7ae19c47016b0bbadd37a487d0959320e9293a806e",
+          "elapsed_ms": 7812,
+          "queue_wait_ms": 77922,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:45.418Z",
+      "completed_at": "2026-11-29T05:40:53.232Z"
+    },
+    {
+      "name": "S013.industry.off.r1",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "11e0bee82629b8d4ce24079efa3320b6c9a335523b0a794d0add568ed781898f",
+      "status": "completed",
+      "request_hash": "1da82511bf2df4b94e4350cec28e3572c1d306663ab0b22a45bb75ff32d03813",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4717,
+            "input_tokens_details": {
+              "cache_write_tokens": 4714,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4714
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 929,
+            "output_tokens_details": {
+              "reasoning_tokens": 579
+            },
+            "total_tokens": 5646
+          },
+          "response_id": "resp_0c8098a7493fba3e016b0bbade599c87d0ba82dae94e205b6a",
+          "elapsed_ms": 11573,
+          "queue_wait_ms": 79046,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:46.545Z",
+      "completed_at": "2026-11-29T05:40:58.119Z"
+    },
+    {
+      "name": "S013.industry.on.r1",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "11e0bee82629b8d4ce24079efa3320b6c9a335523b0a794d0add568ed781898f",
+      "status": "completed",
+      "request_hash": "9d55f3be258fa1b662871425d78680c1206415fb5cb9676e61af8b12998e741b",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7830,
+            "input_tokens_details": {
+              "cache_write_tokens": 7827,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7827
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 669,
+            "output_tokens_details": {
+              "reasoning_tokens": 442
+            },
+            "total_tokens": 8499
+          },
+          "response_id": "resp_0f697fa5ca491a95016b0bbae5067c87d095fa615da732a363",
+          "elapsed_ms": 8580,
+          "queue_wait_ms": 85726,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:53.229Z",
+      "completed_at": "2026-11-29T05:41:01.812Z"
+    },
+    {
+      "name": "S013.grad.on.r1",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "40f6cceda655cc403fc7ced9626c5f1031aa0f59f3325ffb522181ded57950f8",
+      "status": "completed",
+      "request_hash": "88d85eab2d1b48e8e6c585a2588fb0432dab08ef71c56ac550c51d1684eed922",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7853,
+            "input_tokens_details": {
+              "cache_write_tokens": 7850,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7850
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1137,
+            "output_tokens_details": {
+              "reasoning_tokens": 893
+            },
+            "total_tokens": 8990
+          },
+          "response_id": "resp_0563b21b75bfdc79016b0bbae9e83887d084cc1a3980f31644",
+          "elapsed_ms": 14873,
+          "queue_wait_ms": 90612,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:40:58.116Z",
+      "completed_at": "2026-11-29T05:41:12.989Z"
+    },
+    {
+      "name": "S013.grad.off.r1",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "40f6cceda655cc403fc7ced9626c5f1031aa0f59f3325ffb522181ded57950f8",
+      "status": "completed",
+      "request_hash": "ee08745e1162fad0dc1ca8dcc8af2bac4b9dde04199a2cf33bb3f3bc154c0659",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4716,
+            "input_tokens_details": {
+              "cache_write_tokens": 4713,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4713
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 914,
+            "output_tokens_details": {
+              "reasoning_tokens": 583
+            },
+            "total_tokens": 5630
+          },
+          "response_id": "resp_09ba356ccb5ec848016b0bbaed9d6887d0a4e372d49c24418f",
+          "elapsed_ms": 11288,
+          "queue_wait_ms": 94304,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:01.808Z",
+      "completed_at": "2026-11-29T05:41:13.100Z"
+    },
+    {
+      "name": "S013.industry.on.r2",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "11e0bee82629b8d4ce24079efa3320b6c9a335523b0a794d0add568ed781898f",
+      "status": "completed",
+      "request_hash": "9d55f3be258fa1b662871425d78680c1206415fb5cb9676e61af8b12998e741b",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7830,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7827
+            },
+            "output_tokens": 904,
+            "output_tokens_details": {
+              "reasoning_tokens": 650
+            },
+            "total_tokens": 8734
+          },
+          "response_id": "resp_0b12bf84a8f2f6dc016b0bbaf8e7f487d0a87061ffe6a57dc5",
+          "elapsed_ms": 12783,
+          "queue_wait_ms": 105585,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:13.095Z",
+      "completed_at": "2026-11-29T05:41:25.888Z"
+    },
+    {
+      "name": "S013.industry.off.r2",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "11e0bee82629b8d4ce24079efa3320b6c9a335523b0a794d0add568ed781898f",
+      "status": "completed",
+      "request_hash": "1da82511bf2df4b94e4350cec28e3572c1d306663ab0b22a45bb75ff32d03813",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4717,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4714
+            },
+            "output_tokens": 957,
+            "output_tokens_details": {
+              "reasoning_tokens": 682
+            },
+            "total_tokens": 5674
+          },
+          "response_id": "resp_02bb1598e183ab9a016b0bbaf8c56087d09afeaeacabadeb87",
+          "elapsed_ms": 12885,
+          "queue_wait_ms": 105480,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:12.987Z",
+      "completed_at": "2026-11-29T05:41:25.885Z"
+    },
+    {
+      "name": "S013.grad.off.r2",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "40f6cceda655cc403fc7ced9626c5f1031aa0f59f3325ffb522181ded57950f8",
+      "status": "completed",
+      "request_hash": "ee08745e1162fad0dc1ca8dcc8af2bac4b9dde04199a2cf33bb3f3bc154c0659",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4716,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4713
+            },
+            "output_tokens": 787,
+            "output_tokens_details": {
+              "reasoning_tokens": 516
+            },
+            "total_tokens": 5503
+          },
+          "response_id": "resp_0905d3893b44fe31016b0bbb05ac8887d09c1296095dd7b459",
+          "elapsed_ms": 11156,
+          "queue_wait_ms": 118361,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:25.871Z",
+      "completed_at": "2026-11-29T05:41:37.030Z"
+    },
+    {
+      "name": "S013.grad.on.r2",
+      "student_id": "S013",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "3cbf1ddbc2d520851eefe075685a4986f1dcbce907c2f418fed829a40f6ebf9e",
+      "common_input_hash": "40f6cceda655cc403fc7ced9626c5f1031aa0f59f3325ffb522181ded57950f8",
+      "status": "completed",
+      "request_hash": "88d85eab2d1b48e8e6c585a2588fb0432dab08ef71c56ac550c51d1684eed922",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7853,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7850
+            },
+            "output_tokens": 1174,
+            "output_tokens_details": {
+              "reasoning_tokens": 926
+            },
+            "total_tokens": 9027
+          },
+          "response_id": "resp_0ff5c02192dd18ee016b0bbb11e01887d095d050fe9f7d2bbb",
+          "elapsed_ms": 14410,
+          "queue_wait_ms": 130559,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:38.079Z",
+      "completed_at": "2026-11-29T05:41:52.491Z"
+    },
+    {
+      "name": "S009.industry.on.r1",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "c0f54e3e78b01c2afb2af8a4b07417bf7180d2534c18cdb84ce05411410bc90f",
+      "status": "completed",
+      "request_hash": "c98febb6c11164113ab388e5691197907a99d38bd797c07171907c1cd2782c41",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7937,
+            "input_tokens_details": {
+              "cache_write_tokens": 7934,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7934
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 982,
+            "output_tokens_details": {
+              "reasoning_tokens": 680
+            },
+            "total_tokens": 8919
+          },
+          "response_id": "resp_0e6064933306610b016b0bbb05b3d487d0af26359fe6d08417",
+          "elapsed_ms": 12205,
+          "queue_wait_ms": 118357,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:25.875Z",
+      "completed_at": "2026-11-29T05:41:38.083Z"
+    },
+    {
+      "name": "S009.industry.off.r1",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "c0f54e3e78b01c2afb2af8a4b07417bf7180d2534c18cdb84ce05411410bc90f",
+      "status": "completed",
+      "request_hash": "31c380a32cb80d5a4199084d5402d1351c86d38f67387b13c8fa1be68e67bbc3",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4824,
+            "input_tokens_details": {
+              "cache_write_tokens": 4821,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4821
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 792,
+            "output_tokens_details": {
+              "reasoning_tokens": 477
+            },
+            "total_tokens": 5616
+          },
+          "response_id": "resp_0f42695a0c268d3f016b0bbb10d1c887d0b70261b75753c49f",
+          "elapsed_ms": 10020,
+          "queue_wait_ms": 129508,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:37.026Z",
+      "completed_at": "2026-11-29T05:41:47.047Z"
+    },
+    {
+      "name": "S009.grad.off.r1",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "b27c24f216cd0f1c938621901247038c532b2027f15078922074c4f00d33d424",
+      "status": "completed",
+      "request_hash": "95cb4126e743c2df1cae86866b2553e981d089bc070f0798cc802a7cdd6eddbb",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4829,
+            "input_tokens_details": {
+              "cache_write_tokens": 4826,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4826
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 748,
+            "output_tokens_details": {
+              "reasoning_tokens": 353
+            },
+            "total_tokens": 5577
+          },
+          "response_id": "resp_033f5617620059c7016b0bbb1adb4887d092eab4d563440f33",
+          "elapsed_ms": 9541,
+          "queue_wait_ms": 139524,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:47.045Z",
+      "completed_at": "2026-11-29T05:41:56.591Z"
+    },
+    {
+      "name": "S009.grad.on.r1",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "b27c24f216cd0f1c938621901247038c532b2027f15078922074c4f00d33d424",
+      "status": "completed",
+      "request_hash": "b7841264425ebd8e2e1c333edcae8c588aa03a58650e19ea75cb31f0f6ed865f",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7966,
+            "input_tokens_details": {
+              "cache_write_tokens": 7963,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7963
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 747,
+            "output_tokens_details": {
+              "reasoning_tokens": 442
+            },
+            "total_tokens": 8713
+          },
+          "response_id": "resp_0726fec73b171db9016b0bbb204b6487d09dcbd1a070bea409",
+          "elapsed_ms": 9735,
+          "queue_wait_ms": 144960,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:52.488Z",
+      "completed_at": "2026-11-29T05:42:02.231Z"
+    },
+    {
+      "name": "S009.industry.off.r2",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "c0f54e3e78b01c2afb2af8a4b07417bf7180d2534c18cdb84ce05411410bc90f",
+      "status": "completed",
+      "request_hash": "31c380a32cb80d5a4199084d5402d1351c86d38f67387b13c8fa1be68e67bbc3",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4824,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4821
+            },
+            "output_tokens": 730,
+            "output_tokens_details": {
+              "reasoning_tokens": 426
+            },
+            "total_tokens": 5554
+          },
+          "response_id": "resp_07cbf98223d1a867016b0bbb24639087d0887e19ee93658690",
+          "elapsed_ms": 10394,
+          "queue_wait_ms": 149053,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:41:56.584Z",
+      "completed_at": "2026-11-29T05:42:06.980Z"
+    },
+    {
+      "name": "S009.industry.on.r2",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "c0f54e3e78b01c2afb2af8a4b07417bf7180d2534c18cdb84ce05411410bc90f",
+      "status": "completed",
+      "request_hash": "c98febb6c11164113ab388e5691197907a99d38bd797c07171907c1cd2782c41",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7937,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7934
+            },
+            "output_tokens": 899,
+            "output_tokens_details": {
+              "reasoning_tokens": 619
+            },
+            "total_tokens": 8836
+          },
+          "response_id": "resp_099e7815d41ce790016b0bbb2a09ac87d0a07266e5f85d86cc",
+          "elapsed_ms": 11395,
+          "queue_wait_ms": 154689,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:02.221Z",
+      "completed_at": "2026-11-29T05:42:13.629Z"
+    },
+    {
+      "name": "S009.grad.on.r2",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "b27c24f216cd0f1c938621901247038c532b2027f15078922074c4f00d33d424",
+      "status": "completed",
+      "request_hash": "b7841264425ebd8e2e1c333edcae8c588aa03a58650e19ea75cb31f0f6ed865f",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7966,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7963
+            },
+            "output_tokens": 731,
+            "output_tokens_details": {
+              "reasoning_tokens": 436
+            },
+            "total_tokens": 8697
+          },
+          "response_id": "resp_0e51e831b9f55763016b0bbb2ecac087d0928b142b04d2407f",
+          "elapsed_ms": 10461,
+          "queue_wait_ms": 159436,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:06.976Z",
+      "completed_at": "2026-11-29T05:42:17.436Z"
+    },
+    {
+      "name": "S009.grad.off.r2",
+      "student_id": "S009",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "4f25e80a205b20ed075fb373e630ef5c461bbfe5d111fe3c3483abd1525ec681",
+      "common_input_hash": "b27c24f216cd0f1c938621901247038c532b2027f15078922074c4f00d33d424",
+      "status": "completed",
+      "request_hash": "95cb4126e743c2df1cae86866b2553e981d089bc070f0798cc802a7cdd6eddbb",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4829,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4826
+            },
+            "output_tokens": 953,
+            "output_tokens_details": {
+              "reasoning_tokens": 516
+            },
+            "total_tokens": 5782
+          },
+          "response_id": "resp_02137c05382da7c7016b0bbb356fc487d0843605c4ea7d338d",
+          "elapsed_ms": 12260,
+          "queue_wait_ms": 166078,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:13.615Z",
+      "completed_at": "2026-11-29T05:42:25.881Z"
+    },
+    {
+      "name": "S015.industry.on.r1",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "8db7ddb5b84c925ef8a191649ae9dca0aa5c3a15109b5ad8640ecbee824b66db",
+      "status": "completed",
+      "request_hash": "d60cb6000c1ceebda1057d1e67960e97d0c0f9c3a90ddc16951faec49606243e",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7270,
+            "input_tokens_details": {
+              "cache_write_tokens": 7267,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7267
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1016,
+            "output_tokens_details": {
+              "reasoning_tokens": 706
+            },
+            "total_tokens": 8286
+          },
+          "response_id": "resp_0c37158d7af966bb016b0bbb393efc87d08d304717abb1d3b9",
+          "elapsed_ms": 12649,
+          "queue_wait_ms": 169888,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:17.432Z",
+      "completed_at": "2026-11-29T05:42:30.082Z"
+    },
+    {
+      "name": "S015.industry.off.r1",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "8db7ddb5b84c925ef8a191649ae9dca0aa5c3a15109b5ad8640ecbee824b66db",
+      "status": "completed",
+      "request_hash": "ab467e4c4abd50939e18eed2df6f35fb0d073c455fca6f6299dbda82ec810c05",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4157,
+            "input_tokens_details": {
+              "cache_write_tokens": 4154,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4154
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 829,
+            "output_tokens_details": {
+              "reasoning_tokens": 516
+            },
+            "total_tokens": 4986
+          },
+          "response_id": "resp_0088e3d3bc0108e0016b0bbb41afe487d0a981807989ef8743",
+          "elapsed_ms": 10548,
+          "queue_wait_ms": 178330,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:25.874Z",
+      "completed_at": "2026-11-29T05:42:36.426Z"
+    },
+    {
+      "name": "S015.grad.on.r1",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 1,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "338730ca79527538d729fdb66856837ec0d5feb0cd7db23da010a7efab3149a3",
+      "status": "completed",
+      "request_hash": "69809107975e1394d6d7b8eb3bd80f9a55cfd0cc234563c7eff694c468769c76",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7294,
+            "input_tokens_details": {
+              "cache_write_tokens": 7291,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 7291
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 1116,
+            "output_tokens_details": {
+              "reasoning_tokens": 791
+            },
+            "total_tokens": 8410
+          },
+          "response_id": "resp_0d2373d2ccb00dee016b0bbb45e21887d0a146ff87cd3b16cc",
+          "elapsed_ms": 13489,
+          "queue_wait_ms": 182530,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:30.078Z",
+      "completed_at": "2026-11-29T05:42:43.571Z"
+    },
+    {
+      "name": "S015.grad.off.r1",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 1,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "338730ca79527538d729fdb66856837ec0d5feb0cd7db23da010a7efab3149a3",
+      "status": "completed",
+      "request_hash": "f154c38fa510583e1fee190af42901a5351bdd55f8e56760da043ab4f7a602bb",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4157,
+            "input_tokens_details": {
+              "cache_write_tokens": 4154,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 4154
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 770,
+            "output_tokens_details": {
+              "reasoning_tokens": 454
+            },
+            "total_tokens": 4927
+          },
+          "response_id": "resp_051793a2a13ff8a1016b0bbb53a87887d0a86eb9227c754bf5",
+          "elapsed_ms": 9762,
+          "queue_wait_ms": 196016,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:43.565Z",
+      "completed_at": "2026-11-29T05:42:53.330Z"
+    },
+    {
+      "name": "S015.industry.off.r2",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "8db7ddb5b84c925ef8a191649ae9dca0aa5c3a15109b5ad8640ecbee824b66db",
+      "status": "completed",
+      "request_hash": "ab467e4c4abd50939e18eed2df6f35fb0d073c455fca6f6299dbda82ec810c05",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4157,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4154
+            },
+            "output_tokens": 990,
+            "output_tokens_details": {
+              "reasoning_tokens": 649
+            },
+            "total_tokens": 5147
+          },
+          "response_id": "resp_0cade957aace0a45016b0bbb4c344487d0a020f0e514a3f094",
+          "elapsed_ms": 12017,
+          "queue_wait_ms": 188873,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:36.420Z",
+      "completed_at": "2026-11-29T05:42:48.440Z"
+    },
+    {
+      "name": "S015.industry.on.r2",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "industry",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "8db7ddb5b84c925ef8a191649ae9dca0aa5c3a15109b5ad8640ecbee824b66db",
+      "status": "completed",
+      "request_hash": "d60cb6000c1ceebda1057d1e67960e97d0c0f9c3a90ddc16951faec49606243e",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7270,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7267
+            },
+            "output_tokens": 793,
+            "output_tokens_details": {
+              "reasoning_tokens": 503
+            },
+            "total_tokens": 8063
+          },
+          "response_id": "resp_04e78fc9f89d0a2a016b0bbb583f9487d0a173cc753cc2d22e",
+          "elapsed_ms": 10264,
+          "queue_wait_ms": 200881,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:48.436Z",
+      "completed_at": "2026-11-29T05:42:58.702Z"
+    },
+    {
+      "name": "S015.grad.off.r2",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "off",
+      "repeat": 2,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "338730ca79527538d729fdb66856837ec0d5feb0cd7db23da010a7efab3149a3",
+      "status": "completed",
+      "request_hash": "f154c38fa510583e1fee190af42901a5351bdd55f8e56760da043ab4f7a602bb",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 0,
+          "usage": {
+            "input_tokens": 4157,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 4154
+            },
+            "output_tokens": 1129,
+            "output_tokens_details": {
+              "reasoning_tokens": 816
+            },
+            "total_tokens": 5286
+          },
+          "response_id": "resp_0d1f78e0de84d30f016b0bbb5d256487d0b3fccb69da0ea06f",
+          "elapsed_ms": 14460,
+          "queue_wait_ms": 205770,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:53.327Z",
+      "completed_at": "2026-11-29T05:43:07.788Z"
+    },
+    {
+      "name": "S015.grad.on.r2",
+      "student_id": "S015",
+      "stage": "plan",
+      "persona": "grad",
+      "condition": "on",
+      "repeat": 2,
+      "pool_hash": "ec7df241a8d59a88fd51c8510a6cf26cad639996e0b8ba2418d0db2d8fefcf72",
+      "common_input_hash": "338730ca79527538d729fdb66856837ec0d5feb0cd7db23da010a7efab3149a3",
+      "status": "completed",
+      "request_hash": "69809107975e1394d6d7b8eb3bd80f9a55cfd0cc234563c7eff694c468769c76",
+      "usage": [
+        {
+          "stage": "plan",
+          "model": "gpt-6.1-terra",
+          "prompt_version": "v3.3",
+          "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+          "few_shot_count": 2,
+          "usage": {
+            "input_tokens": 7294,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 7291
+            },
+            "output_tokens": 1309,
+            "output_tokens_details": {
+              "reasoning_tokens": 994
+            },
+            "total_tokens": 8603
+          },
+          "response_id": "resp_0b942debed798cfb016b0bbb62836c87d0a5a4eb2419a9c1b5",
+          "elapsed_ms": 16219,
+          "queue_wait_ms": 211134,
+          "output_budget": 3000
+        }
+      ],
+      "started_at": "2026-11-29T05:42:58.697Z",
+      "completed_at": "2026-11-29T05:43:14.917Z"
+    }
+  ],
+  "completed_at": "2026-11-29T05:43:14.921Z"
+}

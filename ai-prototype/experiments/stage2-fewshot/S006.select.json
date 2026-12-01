@@ -1,0 +1,114 @@
+{
+  "courses": [
+    {
+      "course_id": "SWE3051",
+      "fit_reason": "보행자를 알아보는 자율주행 장면에 관심이 있어, 특징점 검출과 물체 인식·추적을 직접 연결해 볼 수 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "특징점 검출 및 매칭, 이미지 분류, 물체 인식 및 추적"
+      ]
+    },
+    {
+      "course_id": "SWE3050",
+      "fit_reason": "영상 인식 모델을 탐구하기 위한 기반으로 지도학습과 신경망의 원리를 배우고 모델 구현까지 연결할 수 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "기계 학습의 기초 이론 및 개념을 이해 및 관련 모델을 구현",
+        "교사 학습 기법은 선형 회귀, 로지스틱 회귀, k-최근접 이웃"
+      ]
+    },
+    {
+      "course_id": "SWE3052",
+      "fit_reason": "시각 인식에 쓰이는 합성곱 신경망과 학습 원리를 살펴보며 보행자 인식 관심을 심화할 수 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "Convolutional Neural Network, Recurrent Neural Network",
+        "다양한 dropout 기법과 regularization기법"
+      ]
+    },
+    {
+      "course_id": "SWE3011",
+      "fit_reason": "영상 표현과 외곽선 검출을 AI의 탐색·신경망 개념과 함께 접해, 컴퓨터 비전 관심의 폭을 넓힐 수 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "영상표현, 외각선 검출, 직선과 곡선의 검출",
+        "퍼셉트론과 홉필트 신경망 등과 같은 신경망"
+      ]
+    },
+    {
+      "course_id": "SWE3032",
+      "fit_reason": "영상 인식 기능을 만들고 싶다는 관심을 AI 이론과 응용프로그램 구현에 연결할 수 있습니다.",
+      "priority": "core",
+      "description_evidence": [
+        "인공지능게임, 이미지인식, 문서가공 등의 응용프로그램을 구현 제작한다"
+      ]
+    },
+    {
+      "course_id": "SWE3026",
+      "fit_reason": "확률 분포와 기대값은 데이터 조건에 따른 인식 차이와 기계학습을 이해하는 수학적 기반이 됩니다.",
+      "priority": "support",
+      "description_evidence": [
+        "확률 분포 함수, 확률 밀도 함수, 확률적 독립, 불규칙 변수, 기대값"
+      ]
+    },
+    {
+      "course_id": "SWE2016",
+      "fit_reason": "이수한 자료구조개론을 이어 탐색과 알고리즘 분석을 익히며 AI 문제 해결의 계산적 기반을 다질 수 있습니다.",
+      "priority": "support",
+      "description_evidence": [
+        "알고리즘 분석기준, 탐색, 정렬, 그래프"
+      ]
+    },
+    {
+      "course_id": "SWE3008",
+      "fit_reason": "좌표 변환과 3차원 표현은 관심 있는 자율주행 장면의 시각적 구조를 이해하는 데 보완이 됩니다.",
+      "priority": "support",
+      "description_evidence": [
+        "사용되어지는 여러 가지 좌표들 사이의 변환기법",
+        "3차원 그래픽의 표현과 음영처리법"
+      ]
+    },
+    {
+      "course_id": "SWE3003",
+      "fit_reason": "1순위로 선택한 서버 개발과 연결해 데이터 저장을 위한 관계형 모델과 설계 원리를 배울 수 있습니다.",
+      "priority": "support",
+      "description_evidence": [
+        "ER 디자인, 관계형 모델, 정규화기법"
+      ]
+    },
+    {
+      "course_id": "SWE3004",
+      "fit_reason": "서버 개발 관심에 맞춰 프로세스와 기억장치 관리 등 시스템 자원 관리의 기반을 익힐 수 있습니다.",
+      "priority": "support",
+      "description_evidence": [
+        "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리"
+      ]
+    },
+    {
+      "course_id": "SWE3048",
+      "fit_reason": "서버 개발을 1순위 직무로 선택한 만큼 클라이언트-서버 모델을 웹 서비스 개발과 연결해 볼 수 있습니다.",
+      "priority": "support",
+      "description_evidence": [
+        "클라이언트-서버 프로그래밍 모델",
+        "자바 스크립트를 이용한 웹 서비스 개발"
+      ]
+    },
+    {
+      "course_id": "SWE3060",
+      "fit_reason": "보행자 인식이 자율주행에서 제시간에 완료되어야 한다는 문제를 실시간 시스템 설계와 연결해 탐색할 수 있습니다.",
+      "priority": "explore",
+      "description_evidence": [
+        "자율주행 자동차의 사물 인식 작업이 주어진 마감시간 내 완료되지 못하면",
+        "실시간성 보장이 필요한 이머징 응용(예: 자율주행 관련 기계학습)"
+      ]
+    },
+    {
+      "course_id": "LOCAL2026-4f47435d1b35",
+      "fit_reason": "AI 모델에 대한 관심과 서버 개발 선호를 접목해 모델 서빙과 분산 학습 시스템을 확장 주제로 살펴볼 수 있습니다.",
+      "priority": "explore",
+      "description_evidence": [
+        "분산 학습 아키텍처, 병렬 처리 전략, 데이터 파이프라인, 모델 서빙 및 스케일링"
+      ]
+    }
+  ]
+}

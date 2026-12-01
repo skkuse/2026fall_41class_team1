@@ -1,0 +1,1403 @@
+{
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "stage2_few_shot": false,
+  "comparison": "stage1 few-shot ON historical / OFF current",
+  "baseline_summary": "experiments/model-benchmark/baseline-summary.json",
+  "off_run": "experiments/stage1-fewshot/off-results",
+  "quality_labels_available": false,
+  "repeats_per_student_condition": 1,
+  "averages_ms": {
+    "stage1_ready": {
+      "on": 20455.5,
+      "off": 21623
+    },
+    "plans_ready": {
+      "on": 28196.5,
+      "off": 30532
+    },
+    "first_detail_ready": {
+      "on": 45319,
+      "off": 47311.5
+    },
+    "all_ready": {
+      "on": 67221,
+      "off": 69581.5
+    }
+  },
+  "cases": [
+    {
+      "student_id": "S001",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "audit": {
+        "source_directory": "experiments/model-benchmark/baseline",
+        "baseline_examples": 1,
+        "current_examples": 0,
+        "request_without_examples_equal": true,
+        "common_request_hash": "e92eea5c4d692b26e610cf34bfb2867abcac06fd36b6500c10e11ffc4f7b0702"
+      },
+      "status": {
+        "on": "completed",
+        "off": "completed"
+      },
+      "timing_ms": {
+        "on": {
+          "stage1_ready": 18332,
+          "grad_plan_ready": 25249,
+          "industry_plan_ready": 26055,
+          "plans_ready": 26059,
+          "plan_phase": 7709,
+          "detail_2-2_ready": 42459,
+          "first_detail_ready": 42459,
+          "detail_3-1_ready": 43481,
+          "detail_4-1_ready": 61818,
+          "detail_3-2_ready": 62820,
+          "explanation_phase": 36760,
+          "all_ready": 62821,
+          "run_duration": 62821
+        },
+        "off": {
+          "stage1_ready": 21835,
+          "industry_plan_ready": 29491,
+          "grad_plan_ready": 30067,
+          "plans_ready": 30068,
+          "plan_phase": 8227,
+          "detail_2-2_ready": 43778,
+          "first_detail_ready": 43778,
+          "detail_3-1_ready": 44990,
+          "detail_3-2_ready": 62128,
+          "detail_4-1_ready": 62786,
+          "explanation_phase": 32718,
+          "all_ready": 62787,
+          "run_duration": 62787
+        }
+      },
+      "selection": {
+        "on_count": 16,
+        "off_count": 17,
+        "jaccard": 0.8333333333333334,
+        "added": [
+          {
+            "course_id": "SWE3027",
+            "course_name": "임베디드소프트웨어개론"
+          },
+          {
+            "course_id": "LOCAL2026-4f47435d1b35",
+            "course_name": "머신러닝을위한시스템"
+          }
+        ],
+        "removed": [
+          {
+            "course_id": "SWE3003",
+            "course_name": "데이터베이스개론"
+          }
+        ],
+        "on": [
+          {
+            "course_id": "SWE3051",
+            "fit_reason": "보행자 인식에 관심이 있다면 이미지 분류와 물체 인식·추적을 직접 연결해 볼 수 있는 핵심 과목입니다.",
+            "priority": "core",
+            "description_evidence": [
+              "특징점 검출 및 매칭, 이미지 분류, 물체 인식 및 추적"
+            ],
+            "course_name": "컴퓨터비전개론"
+          },
+          {
+            "course_id": "SWE3011",
+            "fit_reason": "영상표현과 외곽선 검출을 AI의 탐색·신경망 기초와 함께 살펴보며 컴퓨터비전의 출발점을 넓힐 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "영상표현, 외각선 검출, 직선과 곡선의 검출 등과 같은 컴퓨터 시각"
+            ],
+            "course_name": "인공지능개론"
+          },
+          {
+            "course_id": "SWE3050",
+            "fit_reason": "영상 인식 모델을 설계하고 평가하려는 관심에 맞춰 지도학습과 신경망의 이론·구현 기반을 쌓을 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "기계 학습의 기초 이론 및 개념을 이해 및 관련 모델을 구현",
+              "교사 학습 기법은 선형 회귀, 로지스틱 회귀, k-최근접 이웃"
+            ],
+            "course_name": "기계학습원론"
+          },
+          {
+            "course_id": "SWE3052",
+            "fit_reason": "보행자 인식에 활용되는 심층신경망의 구조와 학습 원리를 이해하고, CNN과 정규화 기법까지 살펴볼 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "Convolutional Neural Network, Recurrent Neural Network 등을 살펴보고",
+              "다양한 dropout 기법과 regularization기법"
+            ],
+            "course_name": "심층신경망개론"
+          },
+          {
+            "course_id": "SWE3032",
+            "fit_reason": "이미지 인식 응용프로그램을 팀 프로젝트로 구현하며 관심 있는 영상 인식 기능을 실제 결과물로 연결할 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "팀 기반으로 진행되는 프로젝트 활동을 통하여 인공지능게임, 이미지인식, 문서가공 등의 응용프로그램을 구현 제작한다"
+            ],
+            "course_name": "인공지능프로젝트"
+          },
+          {
+            "course_id": "SWE3054",
+            "fit_reason": "인공지능 기법을 현실 문제에 적용하는 캡스톤으로, 이미지 인식 응용을 구현해 보고 싶은 방향과 맞습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "개인 혹은 팀 기반으로 진행되는 프로젝트 활동을 통하여 인공지능게임, 이미지인식, 문서가공 등의 응용프로그램을 구현 제작한다"
+            ],
+            "course_name": "AI캡스톤디자인"
+          },
+          {
+            "course_id": "SWE2016",
+            "fit_reason": "이미 이수한 자료구조를 바탕으로 탐색·그래프와 알고리즘 분석을 익혀 AI 문제 해결의 계산 기반을 다질 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "알고리즘 분석기준, 탐색, 정렬, 그래프"
+            ],
+            "course_name": "알고리즘개론"
+          },
+          {
+            "course_id": "SWE3026",
+            "fit_reason": "영상 데이터의 조건과 모델 결과를 이해하는 데 필요한 확률분포와 기대값의 기초를 보완합니다.",
+            "priority": "support",
+            "description_evidence": [
+              "확률 분포 함수, 확률 밀도 함수, 확률적 독립, 불규칙 변수, 기대값"
+            ],
+            "course_name": "확률과랜덤프로세스"
+          },
+          {
+            "course_id": "SWE3060",
+            "fit_reason": "선택한 자율주행 보행자 인식 장면을 인식 정확도뿐 아니라 작업 완료 시간의 관점에서도 살펴볼 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "자율주행 자동차의 사물 인식 작업이 주어진 마감시간 내 완료되지 못하면",
+              "실시간성 보장이 필요한 이머징 응용(예: 자율주행 관련 기계학습)"
+            ],
+            "course_name": "실시간시스템개론"
+          },
+          {
+            "course_id": "SWE3005",
+            "fit_reason": "드론·로봇에 대한 추가 관심을 프로세서의 명령 실행과 하드웨어 구성 이해로 연결하는 시스템 기반입니다.",
+            "priority": "support",
+            "description_evidence": [
+              "중앙처리 장치의 명령 실행 규칙을 지배하고 있는 계산 모델",
+              "프로세서의 파이프라인 구성"
+            ],
+            "course_name": "컴퓨터구조개론"
+          },
+          {
+            "course_id": "SWE3004",
+            "fit_reason": "드론·로봇 소프트웨어를 이해하는 데 필요한 프로세스·메모리 관리와 시스템 자원 관리의 기반을 제공합니다.",
+            "priority": "support",
+            "description_evidence": [
+              "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리"
+            ],
+            "course_name": "운영체제"
+          },
+          {
+            "course_id": "SWE3047",
+            "fit_reason": "1순위 관심인 화면 개발을 모바일 앱과 UX 디자인으로 연결하면서 센서 활용도 접할 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "안드로이드 환경에서 자바를 이용한 모바일 앱과 다양한 센서들을 활용하는 사물인터넷 앱을 개발한다",
+              "안드로이드 앱에서의 UX 디자인"
+            ],
+            "course_name": "모바일앱프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3048",
+            "fit_reason": "화면 개발과 서버 개발에 대한 관심을 클라이언트-서버 모델과 웹 서비스 개발 실습으로 함께 연결합니다.",
+            "priority": "support",
+            "description_evidence": [
+              "클라이언트-서버 프로그래밍 모델, 자바 스크립트를 이용한 웹 서비스 개발 등을 실습한다"
+            ],
+            "course_name": "웹프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3053",
+            "fit_reason": "화면 개발에 관심이 있다면 사용자 인터페이스의 설계뿐 아니라 프로토타이핑과 평가 관점을 보완할 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "사용자 인터페이스를 디자인하고, 프로토타이핑하고, 평가하는 방법"
+            ],
+            "course_name": "HCI개론"
+          },
+          {
+            "course_id": "ESW4006",
+            "fit_reason": "AI·데이터와 화면 개발 관심을 연결해 데이터와 기계학습 결과를 사람이 이해하기 쉬운 시각적 표현으로 다루는 확장 과목입니다.",
+            "priority": "explore",
+            "description_evidence": [
+              "이러한 인터랙티브한 데이터 시각화를 컴퓨터에서 구현하는 방법에 대해서 실습한다",
+              "기계학습 기술의 설명력과 신뢰도를 위한 시각화"
+            ],
+            "course_name": "정보시각화"
+          },
+          {
+            "course_id": "SWE3003",
+            "fit_reason": "서버 개발에 대한 두 번째 관심을 관계형 모델과 데이터베이스 설계의 기초로 연결합니다.",
+            "priority": "support",
+            "description_evidence": [
+              "ER 디자인, 관계형 모델, 정규화기법"
+            ],
+            "course_name": "데이터베이스개론"
+          }
+        ],
+        "off": [
+          {
+            "course_id": "SWE3051",
+            "fit_reason": "보행자를 알아보는 자율주행차에 대한 관심과 직접 연결되는 물체 인식·추적과 영상 처리의 기반을 배울 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "특징점 검출 및 매칭, 이미지 분류, 물체 인식 및 추적"
+            ],
+            "course_name": "컴퓨터비전개론"
+          },
+          {
+            "course_id": "SWE3050",
+            "fit_reason": "영상 인식 모델을 이해하고 비교하는 데 필요한 지도학습과 신경망 기초를 이론과 구현 양쪽에서 익힐 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "기계 학습의 기초 이론 및 개념을 이해 및 관련 모델을 구현",
+              "로지스틱 회귀, k-최근접 이웃"
+            ],
+            "course_name": "기계학습원론"
+          },
+          {
+            "course_id": "SWE3052",
+            "fit_reason": "영상 인식에 관심이 있는 학생에게 합성곱 신경망의 구조와 정규화 기법을 이해하는 심화 경로가 됩니다.",
+            "priority": "core",
+            "description_evidence": [
+              "Convolutional Neural Network, Recurrent Neural Network",
+              "다양한 dropout 기법과 regularization기법"
+            ],
+            "course_name": "심층신경망개론"
+          },
+          {
+            "course_id": "SWE3011",
+            "fit_reason": "인공지능의 탐색·신경망 기초를 영상 표현과 외곽선 검출에 연결해 볼 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "퍼셉트론과 홉필트 신경망",
+              "영상표현, 외각선 검출, 직선과 곡선의 검출"
+            ],
+            "course_name": "인공지능개론"
+          },
+          {
+            "course_id": "SWE3026",
+            "fit_reason": "확률 분포와 기댓값을 익혀 관심 분야인 기계학습의 데이터와 모델을 이해하는 기반을 다질 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "확률 분포 함수, 확률 밀도 함수, 확률적 독립",
+              "기대값, 가우시안 및 지수분포 함수"
+            ],
+            "course_name": "확률과랜덤프로세스"
+          },
+          {
+            "course_id": "SWE2016",
+            "fit_reason": "이미 배운 자료구조를 바탕으로 탐색과 알고리즘 분석을 확장해 AI 문제 해결의 계산적 기반을 쌓을 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "알고리즘 분석기준, 탐색, 정렬, 그래프"
+            ],
+            "course_name": "알고리즘개론"
+          },
+          {
+            "course_id": "SWE3054",
+            "fit_reason": "이미지 인식을 응용프로그램으로 구현하는 경험을 통해 영상 인식 기능 개발이라는 관심을 구체화할 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "개인 혹은 팀 기반으로 진행되는 프로젝트 활동",
+              "인공지능게임, 이미지인식, 문서가공 등의 응용프로그램을 구현 제작"
+            ],
+            "course_name": "AI캡스톤디자인"
+          },
+          {
+            "course_id": "SWE3032",
+            "fit_reason": "신경망 등 AI 기초와 팀 프로젝트를 연결하며 관심 있는 이미지 인식을 응용하는 경로입니다.",
+            "priority": "core",
+            "description_evidence": [
+              "탐색, 지식표현, 확률기반기법, 인공신경망",
+              "팀 기반으로 진행되는 프로젝트 활동"
+            ],
+            "course_name": "인공지능프로젝트"
+          },
+          {
+            "course_id": "SWE3060",
+            "fit_reason": "자율주행 보행자 인식이라는 선택 장면을 인식 정확도뿐 아니라 작업 완료 시간의 보장 관점에서도 살펴볼 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "자율주행 자동차의 사물 인식 작업이 주어진 마감시간 내 완료되지 못하면",
+              "실시간성 보장이 필요한 이머징 응용(예: 자율주행 관련 기계학습)"
+            ],
+            "course_name": "실시간시스템개론"
+          },
+          {
+            "course_id": "SWE3027",
+            "fit_reason": "드론·로봇을 코드로 움직이는 추가 관심을 임베디드 운영체제와 성능 최적화에 연결할 수 있습니다.",
+            "priority": "explore",
+            "description_evidence": [
+              "임베디드시스템 아키텍쳐, 임베디드 플랫폼 부팅, RTOS",
+              "디버깅 및 성능 최적화"
+            ],
+            "course_name": "임베디드소프트웨어개론"
+          },
+          {
+            "course_id": "SWE3004",
+            "fit_reason": "프로세스와 자원 관리의 원리를 익혀 로봇·임베디드 시스템과 서버 개발에 대한 관심을 뒷받침합니다.",
+            "priority": "support",
+            "description_evidence": [
+              "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리"
+            ],
+            "course_name": "운영체제"
+          },
+          {
+            "course_id": "SWE3005",
+            "fit_reason": "프로세서와 명령 실행 구조를 이해하면 장치에서 동작하는 소프트웨어에 대한 추가 관심을 넓힐 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "중앙처리 장치의 명령 실행 규칙",
+              "프로세서의 파이프라인 구성"
+            ],
+            "course_name": "컴퓨터구조개론"
+          },
+          {
+            "course_id": "SWE3047",
+            "fit_reason": "1순위인 화면 개발을 모바일 앱으로 경험하면서 센서를 활용하는 장치 소프트웨어 관심도 함께 탐색할 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "안드로이드 환경에서 자바를 이용한 모바일 앱과 다양한 센서들을 활용하는 사물인터넷 앱",
+              "안드로이드 앱에서의 UX 디자인, 통신 방법"
+            ],
+            "course_name": "모바일앱프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3048",
+            "fit_reason": "관심 직무인 화면 개발과 서버 개발을 클라이언트·서버 모델과 웹 서비스 실습으로 연결합니다.",
+            "priority": "support",
+            "description_evidence": [
+              "클라이언트-서버 프로그래밍 모델, 자바 스크립트를 이용한 웹 서비스 개발"
+            ],
+            "course_name": "웹프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3053",
+            "fit_reason": "화면 개발에 대한 관심을 사용자 인터페이스의 디자인뿐 아니라 사용성과 평가 방법으로 확장할 수 있습니다.",
+            "priority": "explore",
+            "description_evidence": [
+              "사용자 인터페이스를 디자인하고, 프로토타이핑하고, 평가하는 방법",
+              "사용성, 상호작용 요소, 디자인 원리, 평가방법"
+            ],
+            "course_name": "HCI개론"
+          },
+          {
+            "course_id": "LOCAL2026-4f47435d1b35",
+            "fit_reason": "AI 모델을 실제 서비스에서 다루는 관심과 서버 개발 관심을 모델 서빙과 시스템 최적화 관점에서 연결하는 심화 선택지입니다.",
+            "priority": "explore",
+            "description_evidence": [
+              "데이터 파이프라인, 모델 서빙 및 스케일링",
+              "시스템적 관점에서 머신러닝 성능을 향상시키는 기술"
+            ],
+            "course_name": "머신러닝을위한시스템"
+          },
+          {
+            "course_id": "ESW4006",
+            "fit_reason": "AI·데이터와 화면 개발 관심을 결합해 기계학습의 설명력과 신뢰도를 시각적으로 전달하는 방법을 탐색할 수 있습니다.",
+            "priority": "explore",
+            "description_evidence": [
+              "기계학습 기술의 설명력과 신뢰도를 위한 시각화",
+              "인터랙티브한 데이터 시각화를 컴퓨터에서 구현"
+            ],
+            "course_name": "정보시각화"
+          }
+        ]
+      },
+      "selection_usage": {
+        "on": {
+          "input_tokens": 26251,
+          "input_tokens_details": {
+            "cache_write_tokens": 26248,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 26248
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1538,
+          "output_tokens_details": {
+            "reasoning_tokens": 210
+          },
+          "total_tokens": 27789
+        },
+        "off": {
+          "input_tokens": 24478,
+          "input_tokens_details": {
+            "cache_write_tokens": 24475,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 24475
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 1694,
+          "output_tokens_details": {
+            "reasoning_tokens": 270
+          },
+          "total_tokens": 26172
+        }
+      },
+      "paths": {
+        "industry": {
+          "course_jaccard": 0.6666666666666666,
+          "semester_course_jaccard": 0.5384615384615384,
+          "before": [
+            {
+              "semester": "2-2",
+              "intent": "자료구조 이수 경험을 알고리즘과 시스템 기초로 확장한다.",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "확률과 인공지능의 기초를 쌓고 모바일 화면 구현을 접한다.",
+              "course_ids": [
+                "SWE3026",
+                "SWE3011",
+                "SWE3047"
+              ],
+              "note": "인공지능개론은 기계학습 학습에 앞서 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "인공지능개론",
+                "모바일앱프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "기계학습 구현을 익히고 실시간성과 웹 서비스 개발로 관심을 확장한다.",
+              "course_ids": [
+                "SWE3050",
+                "SWE3060",
+                "SWE3048"
+              ],
+              "note": "기계학습원론은 심층신경망과 영상 인식 학습에 앞서 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "기계학습원론",
+                "실시간시스템개론",
+                "웹프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "컴퓨터비전과 심층신경망을 익히고 인공지능 응용을 프로젝트로 구현한다.",
+              "course_ids": [
+                "SWE3051",
+                "SWE3052",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 프로젝트와 연결하기 위해 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "컴퓨터비전개론",
+                "심층신경망개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 자료구조를 바탕으로 알고리즘 분석과 탐색을 익힙니다.",
+              "course_ids": [
+                "SWE2016"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "기계학습을 위한 확률 기반을 다지고 모바일 화면 개발을 경험합니다.",
+              "course_ids": [
+                "SWE3026",
+                "SWE3047"
+              ],
+              "note": "",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "모바일앱프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "AI와 기계학습의 기초를 익히고 자율주행 인식의 시간 제약을 살펴봅니다.",
+              "course_ids": [
+                "SWE3011",
+                "SWE3050",
+                "SWE3060"
+              ],
+              "note": "기계학습원론을 심화 학습에 앞서 로드맵보다 한 학기 먼저 배치했습니다.",
+              "course_names": [
+                "인공지능개론",
+                "기계학습원론",
+                "실시간시스템개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "컴퓨터비전과 심층신경망을 배우고 이미지 인식 응용을 구현합니다.",
+              "course_ids": [
+                "SWE3051",
+                "SWE3052",
+                "SWE3054"
+              ],
+              "note": "컴퓨터비전개론과 AI캡스톤디자인을 계획 기간 안에 경험하도록 로드맵보다 한 학기 앞당겼습니다.",
+              "course_names": [
+                "컴퓨터비전개론",
+                "심층신경망개론",
+                "AI캡스톤디자인"
+              ]
+            }
+          ]
+        },
+        "grad": {
+          "course_jaccard": 1,
+          "semester_course_jaccard": 1,
+          "before": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 자료구조와 C·C++를 바탕으로 알고리즘과 컴퓨터 구조를 익힌다.",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "확률적 가정과 시스템 자원 관리의 기초를 다진다.",
+              "course_ids": [
+                "SWE3026",
+                "SWE3004"
+              ],
+              "note": "",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "인공지능과 기계학습의 기초를 익히고 실시간 인식의 시간 제약을 살펴본다.",
+              "course_ids": [
+                "SWE3011",
+                "SWE3050",
+                "SWE3060"
+              ],
+              "note": "기계학습원론은 이후 심층신경망과 비전 학습을 위해 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "인공지능개론",
+                "기계학습원론",
+                "실시간시스템개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "영상 인식과 심층신경망을 연결하고 프로젝트 구현을 통해 방법을 재현한다.",
+              "course_ids": [
+                "SWE3051",
+                "SWE3052",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 계획 기간 안에서 다루도록 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "컴퓨터비전개론",
+                "심층신경망개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 자료구조를 바탕으로 알고리즘과 컴퓨터 구조의 기초를 확장한다.",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "확률적 모델 이해와 시스템 자원 관리의 기반을 쌓는다.",
+              "course_ids": [
+                "SWE3026",
+                "SWE3004"
+              ],
+              "note": "",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "AI와 기계학습의 방법을 익히고 실시간 제약을 보완적으로 살펴본다.",
+              "course_ids": [
+                "SWE3011",
+                "SWE3050",
+                "SWE3060"
+              ],
+              "note": "기계학습원론을 심층신경망 학습에 앞서 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "인공지능개론",
+                "기계학습원론",
+                "실시간시스템개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "신경망과 영상 인식 방법을 심화하고 프로젝트 구현으로 연결한다.",
+              "course_ids": [
+                "SWE3052",
+                "SWE3051",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론을 계획 기간 안에서 심화 학습하도록 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "심층신경망개론",
+                "컴퓨터비전개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "language_flags": {
+        "on": [],
+        "off": []
+      },
+      "errors": [],
+      "on_result_path": "experiments/model-benchmark/baseline/S001.gpt-6.1-terra.medium.result.json",
+      "off_result_path": "experiments/stage1-fewshot/off-results/S001.gpt-6.1-terra.medium.result.json"
+    },
+    {
+      "student_id": "S002",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "audit": {
+        "source_directory": "experiments/model-benchmark/baseline",
+        "baseline_examples": 1,
+        "current_examples": 0,
+        "request_without_examples_equal": true,
+        "common_request_hash": "220e362e650f7026304d429aadb9c363a981608d552fb7b6985f4c09d6950837"
+      },
+      "status": {
+        "on": "completed",
+        "off": "completed"
+      },
+      "timing_ms": {
+        "on": {
+          "stage1_ready": 22579,
+          "industry_plan_ready": 29680,
+          "grad_plan_ready": 30332,
+          "plans_ready": 30334,
+          "plan_phase": 7747,
+          "detail_3-2_ready": 48179,
+          "first_detail_ready": 48179,
+          "detail_3-1_ready": 52683,
+          "detail_4-1_ready": 65794,
+          "detail_4-2_ready": 71618,
+          "explanation_phase": 41283,
+          "all_ready": 71621,
+          "run_duration": 71621
+        },
+        "off": {
+          "stage1_ready": 21411,
+          "grad_plan_ready": 30227,
+          "industry_plan_ready": 30987,
+          "plans_ready": 30996,
+          "plan_phase": 9581,
+          "detail_3-2_ready": 50845,
+          "first_detail_ready": 50845,
+          "detail_3-1_ready": 54706,
+          "detail_4-1_ready": 70622,
+          "detail_4-2_ready": 76368,
+          "explanation_phase": 45379,
+          "all_ready": 76376,
+          "run_duration": 76376
+        }
+      },
+      "selection": {
+        "on_count": 17,
+        "off_count": 18,
+        "jaccard": 0.9444444444444444,
+        "added": [
+          {
+            "course_id": "SWE3027",
+            "course_name": "임베디드소프트웨어개론"
+          }
+        ],
+        "removed": [],
+        "on": [
+          {
+            "course_id": "SWE3022",
+            "fit_reason": "대규모 요청이 오가는 시스템을 이해하는 데 필요한 컴퓨터 간 통신과 프로토콜의 기반을 다집니다.",
+            "priority": "core",
+            "description_evidence": [
+              "데이터 통신의 기본 개념을 근간으로 하는 상위계층의 인터페이스 표준 및 프로토콜에대한 내용을 포함하고 있다."
+            ],
+            "course_name": "컴퓨터네트워크개론"
+          },
+          {
+            "course_id": "SWE3004",
+            "fit_reason": "동시 요청을 처리하는 서버의 기반으로 프로세스와 자원 관리를 살펴보고, 분산·병렬 시스템의 운영체제 설계로 관심을 확장할 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리, 보안 관리",
+              "분산 시스템 및 병렬처리 시스템 운영체제 등에 관련된 설계 사항들"
+            ],
+            "course_name": "운영체제"
+          },
+          {
+            "course_id": "SWE2024",
+            "fit_reason": "이수한 C·C++ 프로그래밍을 바탕으로 서버 통신에 관련된 프로세스, 소켓과 스레드를 실습할 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "파일 입출력, 프로세스, 프로세스 통신, 소켓, 쓰레드를 이용한 프로그램 개발을 수행한다."
+            ],
+            "course_name": "시스템프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3031",
+            "fit_reason": "네트워크 계층과 프로토콜을 소켓 프로그래밍 및 시뮬레이션으로 연결해 통신 지연과 서버·네트워크 관심을 구체화할 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "본 과목은 학생들이 계층과 프로토콜 관점에서 인터넷 기술을 경험하게 하게 한다.",
+              "실습은 컴퓨터 네트워크를 위한 시뮬레이션(예, OMNeT++, SUMO), 에뮬레이션(예, LAN 에뮬레이션), 소켓프로그래밍"
+            ],
+            "course_name": "네트워크프로젝트"
+          },
+          {
+            "course_id": "ESW4004",
+            "fit_reason": "분산 합의, 일관성, 결함 내성은 장애 상황에서 정합성과 성능의 차이를 탐구하려는 관심에 직접 연결됩니다.",
+            "priority": "core",
+            "description_evidence": [
+              "분산 합의 프로토콜, 일관성 및 결함 내성을 보장하기 위한 여러 방법 및 최신 분산 플랫폼들을 학습한다."
+            ],
+            "course_name": "분산컴퓨팅원론"
+          },
+          {
+            "course_id": "LOCAL2026-31f2ee5098e3",
+            "fit_reason": "분산 서비스와 네트워크 설계를 성능·확장성·안정성 관점에서 살펴보며 대규모 동시 요청에 관한 관심을 심화할 수 있습니다.",
+            "priority": "core",
+            "description_evidence": [
+              "엣지·클라우드 컴퓨팅 연계 구조, 분산 서비스 아키텍처",
+              "초연결 시스템의 성능·확장성·안정성을 고려한 시스템 설계"
+            ],
+            "course_name": "초연결네트워크시스템"
+          },
+          {
+            "course_id": "SWE3005",
+            "fit_reason": "프로세서 구조와 병렬처리 시스템을 살펴보며 서버 성능을 이해할 하드웨어 기반을 쌓습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "프로세서의 파이프라인 구성에 대해서도 자세히 설명한다.",
+              "병렬처리 컴퓨터 시스템의 구조와 개념 및 목표, 기술적인 이슈"
+            ],
+            "course_name": "컴퓨터구조개론"
+          },
+          {
+            "course_id": "SWE2001",
+            "fit_reason": "이미 배운 자료구조와 C·C++을 바탕으로 링커·로더와 하드웨어의 관계를 익혀 시스템 소프트웨어 이해를 넓힙니다.",
+            "priority": "support",
+            "description_evidence": [
+              "어셈블러, 전처리기(마이크로 프로세서), 링커/로우더, 문서편집기 등을 공부한다.",
+              "자료구조와 C/C++프로그래밍 언어에 대한 기본 지식이 도움이 될 것이다."
+            ],
+            "course_name": "시스템프로그램"
+          },
+          {
+            "course_id": "SWE2016",
+            "fit_reason": "이수한 자료구조를 탐색·정렬·그래프 알고리즘과 분석 기준으로 확장해 시스템 성능을 살펴볼 기반을 다집니다.",
+            "priority": "support",
+            "description_evidence": [
+              "알고리즘 분석기준, 탐색, 정렬, 그래프, 다항식, 문자열 매칭, 비다항식 문제들"
+            ],
+            "course_name": "알고리즘개론"
+          },
+          {
+            "course_id": "SWE3026",
+            "fit_reason": "확률 분포와 랜덤 프로세스는 변동하는 요청과 통신 환경을 분석하기 위한 수학적 기반으로 연결됩니다.",
+            "priority": "support",
+            "description_evidence": [
+              "컴퓨터 시스템의 분석 및 설계에 필요한 기본적인 확률 개념과 랜덤 프로세서의 모델을 소개한다."
+            ],
+            "course_name": "확률과랜덤프로세스"
+          },
+          {
+            "course_id": "SWE3003",
+            "fit_reason": "티켓팅처럼 데이터를 다루는 서비스의 기반으로 관계형 모델과 파일조직을 이해하는 데 도움이 됩니다.",
+            "priority": "support",
+            "description_evidence": [
+              "데이터베이스 관리 시스템의 개념, ER 디자인, 관계형 모델, 정규화기법, 계층형 모델, 망 모델, 그리고 파일조직"
+            ],
+            "course_name": "데이터베이스개론"
+          },
+          {
+            "course_id": "SWE3021",
+            "fit_reason": "동시 요청 처리의 성능에 관심을 두고 멀티코어 구조와 응용프로그램 병렬화·최적화를 살펴볼 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "응용프로그램 병렬화/최적화, 멀티코어 컴퓨터구조에 관련된 기술을 공부하게 될 것이다."
+            ],
+            "course_name": "멀티코어컴퓨팅"
+          },
+          {
+            "course_id": "LOCAL2026-3cbcb85602ae",
+            "fit_reason": "스레드·태스크 병렬성과 부하 분산, 동기화를 함께 다뤄 대규모 처리에서 성능 차이가 생기는 이유를 탐구할 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "스레드 기반 병렬성, 데이터 병렬성, 태스크 병렬성",
+              "병렬 알고리즘 설계, 성능 분석, 부하 분산, 동기화 문제 해결"
+            ],
+            "course_name": "병렬컴퓨팅개론"
+          },
+          {
+            "course_id": "SWE3048",
+            "fit_reason": "티켓팅 장면을 클라이언트와 서버가 통신하는 웹 서비스 관점에서 구체화할 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "웹을 구성하는 프로토콜과, 클라이언트-서버 프로그래밍 모델, 자바 스크립트를 이용한 웹 서비스 개발 등을 실습한다."
+            ],
+            "course_name": "웹프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3059",
+            "fit_reason": "인터넷 같은 복잡한 시스템을 모델링하고 시뮬레이션하는 방법은 요청과 통신 조건에 따른 시스템 동작을 탐구하는 데 보완적입니다.",
+            "priority": "explore",
+            "description_evidence": [
+              "인터넷, 교통시스템, 우주정거장, 공항, 항만 등의 인공시스템",
+              "모델링 방법론을 공부하고, 다양한 모델을 프로그래밍하고, 모델에 대한 시뮬레이션을 수행한다."
+            ],
+            "course_name": "모델링과시뮬레이션"
+          },
+          {
+            "course_id": "SWE3060",
+            "fit_reason": "통신 지연에 대한 관심을 실행 시점의 예측 가능성과 실시간 네트워크라는 다른 시스템 요구사항으로 확장합니다.",
+            "priority": "explore",
+            "description_evidence": [
+              "주어진 작업 실행의 타이밍에 대한 예측 가능성을 제공하는 시스템을 실시간 시스템이라고 하며",
+              "실시간 운영체제의 설계와 기능, 실시간 네트워크의 동작"
+            ],
+            "course_name": "실시간시스템개론"
+          },
+          {
+            "course_id": "SWE3028",
+            "fit_reason": "대규모 요청 처리처럼 관심 있는 문제를 선택·정의하고 시스템 설계와 성능 최적화까지 연결해 볼 수 있습니다.",
+            "priority": "support",
+            "description_evidence": [
+              "개념설계(문제선택, 정의, 분석)에서 시스템에 대한 기본설계, 성능설계(최적화)를 통해 최종 설계에 이르는 과제를 완성하게 된다."
+            ],
+            "course_name": "캡스톤설계프로젝트"
+          }
+        ],
+        "off": [
+          {
+            "course_id": "SWE3022",
+            "fit_reason": "티켓팅처럼 요청이 몰리는 서비스에서 컴퓨터 간 통신을 이해하도록 데이터 통신과 프로토콜의 기반을 다진다.",
+            "priority": "core",
+            "description_evidence": [
+              "데이터 통신의 기본 개념을 근간으로 하는 상위계층의 인터페이스 표준 및 프로토콜"
+            ],
+            "course_name": "컴퓨터네트워크개론"
+          },
+          {
+            "course_id": "SWE3004",
+            "fit_reason": "동시 요청을 처리하는 시스템의 기반으로 프로세스와 자원 관리를 이해하고 분산·병렬 운영체제 설계로 연결할 수 있다.",
+            "priority": "core",
+            "description_evidence": [
+              "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리",
+              "분산 시스템 및 병렬처리 시스템 운영체제 등에 관련된 설계 사항들"
+            ],
+            "course_name": "운영체제"
+          },
+          {
+            "course_id": "SWE2024",
+            "fit_reason": "이수한 C·C++ 프로그래밍을 바탕으로 소켓과 스레드를 다루며 서버·네트워크 개발 관심을 구체화할 수 있다.",
+            "priority": "core",
+            "description_evidence": [
+              "파일 입출력, 프로세스, 프로세스 통신, 소켓, 쓰레드를 이용한 프로그램 개발"
+            ],
+            "course_name": "시스템프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3031",
+            "fit_reason": "네트워크 계층과 프로토콜을 소켓 프로그래밍 및 시뮬레이션과 연결해 통신 시스템을 살펴볼 수 있다.",
+            "priority": "core",
+            "description_evidence": [
+              "계층과 프로토콜 관점에서 인터넷 기술",
+              "소켓프로그래밍, 안드로이드 스마트폰 프로그래밍"
+            ],
+            "course_name": "네트워크프로젝트"
+          },
+          {
+            "course_id": "ESW4004",
+            "fit_reason": "동시성·통신·장애 가정에 따른 정합성 차이라는 관심을 분산 합의, 일관성, 결함 내성의 설계 문제로 발전시킬 수 있다.",
+            "priority": "core",
+            "description_evidence": [
+              "분산 합의 프로토콜, 일관성 및 결함 내성을 보장하기 위한 여러 방법"
+            ],
+            "course_name": "분산컴퓨팅원론"
+          },
+          {
+            "course_id": "SWE3021",
+            "fit_reason": "많은 요청을 처리할 때의 성능에 관심이 있다면 멀티코어 구조와 응용프로그램 병렬화·최적화를 함께 검토할 수 있다.",
+            "priority": "core",
+            "description_evidence": [
+              "응용프로그램 병렬화/최적화, 멀티코어 컴퓨터구조"
+            ],
+            "course_name": "멀티코어컴퓨팅"
+          },
+          {
+            "course_id": "LOCAL2026-3cbcb85602ae",
+            "fit_reason": "동시 요청 처리의 성능 문제를 스레드 기반 병렬성, 부하 분산, 동기화 관점에서 확장해 볼 수 있다.",
+            "priority": "core",
+            "description_evidence": [
+              "스레드 기반 병렬성, 데이터 병렬성, 태스크 병렬성",
+              "성능 분석, 부하 분산, 동기화 문제 해결"
+            ],
+            "course_name": "병렬컴퓨팅개론"
+          },
+          {
+            "course_id": "LOCAL2026-31f2ee5098e3",
+            "fit_reason": "네트워크와 분산 서비스의 설계를 초저지연·확장성·안정성 관점에서 탐구하는 심화 선택지다.",
+            "priority": "core",
+            "description_evidence": [
+              "엣지·클라우드 컴퓨팅 연계 구조, 분산 서비스 아키텍처",
+              "성능·확장성·안정성을 고려한 시스템 설계"
+            ],
+            "course_name": "초연결네트워크시스템"
+          },
+          {
+            "course_id": "SWE3005",
+            "fit_reason": "시스템 성능을 이해하는 하드웨어 기반으로 프로세서 구조와 병렬처리 개념을 살펴볼 수 있다.",
+            "priority": "support",
+            "description_evidence": [
+              "프로세서의 파이프라인 구성",
+              "병렬처리 컴퓨터 시스템의 구조와 개념 및 목표"
+            ],
+            "course_name": "컴퓨터구조개론"
+          },
+          {
+            "course_id": "SWE2001",
+            "fit_reason": "이미 배운 자료구조와 C·C++를 바탕으로 링커·로더 등 시스템 소프트웨어와 하드웨어의 관계를 이해할 수 있다.",
+            "priority": "support",
+            "description_evidence": [
+              "어셈블러, 전처리기(마이크로 프로세서), 링커/로우더",
+              "자료구조와 C/C++프로그래밍 언어에 대한 기본 지식"
+            ],
+            "course_name": "시스템프로그램"
+          },
+          {
+            "course_id": "SWE2016",
+            "fit_reason": "이수한 자료구조개론에 알고리즘 분석과 탐색·정렬을 더해 대규모 요청 처리의 효율을 따져볼 기반을 마련한다.",
+            "priority": "support",
+            "description_evidence": [
+              "알고리즘분석에 필요한 기본 법칙과 기술",
+              "알고리즘 분석기준, 탐색, 정렬, 그래프"
+            ],
+            "course_name": "알고리즘개론"
+          },
+          {
+            "course_id": "SWE3003",
+            "fit_reason": "티켓팅 서비스의 데이터 구조를 생각할 때 관계형 모델과 데이터베이스 설계의 기본 개념이 보완된다.",
+            "priority": "support",
+            "description_evidence": [
+              "데이터베이스 시스템의 디자인, 사용, 그리고 구현에 필요한 기본 개념들",
+              "ER 디자인, 관계형 모델, 정규화기법"
+            ],
+            "course_name": "데이터베이스개론"
+          },
+          {
+            "course_id": "SWE3026",
+            "fit_reason": "요청과 통신 지연의 변동을 분석하는 관점에 확률 분포와 랜덤 프로세스의 기초가 도움이 된다.",
+            "priority": "support",
+            "description_evidence": [
+              "컴퓨터 시스템의 분석 및 설계에 필요한 기본적인 확률 개념과 랜덤 프로세서의 모델"
+            ],
+            "course_name": "확률과랜덤프로세스"
+          },
+          {
+            "course_id": "SWE3059",
+            "fit_reason": "대규모 요청이 몰리는 상황을 직접 다루기 어려울 때 시스템을 모델로 표현하고 시뮬레이션하는 접근을 배울 수 있다.",
+            "priority": "support",
+            "description_evidence": [
+              "모델링 방법론을 공부하고, 다양한 모델을 프로그래밍하고, 모델에 대한 시뮬레이션을 수행한다",
+              "DEVS (Discrete Event System Specification) 형식주의"
+            ],
+            "course_name": "모델링과시뮬레이션"
+          },
+          {
+            "course_id": "SWE3048",
+            "fit_reason": "티켓팅 장면을 웹 서비스 관점에서 구체화하며 클라이언트와 서버 사이의 프로그래밍 모델을 살펴볼 수 있다.",
+            "priority": "support",
+            "description_evidence": [
+              "웹을 구성하는 프로토콜과, 클라이언트-서버 프로그래밍 모델"
+            ],
+            "course_name": "웹프로그래밍실습"
+          },
+          {
+            "course_id": "SWE3060",
+            "fit_reason": "통신 지연에 대한 관심을 평균 성능뿐 아니라 작업 완료 시점의 예측 가능성과 실시간 네트워크로 확장한다.",
+            "priority": "explore",
+            "description_evidence": [
+              "작업 실행의 타이밍에 대한 예측 가능성을 제공하는 시스템",
+              "실시간 운영체제의 설계와 기능, 실시간 네트워크의 동작"
+            ],
+            "course_name": "실시간시스템개론"
+          },
+          {
+            "course_id": "SWE3028",
+            "fit_reason": "관심 있는 동시 요청 처리 문제를 설계 주제로 정한다면 문제 정의부터 성능 설계까지 연결할 수 있다.",
+            "priority": "explore",
+            "description_evidence": [
+              "개념설계(문제선택, 정의, 분석)에서 시스템에 대한 기본설계, 성능설계(최적화)"
+            ],
+            "course_name": "캡스톤설계프로젝트"
+          },
+          {
+            "course_id": "SWE3027",
+            "fit_reason": "시스템·임베디드 관심을 네트워크 연결과 운영체제, 성능 최적화가 결합된 환경으로 넓혀 볼 수 있다.",
+            "priority": "explore",
+            "description_evidence": [
+              "임베디드 플랫폼 부팅, RTOS등 임베디드시스템용 운영체제",
+              "네트워크 연결, 어플리케이션 플랫폼, 디버깅 및 성능 최적화"
+            ],
+            "course_name": "임베디드소프트웨어개론"
+          }
+        ]
+      },
+      "selection_usage": {
+        "on": {
+          "input_tokens": 25850,
+          "input_tokens_details": {
+            "cache_write_tokens": 24472,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 24472
+            },
+            "cached_tokens": 1375
+          },
+          "output_tokens": 1895,
+          "output_tokens_details": {
+            "reasoning_tokens": 211
+          },
+          "total_tokens": 27745
+        },
+        "off": {
+          "input_tokens": 24077,
+          "input_tokens_details": {
+            "cache_write_tokens": 22699,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 22699
+            },
+            "cached_tokens": 1375
+          },
+          "output_tokens": 1824,
+          "output_tokens_details": {
+            "reasoning_tokens": 230
+          },
+          "total_tokens": 25901
+        }
+      },
+      "paths": {
+        "industry": {
+          "course_jaccard": 0.9230769230769231,
+          "semester_course_jaccard": 0.6666666666666666,
+          "before": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 프로그래밍과 자료구조를 시스템 실행 및 성능 분석의 기반으로 확장한다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "시스템프로그래밍실습, 알고리즘개론, 컴퓨터구조개론은 로드맵보다 늦게 배치했다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "네트워크 통신과 데이터·웹 서비스의 기반을 연결한다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3003",
+                "SWE3048"
+              ],
+              "note": "데이터베이스개론은 로드맵보다 한 학기 늦게 배치했다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "데이터베이스개론",
+                "웹프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 실습과 분산 시스템의 정합성·결함 내성을 심화한다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004"
+              ],
+              "note": "분산컴퓨팅원론은 운영체제와 네트워크 기반을 쌓은 뒤 배치했다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬·분산 시스템 설계를 확장하고 관심 문제를 설계 결과물로 연결한다.",
+              "course_ids": [
+                "LOCAL2026-3cbcb85602ae",
+                "LOCAL2026-31f2ee5098e3",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "병렬컴퓨팅개론",
+                "초연결네트워크시스템",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 C·C++와 자료구조를 운영체제, 시스템 프로그래밍, 알고리즘 및 데이터베이스 기초로 연결한다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE2016",
+                "SWE3003"
+              ],
+              "note": "2학년 로드맵의 시스템프로그래밍실습과 알고리즘개론을 3-1에 배치한다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "알고리즘개론",
+                "데이터베이스개론"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "네트워크와 웹의 통신 구조를 익히고 컴퓨터 구조로 성능 이해의 기반을 넓힌다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3048",
+                "SWE3005"
+              ],
+              "note": "2학년 로드맵의 컴퓨터구조개론을 3-2에 배치한다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "웹프로그래밍실습",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 프로그래밍을 실습하고 분산 시스템의 일관성·결함 내성과 멀티코어 성능을 살펴본다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004",
+                "SWE3021"
+              ],
+              "note": "네트워크 기초 이후 분산컴퓨팅원론을 배치하고, 멀티코어컴퓨팅은 로드맵보다 한 학기 앞당긴다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론",
+                "멀티코어컴퓨팅"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬성과 확장 가능한 네트워크 시스템을 심화하고 관심 문제를 설계 결과물로 연결한다.",
+              "course_ids": [
+                "LOCAL2026-3cbcb85602ae",
+                "LOCAL2026-31f2ee5098e3",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "병렬컴퓨팅개론",
+                "초연결네트워크시스템",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        },
+        "grad": {
+          "course_jaccard": 0.7857142857142857,
+          "semester_course_jaccard": 0.5625,
+          "before": [
+            {
+              "semester": "3-1",
+              "intent": "자료구조와 C·C++ 이수 경험을 바탕으로 운영체제, 시스템 구현과 분석 기초를 다진다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE2016",
+                "SWE3026"
+              ],
+              "note": "시스템프로그래밍실습과 알고리즘개론은 로드맵보다 늦게 배치했다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "알고리즘개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "네트워크 프로토콜과 컴퓨터 구조를 통해 통신과 시스템 성능의 기반을 이해한다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3005"
+              ],
+              "note": "컴퓨터구조개론은 로드맵보다 늦게 배치했다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 실습과 분산 시스템의 일관성·결함 내성을 연결하고 모델링 방법을 익힌다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004",
+                "SWE3059"
+              ],
+              "note": "분산컴퓨팅원론은 네트워크 기초 이후에, 모델링과시뮬레이션은 로드맵보다 앞서 배치했다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론",
+                "모델링과시뮬레이션"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬 처리와 확장 가능한 시스템을 살펴보고 관심 문제를 설계 과제로 구체화한다.",
+              "course_ids": [
+                "LOCAL2026-3cbcb85602ae",
+                "LOCAL2026-31f2ee5098e3",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "병렬컴퓨팅개론",
+                "초연결네트워크시스템",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 C·C++와 자료구조를 바탕으로 운영체제와 시스템 구현·분석의 기초를 다진다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE3005",
+                "SWE2016"
+              ],
+              "note": "시스템프로그래밍실습, 컴퓨터구조개론, 알고리즘개론은 로드맵보다 늦게 배치했다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "컴퓨터구조개론",
+                "알고리즘개론"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "통신 프로토콜과 데이터 모델을 이해하고 지연 분석을 위한 확률 기초를 익힌다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3003",
+                "SWE3026"
+              ],
+              "note": "데이터베이스개론과 확률과랜덤프로세스는 시스템 기초 학습 뒤에 배치했다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "데이터베이스개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "분산 시스템의 합의·일관성·결함 내성을 살펴보고 네트워크 구현과 시뮬레이션으로 연결한다.",
+              "course_ids": [
+                "ESW4004",
+                "SWE3031",
+                "SWE3059"
+              ],
+              "note": "분산컴퓨팅원론은 운영체제와 네트워크 학습 뒤에, 모델링과시뮬레이션은 로드맵보다 앞에 배치했다.",
+              "course_names": [
+                "분산컴퓨팅원론",
+                "네트워크프로젝트",
+                "모델링과시뮬레이션"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬 성능과 분산 서비스 설계를 확장하고 관심 문제를 설계 주제로 구체화한다.",
+              "course_ids": [
+                "SWE3021",
+                "LOCAL2026-31f2ee5098e3",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "멀티코어컴퓨팅",
+                "초연결네트워크시스템",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "language_flags": {
+        "on": [],
+        "off": []
+      },
+      "errors": [],
+      "on_result_path": "experiments/model-benchmark/baseline/S002.gpt-6.1-terra.medium.result.json",
+      "off_result_path": "experiments/stage1-fewshot/off-results/S002.gpt-6.1-terra.medium.result.json"
+    }
+  ]
+}

@@ -1,0 +1,4988 @@
+{
+  "settings": {
+    "stage1_few_shot": true,
+    "stage2_few_shot": false
+  },
+  "cases": [
+    {
+      "student_id": "S001",
+      "model": "gpt-6.1-terra",
+      "effort": "high",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 25531,
+        "grad_plan_ready": 34531,
+        "industry_plan_ready": 38584,
+        "plans_ready": 38585,
+        "plan_phase": 13037,
+        "detail_2-2_ready": 59332,
+        "first_detail_ready": 59332,
+        "detail_3-1_ready": 64654,
+        "detail_3-2_ready": 81641,
+        "detail_4-1_ready": 98291,
+        "explanation_phase": 59705,
+        "all_ready": 98293,
+        "run_duration": 98293
+      },
+      "stage1": [
+        {
+          "course_id": "SWE3051",
+          "course_name": "컴퓨터비전개론",
+          "priority": "core",
+          "fit_reason": "선택한 보행자 인식 장면과 직접 연결되는 물체 인식·추적과 영상 처리의 기반을 배울 수 있습니다."
+        },
+        {
+          "course_id": "SWE3011",
+          "course_name": "인공지능개론",
+          "priority": "core",
+          "fit_reason": "영상표현과 외곽선 검출을 인공지능의 탐색·신경망 개념과 함께 살펴보며 컴퓨터비전의 기초를 넓힐 수 있습니다."
+        },
+        {
+          "course_id": "SWE3050",
+          "course_name": "기계학습원론",
+          "priority": "core",
+          "fit_reason": "영상 인식에 필요한 학습 모델을 이해하고 구현하는 기반으로, 지도학습부터 심층 신경망 기초까지 연결됩니다."
+        },
+        {
+          "course_id": "SWE3052",
+          "course_name": "심층신경망개론",
+          "priority": "core",
+          "fit_reason": "관심 있는 영상 인식 모델을 이해하는 데 중요한 CNN과 신경망 학습·정규화 개념을 다룹니다."
+        },
+        {
+          "course_id": "SWE3032",
+          "course_name": "인공지능프로젝트",
+          "priority": "core",
+          "fit_reason": "이미지 인식 응용프로그램 구현을 통해 관심 분야의 이론을 실제 문제에 적용해 볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "support",
+          "fit_reason": "확률분포와 기대값을 익혀 영상 데이터의 불확실성과 기계학습 모델을 이해하는 수학적 기반을 쌓을 수 있습니다."
+        },
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "support",
+          "fit_reason": "이수한 자료구조를 바탕으로 탐색과 알고리즘 분석을 익혀 영상 처리와 AI 문제를 다룰 기반을 넓힐 수 있습니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "support",
+          "fit_reason": "자율주행 보행자 인식과 로봇에 대한 두 관심을 연결해, 인식 작업의 완료 시점과 실시간성 보장을 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE3027",
+          "course_name": "임베디드소프트웨어개론",
+          "priority": "explore",
+          "fit_reason": "드론·로봇에 관한 추가 관심을 임베디드 운영체제와 멀티미디어 처리로 확장할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "support",
+          "fit_reason": "프로세스와 기억장치 관리 개념은 관심 있는 로봇·임베디드 환경의 자원 관리를 이해하는 기반이 됩니다."
+        },
+        {
+          "course_id": "SWE3047",
+          "course_name": "모바일앱프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "1순위인 화면 개발과 장치 관심을 함께 살려 모바일 앱과 센서 활용을 실습할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3053",
+          "course_name": "HCI개론",
+          "priority": "support",
+          "fit_reason": "화면 개발 관심을 사용자 인터페이스의 디자인뿐 아니라 프로토타이핑과 평가까지 넓힐 수 있습니다."
+        },
+        {
+          "course_id": "SWE3048",
+          "course_name": "웹프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "화면 개발과 서버 개발 관심을 클라이언트-서버 모델 및 웹 서비스 구현으로 연결할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3003",
+          "course_name": "데이터베이스개론",
+          "priority": "support",
+          "fit_reason": "2순위 서버 개발 관심에 맞춰 데이터베이스 설계와 관계형 모델의 기초를 다질 수 있습니다."
+        },
+        {
+          "course_id": "SWE3008",
+          "course_name": "컴퓨터그래픽스개론",
+          "priority": "explore",
+          "fit_reason": "좌표 변환과 3차원 표현을 배우며 영상 인식에서의 시각적 데이터를 화면에 표현하는 관점까지 확장할 수 있습니다."
+        }
+      ],
+      "paths": {
+        "grad": {
+          "goal": "영상 인식의 표현과 데이터 조건에 따른 성능 차이를 탐구하고 구현 역량을 쌓는 제안 경로",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 자료구조를 바탕으로 알고리즘 분석의 기초를 다진다.",
+              "course_ids": [
+                "SWE2016"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "기계학습에 필요한 확률 기초와 시스템 자원 관리 개념을 익힌다.",
+              "course_ids": [
+                "SWE3026",
+                "SWE3004"
+              ],
+              "note": "",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "인공지능의 기초를 넓히고 영상 인식의 실시간 제약을 살펴본다.",
+              "course_ids": [
+                "SWE3011",
+                "SWE3060"
+              ],
+              "note": "",
+              "course_names": [
+                "인공지능개론",
+                "실시간시스템개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "학습 모델과 영상 인식 방법을 이해하고 이미지 인식 구현에 적용한다.",
+              "course_ids": [
+                "SWE3050",
+                "SWE3052",
+                "SWE3051",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 계획 기간에 포함하기 위해 권장 로드맵의 4-2보다 앞에 배치했다.",
+              "course_names": [
+                "기계학습원론",
+                "심층신경망개론",
+                "컴퓨터비전개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        },
+        "industry": {
+          "goal": "관심에서 도출한 제안 목표인 영상 인식 기능의 설계·평가 역량을 쌓고, 화면 개발과 실시간 시스템으로 확장한다.",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 자료구조에서 알고리즘과 확률 기반으로 이어간다.",
+              "course_ids": [
+                "SWE2016",
+                "SWE3026"
+              ],
+              "note": "확률과랜덤프로세스는 기계학습 기반을 위해 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "알고리즘개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "인공지능 기초를 익히며 모바일 화면 구현과 운영체제 기반을 함께 다진다.",
+              "course_ids": [
+                "SWE3011",
+                "SWE3047",
+                "SWE3004"
+              ],
+              "note": "인공지능개론은 이후 기계학습으로 이어지도록 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "인공지능개론",
+                "모바일앱프로그래밍실습",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "기계학습 모델 구현을 배우고 웹 서비스와 실시간 시스템으로 확장한다.",
+              "course_ids": [
+                "SWE3050",
+                "SWE3048",
+                "SWE3060"
+              ],
+              "note": "기계학습원론은 심층신경망 학습에 앞서 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "기계학습원론",
+                "웹프로그래밍실습",
+                "실시간시스템개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "심층신경망과 컴퓨터비전을 익히며 이미지 인식 응용 구현으로 연결한다.",
+              "course_ids": [
+                "SWE3052",
+                "SWE3051",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 계획 기간 안에 영상 인식을 다루도록 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "심층신경망개론",
+                "컴퓨터비전개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "2-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "영상 관련 항목을 검색하고 결과를 보여 주는 작은 화면을 만들어 보세요. 탐색 방식을 바꾸어 비교 횟수를 기록하면 알고리즘 학습과 화면 개발 관심을 함께 연결할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "확률분포와 기대값을 영상 인식 결과 평가와 연결해 서로 설명하고, 어떤 조건에서 해석이 달라지는지 질문해 보세요.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.industry"
+              ],
+              "name": "전공 스터디"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "정렬된 같은 데이터에서 순차 탐색과 이진 탐색을 비교해 보세요. 입력 크기가 커질수록 이진 탐색의 비교 횟수가 더 천천히 증가한다는 가정을 세우고, 탐색 조건과 비교 횟수를 기록합니다.",
+              "evidence_refs": [
+                "completed.SWE2015",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "optional",
+              "purpose": "영상 인식 관련 논문 한 편에서 데이터 조건과 평가 지표를 정리하고, 조건이 바뀌면 성능 차이를 어떻게 검증할지 질문을 만들어 보세요.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "소수 이미지의 외곽선 결과를 비교하고 모바일 화면에 표시해, 영상 정보와 인식 결과를 사용자에게 전달하는 방식을 살펴봅니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "goal.industry",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "영상 인식 논문을 읽으며 조명 등 데이터 조건이 달라질 때 성능이 달라진다는 가정과 평가 기준을 정리하고, 조건별 결과를 비교합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad",
+                "field.primary"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 영상 인식 예제를 골라 결과와 평가 내용을 화면에 보여 주고, 개선할 점 하나를 정해 기록합니다. 기계학습과 웹 학습을 화면 개발 관심에 연결합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "axis.approach",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "영상 인식 관련 논문 한 편에서 데이터 조건, 표현 방식, 평가 기준을 정리하고, 조건이 바뀌면 성능 차이가 어떻게 나타날지 비교 질문을 만듭니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "field.primary",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 이미지 인식 예시의 입력과 결과를 보여주는 화면을 구성하고, 잘못 인식한 사례를 기록해 기능 개선점을 정리합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "axis.approach",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_INTERN",
+              "priority": "optional",
+              "purpose": "영상 인식과 화면·서버 개발 직무에서 요구하는 역량을 살펴보고, 이번 학기 결과물로 보여줄 수 있는 경험을 정리합니다.",
+              "evidence_refs": [
+                "goal.industry",
+                "role.U",
+                "role.K",
+                "axis.career"
+              ],
+              "name": "인턴십 탐색"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "영상 인식 논문 한 편에서 데이터 조건과 평가 지표를 정리하고, 조건 변화에 따른 성능 차이를 작은 범위에서 비교합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "기계학습과 비전에서 배운 모델의 가정과 평가 방법을 함께 설명하고, 조명 등 데이터 조건이 결과에 미칠 영향을 질문합니다.",
+              "evidence_refs": [
+                "field.primary",
+                "scene.SC01",
+                "goal.grad"
+              ],
+              "name": "전공 스터디"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 25503,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 26251,
+              "input_tokens_details": {
+                "cache_write_tokens": 26248,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 26248
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2003,
+              "output_tokens_details": {
+                "reasoning_tokens": 813
+              },
+              "total_tokens": 28254
+            },
+            "elapsed_ms": 25526,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 13019,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4902,
+              "input_tokens_details": {
+                "cache_write_tokens": 4899,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4899
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1030,
+              "output_tokens_details": {
+                "reasoning_tokens": 650
+              },
+              "total_tokens": 5932
+            },
+            "elapsed_ms": 13033,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 8963,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4904,
+              "input_tokens_details": {
+                "cache_write_tokens": 4901,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4901
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 671,
+              "output_tokens_details": {
+                "reasoning_tokens": 394
+              },
+              "total_tokens": 5575
+            },
+            "elapsed_ms": 8980,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "2-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 20714,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4617,
+              "input_tokens_details": {
+                "cache_write_tokens": 4614,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4614
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1696,
+              "output_tokens_details": {
+                "reasoning_tokens": 516
+              },
+              "total_tokens": 6313
+            },
+            "elapsed_ms": 20740,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 26031,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5483,
+              "input_tokens_details": {
+                "cache_write_tokens": 5480,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5480
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2193,
+              "output_tokens_details": {
+                "reasoning_tokens": 804
+              },
+              "total_tokens": 7676
+            },
+            "elapsed_ms": 26054,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 22294,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5772,
+              "input_tokens_details": {
+                "cache_write_tokens": 5769,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5769
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1892,
+              "output_tokens_details": {
+                "reasoning_tokens": 516
+              },
+              "total_tokens": 7664
+            },
+            "elapsed_ms": 22299,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 33621,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5391,
+              "input_tokens_details": {
+                "cache_write_tokens": 5388,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5388
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2945,
+              "output_tokens_details": {
+                "reasoning_tokens": 982
+              },
+              "total_tokens": 8336
+            },
+            "elapsed_ms": 33631,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-16-40-572Z-3bf1a2",
+      "source_directory": "experiments/model-benchmark/baseline",
+      "output_budgets": {
+        "select": 4500,
+        "plan": 3000,
+        "explain": 6500
+      },
+      "expanded_budgets": false
+    },
+    {
+      "student_id": "S002",
+      "model": "gpt-6.1-terra",
+      "effort": "high",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 24439,
+        "grad_plan_ready": 35010,
+        "industry_plan_ready": 35012,
+        "plans_ready": 35015,
+        "plan_phase": 10564,
+        "detail_3-2_ready": 55154,
+        "first_detail_ready": 55154,
+        "detail_3-1_ready": 66936,
+        "detail_4-1_ready": 77179,
+        "detail_4-2_ready": 89977,
+        "explanation_phase": 54959,
+        "all_ready": 89979,
+        "run_duration": 89979
+      },
+      "stage1": [
+        {
+          "course_id": "SWE3022",
+          "course_name": "컴퓨터네트워크개론",
+          "priority": "core",
+          "fit_reason": "동시 요청이 오가는 서버를 이해하는 데 필요한 통신 프로토콜과 계층의 기반을 다집니다."
+        },
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "core",
+          "fit_reason": "프로세스와 자원 관리, 분산·병렬 시스템 설계를 통해 서버가 요청을 처리하는 시스템 기반을 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE2024",
+          "course_name": "시스템프로그래밍실습",
+          "priority": "core",
+          "fit_reason": "이수한 C·C++ 프로그래밍을 바탕으로 소켓과 스레드를 사용해 서버 통신과 동시 처리에 접근할 수 있습니다."
+        },
+        {
+          "course_id": "ESW4004",
+          "course_name": "분산컴퓨팅원론",
+          "priority": "core",
+          "fit_reason": "관심을 보인 분산 처리와 장애 상황을 분산 합의, 일관성, 결함 내성의 관점에서 깊이 탐구할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3031",
+          "course_name": "네트워크프로젝트",
+          "priority": "core",
+          "fit_reason": "네트워크 계층과 프로토콜을 시뮬레이션 및 소켓 프로그래밍으로 다뤄 통신 원리와 구현을 연결합니다."
+        },
+        {
+          "course_id": "LOCAL2026-31f2ee5098e3",
+          "course_name": "초연결네트워크시스템",
+          "priority": "core",
+          "fit_reason": "통신 지연과 서버 안정성에 대한 관심을 분산 서비스와 네트워크의 확장성·신뢰성 설계로 확장합니다."
+        },
+        {
+          "course_id": "LOCAL2026-3cbcb85602ae",
+          "course_name": "병렬컴퓨팅개론",
+          "priority": "core",
+          "fit_reason": "동시성에 따른 성능 차이를 스레드 병렬성, 부하 분산, 동기화의 관점에서 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE3021",
+          "course_name": "멀티코어컴퓨팅",
+          "priority": "support",
+          "fit_reason": "동시 요청 처리에 관심을 둔 학생에게 멀티코어 구조와 응용프로그램 병렬화는 성능을 이해하는 보완 경로입니다."
+        },
+        {
+          "course_id": "SWE3005",
+          "course_name": "컴퓨터구조개론",
+          "priority": "support",
+          "fit_reason": "서버 성능을 소프트웨어뿐 아니라 프로세서 구조와 병렬처리 관점에서도 이해하는 기반이 됩니다."
+        },
+        {
+          "course_id": "SWE2001",
+          "course_name": "시스템프로그램",
+          "priority": "support",
+          "fit_reason": "이수한 자료구조와 C·C++를 시스템 소프트웨어의 설계·구현 및 하드웨어와의 관계로 연결합니다."
+        },
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "support",
+          "fit_reason": "이수한 자료구조를 바탕으로 알고리즘 분석과 탐색을 익혀 대규모 요청 처리의 성능을 생각하는 기초를 마련합니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "support",
+          "fit_reason": "확률 분포와 랜덤 프로세스는 요청량과 통신 지연처럼 변동하는 현상을 분석하는 데 도움이 되는 이론적 기반입니다."
+        },
+        {
+          "course_id": "SWE3003",
+          "course_name": "데이터베이스개론",
+          "priority": "support",
+          "fit_reason": "티켓팅 서비스의 데이터 관리에 관심을 연결해 관계형 모델과 데이터베이스 설계의 기초를 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE3048",
+          "course_name": "웹프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "티켓팅처럼 사용자가 요청하는 서비스를 클라이언트·서버 모델과 웹 프로토콜 관점에서 이해할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "explore",
+          "fit_reason": "통신 지연에 대한 관심을 처리량뿐 아니라 작업 완료 시점의 예측 가능성과 실시간 네트워크로 확장합니다."
+        },
+        {
+          "course_id": "SWE3059",
+          "course_name": "모델링과시뮬레이션",
+          "priority": "explore",
+          "fit_reason": "분산 시스템의 성능을 질문으로 삼을 때, 모델링과 시뮬레이션을 분석 방법으로 검토할 수 있습니다."
+        }
+      ],
+      "paths": {
+        "grad": {
+          "goal": "동시성·통신·장애 가정에 따른 정합성과 성능 차이를 탐구하는 방향",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 프로그래밍과 자료구조를 바탕으로 운영체제, 시스템 구현과 성능 분석의 기초를 다집니다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE2016",
+                "SWE3026"
+              ],
+              "note": "시스템프로그래밍실습과 알고리즘개론은 로드맵의 2-2보다 늦게 배치했습니다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "알고리즘개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "통신 프로토콜과 컴퓨터 구조를 익혀 시스템의 통신·처리 기반을 이해합니다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3005"
+              ],
+              "note": "컴퓨터구조개론은 로드맵의 2-2보다 늦게 배치했습니다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 구현과 분산 합의·일관성·결함 내성을 연결해 방법과 가정을 비교합니다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004"
+              ],
+              "note": "분산컴퓨팅원론은 학석공통 표시 위치인 3-1보다 늦춰 네트워크 기초 이후에 배치했습니다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬성과 분산 서비스의 성능을 확장해 살펴보고 모델링·시뮬레이션을 분석 방법으로 검토합니다.",
+              "course_ids": [
+                "LOCAL2026-3cbcb85602ae",
+                "LOCAL2026-31f2ee5098e3",
+                "SWE3059"
+              ],
+              "note": "",
+              "course_names": [
+                "병렬컴퓨팅개론",
+                "초연결네트워크시스템",
+                "모델링과시뮬레이션"
+              ]
+            }
+          ]
+        },
+        "industry": {
+          "goal": "동시 요청과 장애를 다루는 서버·네트워크 구현 및 성능·정합성 분석 역량을 기른다.",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "자료구조와 C·C++ 이수를 바탕으로 시스템 구현, 운영체제, 알고리즘과 데이터 관리의 기반을 다진다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE2016",
+                "SWE3003"
+              ],
+              "note": "시스템프로그래밍실습과 알고리즘개론은 로드맵상 2-2 과목을 현재 학기부터 배치한다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "알고리즘개론",
+                "데이터베이스개론"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "통신 프로토콜과 클라이언트·서버 프로그래밍을 연결한다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3048"
+              ],
+              "note": "",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "웹프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 구현을 익히고 분산 환경의 일관성과 결함 내성을 살펴본다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004"
+              ],
+              "note": "로드맵상 3-1에 위치한 분산컴퓨팅원론을 운영체제와 네트워크 학습 이후에 배치한다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "분산 서비스의 확장성과 안정성을 병렬 처리·동기화 관점으로 확장한다.",
+              "course_ids": [
+                "LOCAL2026-31f2ee5098e3",
+                "LOCAL2026-3cbcb85602ae"
+              ],
+              "note": "",
+              "course_names": [
+                "초연결네트워크시스템",
+                "병렬컴퓨팅개론"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "티켓 요청을 주제로 작은 클라이언트·서버 기능을 만들고, 요청과 응답이 오가는 과정을 기록해 웹과 네트워크 개념을 연결합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "분산 시스템 관련 글이나 논문 한 편을 읽고 통신 지연·장애에 관한 가정과 평가 기준을 정리합니다. 가정이 달라지면 응답시간이나 정합성에 어떤 차이가 생길지 비교 질문을 남겨 4-1 학습으로 이어갑니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.grad",
+                "axis.approach"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "동시 요청에 응답하는 작은 프로그램을 구상하고, 요청 수에 따른 응답과 오류를 기록해 시스템 프로그래밍과 서버 관심사를 연결합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "goal.industry",
+                "profile.semester"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "요청 도착의 변동이 지연에 미치는 영향을 질문으로 정하고, 관련 논문 한 편의 가정과 평가 기준을 정리합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "axis.approach",
+                "goal.grad",
+                "profile.semester"
+              ],
+              "name": "논문 읽기·작은 재현"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "확률 모델과 시스템 처리 조건을 함께 설명하며 어떤 가정을 바꾸면 비교 결과가 달라질지 토론합니다.",
+              "evidence_refs": [
+                "goal.grad",
+                "field.primary",
+                "profile.semester"
+              ],
+              "name": "전공 스터디"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 요청 처리 서비스를 주제로 정하고, 동시 요청과 장애 상황에서 응답과 상태가 어떻게 달라지는지 기록해 두 과목의 개념을 연결합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry",
+                "completed.SWE2015"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "분산 일관성이나 결함 내성에 관한 논문 한 편을 골라 통신·장애 가정과 평가 기준을 정리합니다. 일관성 방식에 따라 응답 시간과 오래된 값 읽기가 어떻게 달라지는지 작은 비교 질문도 세워 봅니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "axis.approach",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "4-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "동시 요청을 처리하는 작은 서비스 모델을 만들고 요청 수를 바꾸며 응답 시간과 실패 결과를 기록해, 4-2의 병렬 처리와 안정성 개념을 연결합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry",
+                "completed.LOCAL2026-013d3d9f5eaf"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "동시성이나 분산 서비스 성능을 다룬 논문 한 편에서 통신·장애 가정과 평가 지표를 정리하고, 다른 가정에서는 결과가 어떻게 달라질지 비교 질문을 만듭니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "axis.approach",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 24416,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 25850,
+              "input_tokens_details": {
+                "cache_write_tokens": 24472,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 24472
+                },
+                "cached_tokens": 1375
+              },
+              "output_tokens": 2068,
+              "output_tokens_details": {
+                "reasoning_tokens": 698
+              },
+              "total_tokens": 27918
+            },
+            "elapsed_ms": 24433,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 10519,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4831,
+              "input_tokens_details": {
+                "cache_write_tokens": 4828,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4828
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 846,
+              "output_tokens_details": {
+                "reasoning_tokens": 433
+              },
+              "total_tokens": 5677
+            },
+            "elapsed_ms": 10552,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 10515,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4836,
+              "input_tokens_details": {
+                "cache_write_tokens": 4833,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4833
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 831,
+              "output_tokens_details": {
+                "reasoning_tokens": 449
+              },
+              "total_tokens": 5667
+            },
+            "elapsed_ms": 10548,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 31896,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5206,
+              "input_tokens_details": {
+                "cache_write_tokens": 5203,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5203
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2770,
+              "output_tokens_details": {
+                "reasoning_tokens": 751
+              },
+              "total_tokens": 7976
+            },
+            "elapsed_ms": 31914,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 20109,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4890,
+              "input_tokens_details": {
+                "cache_write_tokens": 4887,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4887
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1708,
+              "output_tokens_details": {
+                "reasoning_tokens": 484
+              },
+              "total_tokens": 6598
+            },
+            "elapsed_ms": 20128,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 21990,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4635,
+              "input_tokens_details": {
+                "cache_write_tokens": 4632,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4632
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1846,
+              "output_tokens_details": {
+                "reasoning_tokens": 433
+              },
+              "total_tokens": 6481
+            },
+            "elapsed_ms": 22016,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 23014,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5148,
+              "input_tokens_details": {
+                "cache_write_tokens": 5145,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5145
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1948,
+              "output_tokens_details": {
+                "reasoning_tokens": 516
+              },
+              "total_tokens": 7096
+            },
+            "elapsed_ms": 23031,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-16-40-572Z-3bf1a2",
+      "source_directory": "experiments/model-benchmark/baseline",
+      "output_budgets": {
+        "select": 4500,
+        "plan": 3000,
+        "explain": 6500
+      },
+      "expanded_budgets": false
+    },
+    {
+      "student_id": "S001",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 18332,
+        "grad_plan_ready": 25249,
+        "industry_plan_ready": 26055,
+        "plans_ready": 26059,
+        "plan_phase": 7709,
+        "detail_2-2_ready": 42459,
+        "first_detail_ready": 42459,
+        "detail_3-1_ready": 43481,
+        "detail_4-1_ready": 61818,
+        "detail_3-2_ready": 62820,
+        "explanation_phase": 36760,
+        "all_ready": 62821,
+        "run_duration": 62821
+      },
+      "stage1": [
+        {
+          "course_id": "SWE3051",
+          "course_name": "컴퓨터비전개론",
+          "priority": "core",
+          "fit_reason": "보행자 인식에 관심이 있다면 이미지 분류와 물체 인식·추적을 직접 연결해 볼 수 있는 핵심 과목입니다."
+        },
+        {
+          "course_id": "SWE3011",
+          "course_name": "인공지능개론",
+          "priority": "core",
+          "fit_reason": "영상표현과 외곽선 검출을 AI의 탐색·신경망 기초와 함께 살펴보며 컴퓨터비전의 출발점을 넓힐 수 있습니다."
+        },
+        {
+          "course_id": "SWE3050",
+          "course_name": "기계학습원론",
+          "priority": "core",
+          "fit_reason": "영상 인식 모델을 설계하고 평가하려는 관심에 맞춰 지도학습과 신경망의 이론·구현 기반을 쌓을 수 있습니다."
+        },
+        {
+          "course_id": "SWE3052",
+          "course_name": "심층신경망개론",
+          "priority": "core",
+          "fit_reason": "보행자 인식에 활용되는 심층신경망의 구조와 학습 원리를 이해하고, CNN과 정규화 기법까지 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE3032",
+          "course_name": "인공지능프로젝트",
+          "priority": "core",
+          "fit_reason": "이미지 인식 응용프로그램을 팀 프로젝트로 구현하며 관심 있는 영상 인식 기능을 실제 결과물로 연결할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3054",
+          "course_name": "AI캡스톤디자인",
+          "priority": "core",
+          "fit_reason": "인공지능 기법을 현실 문제에 적용하는 캡스톤으로, 이미지 인식 응용을 구현해 보고 싶은 방향과 맞습니다."
+        },
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "support",
+          "fit_reason": "이미 이수한 자료구조를 바탕으로 탐색·그래프와 알고리즘 분석을 익혀 AI 문제 해결의 계산 기반을 다질 수 있습니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "support",
+          "fit_reason": "영상 데이터의 조건과 모델 결과를 이해하는 데 필요한 확률분포와 기대값의 기초를 보완합니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "support",
+          "fit_reason": "선택한 자율주행 보행자 인식 장면을 인식 정확도뿐 아니라 작업 완료 시간의 관점에서도 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE3005",
+          "course_name": "컴퓨터구조개론",
+          "priority": "support",
+          "fit_reason": "드론·로봇에 대한 추가 관심을 프로세서의 명령 실행과 하드웨어 구성 이해로 연결하는 시스템 기반입니다."
+        },
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "support",
+          "fit_reason": "드론·로봇 소프트웨어를 이해하는 데 필요한 프로세스·메모리 관리와 시스템 자원 관리의 기반을 제공합니다."
+        },
+        {
+          "course_id": "SWE3047",
+          "course_name": "모바일앱프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "1순위 관심인 화면 개발을 모바일 앱과 UX 디자인으로 연결하면서 센서 활용도 접할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3048",
+          "course_name": "웹프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "화면 개발과 서버 개발에 대한 관심을 클라이언트-서버 모델과 웹 서비스 개발 실습으로 함께 연결합니다."
+        },
+        {
+          "course_id": "SWE3053",
+          "course_name": "HCI개론",
+          "priority": "support",
+          "fit_reason": "화면 개발에 관심이 있다면 사용자 인터페이스의 설계뿐 아니라 프로토타이핑과 평가 관점을 보완할 수 있습니다."
+        },
+        {
+          "course_id": "ESW4006",
+          "course_name": "정보시각화",
+          "priority": "explore",
+          "fit_reason": "AI·데이터와 화면 개발 관심을 연결해 데이터와 기계학습 결과를 사람이 이해하기 쉬운 시각적 표현으로 다루는 확장 과목입니다."
+        },
+        {
+          "course_id": "SWE3003",
+          "course_name": "데이터베이스개론",
+          "priority": "support",
+          "fit_reason": "서버 개발에 대한 두 번째 관심을 관계형 모델과 데이터베이스 설계의 기초로 연결합니다."
+        }
+      ],
+      "paths": {
+        "grad": {
+          "goal": "시각 표현과 데이터 조건에 따른 인식·일반화 차이를 탐구하는 방향",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 자료구조와 C·C++를 바탕으로 알고리즘과 컴퓨터 구조를 익힌다.",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "확률적 가정과 시스템 자원 관리의 기초를 다진다.",
+              "course_ids": [
+                "SWE3026",
+                "SWE3004"
+              ],
+              "note": "",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "인공지능과 기계학습의 기초를 익히고 실시간 인식의 시간 제약을 살펴본다.",
+              "course_ids": [
+                "SWE3011",
+                "SWE3050",
+                "SWE3060"
+              ],
+              "note": "기계학습원론은 이후 심층신경망과 비전 학습을 위해 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "인공지능개론",
+                "기계학습원론",
+                "실시간시스템개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "영상 인식과 심층신경망을 연결하고 프로젝트 구현을 통해 방법을 재현한다.",
+              "course_ids": [
+                "SWE3051",
+                "SWE3052",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 계획 기간 안에서 다루도록 로드맵보다 한 학기 앞에 배치했다.",
+              "course_names": [
+                "컴퓨터비전개론",
+                "심층신경망개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        },
+        "industry": {
+          "goal": "영상 인식 기능을 설계·평가하는 AI 개발을 탐색하고 구현 역량을 쌓는다.",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "자료구조 이수 경험을 알고리즘과 시스템 기초로 확장한다.",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "확률과 인공지능의 기초를 쌓고 모바일 화면 구현을 접한다.",
+              "course_ids": [
+                "SWE3026",
+                "SWE3011",
+                "SWE3047"
+              ],
+              "note": "인공지능개론은 기계학습 학습에 앞서 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "인공지능개론",
+                "모바일앱프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "기계학습 구현을 익히고 실시간성과 웹 서비스 개발로 관심을 확장한다.",
+              "course_ids": [
+                "SWE3050",
+                "SWE3060",
+                "SWE3048"
+              ],
+              "note": "기계학습원론은 심층신경망과 영상 인식 학습에 앞서 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "기계학습원론",
+                "실시간시스템개론",
+                "웹프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "컴퓨터비전과 심층신경망을 익히고 인공지능 응용을 프로젝트로 구현한다.",
+              "course_ids": [
+                "SWE3051",
+                "SWE3052",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 프로젝트와 연결하기 위해 로드맵보다 한 학기 일찍 배치했다.",
+              "course_names": [
+                "컴퓨터비전개론",
+                "심층신경망개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "2-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "영상 데이터를 다루는 작은 프로그램에서 탐색이나 정렬 방법을 바꿔 보고, 입력 크기에 따른 처리 결과와 시간을 기록합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "completed.SWE2015",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_OSS",
+              "priority": "optional",
+              "purpose": "관심 있는 영상 처리 프로젝트의 작은 이슈를 읽고, 데이터 처리 방식이나 실행 환경과 관련된 개선 가능성을 살펴봅니다.",
+              "evidence_refs": [
+                "field.primary",
+                "scene.SC01",
+                "axis.approach"
+              ],
+              "name": "오픈소스 기여"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "primary",
+              "purpose": "탐색 방법 두 가지를 골라 입력 크기와 데이터 배치에 대한 가정을 정하고, 분석한 계산량이 어떻게 달라지는지 비교합니다.",
+              "evidence_refs": [
+                "completed.SWE2015",
+                "goal.grad"
+              ],
+              "name": "전공 스터디"
+            },
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "optional",
+              "purpose": "영상 인식 연구 한 편에서 데이터 조건과 평가 기준을 정리하고, 조건이 바뀌면 일반화 결과도 달라질지 비교 질문을 적어 봅니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 모바일 화면을 만들고 사용자 입력과 결과 표시 흐름을 정리해, 화면 개발 관심과 이번 학기 앱 학습을 연결합니다.",
+              "evidence_refs": [
+                "role.U",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "영상 인식 결과를 비교할 때 어떤 데이터 조건과 평가 기준을 기록할지 확률 개념과 함께 정리합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.industry"
+              ],
+              "name": "전공 스터디"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "primary",
+              "purpose": "영상 데이터의 조건이 달라지면 인식 결과도 달라질 것이라는 가정을 세우고, 분포와 기대값을 이용해 비교 기준을 토론합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad"
+              ],
+              "name": "전공 스터디"
+            },
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "optional",
+              "purpose": "영상 인식 연구 한 편에서 데이터 조건과 평가 기준을 찾아, 조건 변화에 따른 일반화 차이를 어떻게 검증했는지 정리합니다.",
+              "evidence_refs": [
+                "goal.grad",
+                "scene.SC01"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 영상 인식 결과물을 구상하고 인식 결과를 화면에서 어떻게 보여줄지 정리해, 비전 학습과 화면 개발 관심을 연결합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "영상 인식 논문 한 편에서 데이터 조건과 평가 기준을 정리하고, 가능한 작은 범위에서 조건을 바꿔 결과를 비교합니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 웹 화면에서 인식 결과를 보여주는 흐름을 구상하고, 화면과 서버의 역할 및 결과를 기록해 보세요. 기계학습과 웹 프로그래밍 관심을 한 결과물로 연결할 수 있습니다.",
+              "evidence_refs": [
+                "role.U",
+                "role.K",
+                "scene.SC01",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "영상 인식 관련 논문 한 편에서 입력 표현, 데이터 조건과 평가 기준을 정리하고, 조건 변화에 따른 일반화 차이를 어떤 비교로 확인했는지 살펴보세요.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "기계학습 모델의 가정과 평가 기준을 함께 설명하고, 데이터 조건이 달라질 때 비교가 공정한지 질문을 정리해 보세요.",
+              "evidence_refs": [
+                "field.primary",
+                "goal.grad"
+              ],
+              "name": "전공 스터디"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 18318,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 26251,
+              "input_tokens_details": {
+                "cache_write_tokens": 26248,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 26248
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1538,
+              "output_tokens_details": {
+                "reasoning_tokens": 210
+              },
+              "total_tokens": 27789
+            },
+            "elapsed_ms": 18329,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 6883,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5118,
+              "input_tokens_details": {
+                "cache_write_tokens": 5115,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5115
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 503,
+              "output_tokens_details": {
+                "reasoning_tokens": 191
+              },
+              "total_tokens": 5621
+            },
+            "elapsed_ms": 6891,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 7687,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5116,
+              "input_tokens_details": {
+                "cache_write_tokens": 5113,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5113
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 530,
+              "output_tokens_details": {
+                "reasoning_tokens": 192
+              },
+              "total_tokens": 5646
+            },
+            "elapsed_ms": 7696,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "2-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 16369,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4737,
+              "input_tokens_details": {
+                "cache_write_tokens": 4734,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4734
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1341,
+              "output_tokens_details": {
+                "reasoning_tokens": 44
+              },
+              "total_tokens": 6078
+            },
+            "elapsed_ms": 16395,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 17388,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5480,
+              "input_tokens_details": {
+                "cache_write_tokens": 5477,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5477
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1458,
+              "output_tokens_details": {
+                "reasoning_tokens": 66
+              },
+              "total_tokens": 6938
+            },
+            "elapsed_ms": 17415,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 20344,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5795,
+              "input_tokens_details": {
+                "cache_write_tokens": 5792,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5792
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1721,
+              "output_tokens_details": {
+                "reasoning_tokens": 38
+              },
+              "total_tokens": 7516
+            },
+            "elapsed_ms": 20348,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 18310,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5095,
+              "input_tokens_details": {
+                "cache_write_tokens": 5092,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5092
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1539,
+              "output_tokens_details": {
+                "reasoning_tokens": 36
+              },
+              "total_tokens": 6634
+            },
+            "elapsed_ms": 18326,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-16-40-572Z-3bf1a2",
+      "source_directory": "experiments/model-benchmark/baseline",
+      "output_budgets": {
+        "select": 4500,
+        "plan": 3000,
+        "explain": 6500
+      },
+      "expanded_budgets": false
+    },
+    {
+      "student_id": "S002",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 22579,
+        "industry_plan_ready": 29680,
+        "grad_plan_ready": 30332,
+        "plans_ready": 30334,
+        "plan_phase": 7747,
+        "detail_3-2_ready": 48179,
+        "first_detail_ready": 48179,
+        "detail_3-1_ready": 52683,
+        "detail_4-1_ready": 65794,
+        "detail_4-2_ready": 71618,
+        "explanation_phase": 41283,
+        "all_ready": 71621,
+        "run_duration": 71621
+      },
+      "stage1": [
+        {
+          "course_id": "SWE3022",
+          "course_name": "컴퓨터네트워크개론",
+          "priority": "core",
+          "fit_reason": "대규모 요청이 오가는 시스템을 이해하는 데 필요한 컴퓨터 간 통신과 프로토콜의 기반을 다집니다."
+        },
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "core",
+          "fit_reason": "동시 요청을 처리하는 서버의 기반으로 프로세스와 자원 관리를 살펴보고, 분산·병렬 시스템의 운영체제 설계로 관심을 확장할 수 있습니다."
+        },
+        {
+          "course_id": "SWE2024",
+          "course_name": "시스템프로그래밍실습",
+          "priority": "core",
+          "fit_reason": "이수한 C·C++ 프로그래밍을 바탕으로 서버 통신에 관련된 프로세스, 소켓과 스레드를 실습할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3031",
+          "course_name": "네트워크프로젝트",
+          "priority": "core",
+          "fit_reason": "네트워크 계층과 프로토콜을 소켓 프로그래밍 및 시뮬레이션으로 연결해 통신 지연과 서버·네트워크 관심을 구체화할 수 있습니다."
+        },
+        {
+          "course_id": "ESW4004",
+          "course_name": "분산컴퓨팅원론",
+          "priority": "core",
+          "fit_reason": "분산 합의, 일관성, 결함 내성은 장애 상황에서 정합성과 성능의 차이를 탐구하려는 관심에 직접 연결됩니다."
+        },
+        {
+          "course_id": "LOCAL2026-31f2ee5098e3",
+          "course_name": "초연결네트워크시스템",
+          "priority": "core",
+          "fit_reason": "분산 서비스와 네트워크 설계를 성능·확장성·안정성 관점에서 살펴보며 대규모 동시 요청에 관한 관심을 심화할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3005",
+          "course_name": "컴퓨터구조개론",
+          "priority": "support",
+          "fit_reason": "프로세서 구조와 병렬처리 시스템을 살펴보며 서버 성능을 이해할 하드웨어 기반을 쌓습니다."
+        },
+        {
+          "course_id": "SWE2001",
+          "course_name": "시스템프로그램",
+          "priority": "support",
+          "fit_reason": "이미 배운 자료구조와 C·C++을 바탕으로 링커·로더와 하드웨어의 관계를 익혀 시스템 소프트웨어 이해를 넓힙니다."
+        },
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "support",
+          "fit_reason": "이수한 자료구조를 탐색·정렬·그래프 알고리즘과 분석 기준으로 확장해 시스템 성능을 살펴볼 기반을 다집니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "support",
+          "fit_reason": "확률 분포와 랜덤 프로세스는 변동하는 요청과 통신 환경을 분석하기 위한 수학적 기반으로 연결됩니다."
+        },
+        {
+          "course_id": "SWE3003",
+          "course_name": "데이터베이스개론",
+          "priority": "support",
+          "fit_reason": "티켓팅처럼 데이터를 다루는 서비스의 기반으로 관계형 모델과 파일조직을 이해하는 데 도움이 됩니다."
+        },
+        {
+          "course_id": "SWE3021",
+          "course_name": "멀티코어컴퓨팅",
+          "priority": "support",
+          "fit_reason": "동시 요청 처리의 성능에 관심을 두고 멀티코어 구조와 응용프로그램 병렬화·최적화를 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "LOCAL2026-3cbcb85602ae",
+          "course_name": "병렬컴퓨팅개론",
+          "priority": "support",
+          "fit_reason": "스레드·태스크 병렬성과 부하 분산, 동기화를 함께 다뤄 대규모 처리에서 성능 차이가 생기는 이유를 탐구할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3048",
+          "course_name": "웹프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "티켓팅 장면을 클라이언트와 서버가 통신하는 웹 서비스 관점에서 구체화할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3059",
+          "course_name": "모델링과시뮬레이션",
+          "priority": "explore",
+          "fit_reason": "인터넷 같은 복잡한 시스템을 모델링하고 시뮬레이션하는 방법은 요청과 통신 조건에 따른 시스템 동작을 탐구하는 데 보완적입니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "explore",
+          "fit_reason": "통신 지연에 대한 관심을 실행 시점의 예측 가능성과 실시간 네트워크라는 다른 시스템 요구사항으로 확장합니다."
+        },
+        {
+          "course_id": "SWE3028",
+          "course_name": "캡스톤설계프로젝트",
+          "priority": "support",
+          "fit_reason": "대규모 요청 처리처럼 관심 있는 문제를 선택·정의하고 시스템 설계와 성능 최적화까지 연결해 볼 수 있습니다."
+        }
+      ],
+      "paths": {
+        "industry": {
+          "goal": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발 역량을 탐색한다.",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 프로그래밍과 자료구조를 시스템 실행 및 성능 분석의 기반으로 확장한다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "시스템프로그래밍실습, 알고리즘개론, 컴퓨터구조개론은 로드맵보다 늦게 배치했다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "네트워크 통신과 데이터·웹 서비스의 기반을 연결한다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3003",
+                "SWE3048"
+              ],
+              "note": "데이터베이스개론은 로드맵보다 한 학기 늦게 배치했다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "데이터베이스개론",
+                "웹프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 실습과 분산 시스템의 정합성·결함 내성을 심화한다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004"
+              ],
+              "note": "분산컴퓨팅원론은 운영체제와 네트워크 기반을 쌓은 뒤 배치했다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬·분산 시스템 설계를 확장하고 관심 문제를 설계 결과물로 연결한다.",
+              "course_ids": [
+                "LOCAL2026-3cbcb85602ae",
+                "LOCAL2026-31f2ee5098e3",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "병렬컴퓨팅개론",
+                "초연결네트워크시스템",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        },
+        "grad": {
+          "goal": "동시성·통신·장애 조건에 따른 정합성과 성능 차이를 탐구할 기반을 쌓는다.",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "자료구조와 C·C++ 이수 경험을 바탕으로 운영체제, 시스템 구현과 분석 기초를 다진다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE2016",
+                "SWE3026"
+              ],
+              "note": "시스템프로그래밍실습과 알고리즘개론은 로드맵보다 늦게 배치했다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "알고리즘개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "네트워크 프로토콜과 컴퓨터 구조를 통해 통신과 시스템 성능의 기반을 이해한다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3005"
+              ],
+              "note": "컴퓨터구조개론은 로드맵보다 늦게 배치했다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 실습과 분산 시스템의 일관성·결함 내성을 연결하고 모델링 방법을 익힌다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004",
+                "SWE3059"
+              ],
+              "note": "분산컴퓨팅원론은 네트워크 기초 이후에, 모델링과시뮬레이션은 로드맵보다 앞서 배치했다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론",
+                "모델링과시뮬레이션"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬 처리와 확장 가능한 시스템을 살펴보고 관심 문제를 설계 과제로 구체화한다.",
+              "course_ids": [
+                "LOCAL2026-3cbcb85602ae",
+                "LOCAL2026-31f2ee5098e3",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "병렬컴퓨팅개론",
+                "초연결네트워크시스템",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 티켓 예약 웹 서비스를 구상해 요청 흐름과 저장할 데이터를 정리하고, 통신·데이터베이스 개념을 한 결과물에 연결해 봅니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "웹 요청이 오갈 때 각 통신 계층이 맡는 역할을 서로 설명하며 다음 학기의 네트워크 실습을 준비합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "field.primary"
+              ],
+              "name": "전공 스터디"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "동시 요청이나 통신 지연을 다룬 논문 한 편을 골라 가정과 평가 지표를 정리하고, 지연 조건에 따른 응답 시간 비교 질문을 만들어 봅니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.grad",
+                "axis.approach"
+              ],
+              "name": "논문 읽기·작은 재현"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "네트워크 프로토콜과 프로세서 구조에서 성능에 영향을 줄 수 있는 가정을 정리하고, 무엇을 비교해야 할지 토론합니다.",
+              "evidence_refs": [
+                "field.primary",
+                "goal.grad"
+              ],
+              "name": "전공 스터디"
+            }
+          ]
+        },
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "동시 요청을 주제로 작은 서버 프로그램을 구상하고 요청 수에 따른 동작을 기록해, 시스템프로그래밍 개념을 관심 직무와 연결합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry",
+                "completed.LOCAL2026-013d3d9f5eaf"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "optional",
+              "purpose": "운영체제의 프로세스와 스레드 개념을 서로 설명하며 서버에서 자원을 관리하는 방식을 정리합니다.",
+              "evidence_refs": [
+                "field.primary",
+                "goal.industry"
+              ],
+              "name": "전공 스터디"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "요청 간격에 관한 두 가정을 정하고 작은 프로그램에서 처리 시간과 결과의 정합성을 비교해, 질문·조건·결과를 기록합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.grad",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            },
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "optional",
+              "purpose": "동시성이나 통신 성능을 다룬 논문 한 편에서 연구 질문, 가정과 평가 기준을 정리해 다음 학기 네트워크 학습에 연결합니다.",
+              "evidence_refs": [
+                "goal.grad",
+                "axis.career",
+                "profile.semester"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "티켓팅을 소재로 작은 요청 처리 시스템을 구상하고, 요청 증가나 장애 상황에서 어떤 대응이 필요한지 설계와 결과를 기록합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry",
+                "completed.SWE2015"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "분산 시스템 관련 논문 한 편에서 일관성과 성능에 관한 주장, 장애 가정, 평가 기준을 정리하고 비교할 질문을 적습니다.",
+              "evidence_refs": [
+                "goal.grad",
+                "axis.approach",
+                "scene.SC07"
+              ],
+              "name": "논문 읽기·작은 재현"
+            },
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "optional",
+              "purpose": "요청 도착률을 다르게 둔 작은 모델에서 대기 시간과 처리량을 비교하고 가정과 결과를 기록합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.grad",
+                "completed.LOCAL2026-013d3d9f5eaf"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ]
+        },
+        "4-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_TEAM",
+              "priority": "primary",
+              "purpose": "캡스톤 관심 주제와 연결해 동시 요청 대응 구조의 역할과 인터페이스를 나누고, 처리 성능과 장애 대응 기준을 함께 정해 봅니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry"
+              ],
+              "name": "팀 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "동시성이나 분산 서비스 관련 논문을 읽고 요청 규모·통신 지연 가정과 평가 지표를 정리해 캡스톤의 비교 질문에 활용합니다.",
+              "evidence_refs": [
+                "goal.grad",
+                "axis.approach",
+                "scene.SC07"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 22563,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 25850,
+              "input_tokens_details": {
+                "cache_write_tokens": 24472,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 24472
+                },
+                "cached_tokens": 1375
+              },
+              "output_tokens": 1895,
+              "output_tokens_details": {
+                "reasoning_tokens": 211
+              },
+              "total_tokens": 27745
+            },
+            "elapsed_ms": 22574,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 7725,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5218,
+              "input_tokens_details": {
+                "cache_write_tokens": 5215,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5215
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 557,
+              "output_tokens_details": {
+                "reasoning_tokens": 184
+              },
+              "total_tokens": 5775
+            },
+            "elapsed_ms": 7741,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 7069,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5213,
+              "input_tokens_details": {
+                "cache_write_tokens": 5210,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5210
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 518,
+              "output_tokens_details": {
+                "reasoning_tokens": 174
+              },
+              "total_tokens": 5731
+            },
+            "elapsed_ms": 7086,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 22329,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5388,
+              "input_tokens_details": {
+                "cache_write_tokens": 5385,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5385
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1904,
+              "output_tokens_details": {
+                "reasoning_tokens": 47
+              },
+              "total_tokens": 7292
+            },
+            "elapsed_ms": 22339,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 17822,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5250,
+              "input_tokens_details": {
+                "cache_write_tokens": 5247,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5247
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1488,
+              "output_tokens_details": {
+                "reasoning_tokens": 44
+              },
+              "total_tokens": 6738
+            },
+            "elapsed_ms": 17836,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 17592,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5269,
+              "input_tokens_details": {
+                "cache_write_tokens": 5266,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5266
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1466,
+              "output_tokens_details": {
+                "reasoning_tokens": 45
+              },
+              "total_tokens": 6735
+            },
+            "elapsed_ms": 17601,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-terra",
+          "network_ms": 18918,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4922,
+              "input_tokens_details": {
+                "cache_write_tokens": 4919,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4919
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1580,
+              "output_tokens_details": {
+                "reasoning_tokens": 74
+              },
+              "total_tokens": 6502
+            },
+            "elapsed_ms": 18931,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-16-40-572Z-3bf1a2",
+      "source_directory": "experiments/model-benchmark/baseline",
+      "output_budgets": {
+        "select": 4500,
+        "plan": 3000,
+        "explain": 6500
+      },
+      "expanded_budgets": false
+    },
+    {
+      "student_id": "S001",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 53654,
+        "industry_plan_ready": 76956,
+        "grad_plan_ready": 77466,
+        "plans_ready": 77468,
+        "plan_phase": 23800,
+        "detail_3-1_ready": 122936,
+        "first_detail_ready": 122936,
+        "detail_2-2_ready": 137792,
+        "detail_3-2_ready": 170184,
+        "detail_4-1_ready": 193081,
+        "explanation_phase": 115613,
+        "all_ready": 193084,
+        "run_duration": 193084
+      },
+      "stage1": [
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "core",
+          "fit_reason": "이수한 자료구조개론에서 알고리즘의 탐색·분석으로 확장해, 영상 인식 기능을 구현할 때 계산량과 처리 효율을 판단할 기반을 다질 수 있습니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "core",
+          "fit_reason": "보행자 영상의 조건이 달라질 때 인식 결과를 해석하려면 확률적 관점이 필요합니다. 확률분포·독립·기대값은 영상 인식 모델의 학습과 결과를 이해하는 수학적 기반이 됩니다."
+        },
+        {
+          "course_id": "SWE3011",
+          "course_name": "인공지능개론",
+          "priority": "core",
+          "fit_reason": "선택한 보행자 인식 관심을 영상표현과 외각선 검출 같은 기초 개념부터 살펴보고, 신경망·탐색·지식표현을 포함한 AI 전반의 방법들과 연결할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3050",
+          "course_name": "기계학습원론",
+          "priority": "core",
+          "fit_reason": "C/C++와 자료구조 이수 경험을 바탕으로 학습 모델 구현으로 나아갈 수 있습니다. 보행자 인식에 관심을 둔 만큼, 지도학습과 신경망의 기본 원리를 이해하는 핵심 교과입니다."
+        },
+        {
+          "course_id": "SWE3052",
+          "course_name": "심층신경망개론",
+          "priority": "core",
+          "fit_reason": "보행자 영상 인식에 쓰이는 CNN의 구조를 이해하고, 학습알고리즘·활성화 함수·정규화가 모델 동작에 어떤 차이를 만드는지 살펴보는 데 적합합니다."
+        },
+        {
+          "course_id": "SWE3051",
+          "course_name": "컴퓨터비전개론",
+          "priority": "core",
+          "fit_reason": "‘자율주행차가 보행자를 알아보게 하기’와 가장 직접적으로 맞닿습니다. 영상 처리와 카메라 모델에서 물체 인식·추적까지 연결해, 보행자 인식 기능을 구성하는 시각 처리 단계를 이해할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3032",
+          "course_name": "인공지능프로젝트",
+          "priority": "core",
+          "fit_reason": "영상 인식에 대한 관심을 실제 응용프로그램 구현으로 이어갈 수 있는 적용 교과입니다. 이미지인식을 포함한 팀 프로젝트를 통해 AI 이론을 프로그램으로 구체화하는 경험과 연결됩니다."
+        },
+        {
+          "course_id": "SWE3005",
+          "course_name": "컴퓨터구조개론",
+          "priority": "support",
+          "fit_reason": "영상 인식을 드론·로봇에서 실행하는 관심으로 확장하려면 코드가 하드웨어에서 처리되는 방식을 이해하는 것이 중요합니다. 명령 실행과 파이프라인은 인식 프로그램의 처리 시간을 살펴볼 기반이 됩니다."
+        },
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "support",
+          "fit_reason": "C/C++로 배운 프로그램이 실제 시스템에서 실행되는 원리를 프로세스·메모리·입출력 관리로 확장합니다. 영상 인식 기능을 장치나 서버에서 실행할 때 자원 사용을 이해하는 데 도움이 됩니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "support",
+          "fit_reason": "보행자를 인식하는 것뿐 아니라 제때 결과를 내야 한다는 관점을 더합니다. 자율주행과 드론·로봇이라는 두 선택 장면을 작업 마감시간과 실행 예측 가능성으로 연결하는 보완 교과입니다."
+        },
+        {
+          "course_id": "SWE3027",
+          "course_name": "임베디드소프트웨어개론",
+          "priority": "explore",
+          "fit_reason": "영상 인식 소프트웨어를 로봇 같은 장치에서 실행하는 방향을 탐색할 수 있습니다. 임베디드 플랫폼·RTOS·멀티미디어 처리와 성능 최적화가 AI 학습을 장치 실행 환경으로 확장해 줍니다."
+        },
+        {
+          "course_id": "SWE3048",
+          "course_name": "웹프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "1순위 화면 개발과 2순위 서버 개발 관심을 함께 보완합니다. 영상 인식 결과를 사용자가 확인하는 웹 서비스로 확장할 때 필요한 클라이언트–서버 구조와 자바스크립트 구현을 배울 수 있습니다."
+        },
+        {
+          "course_id": "ESW4006",
+          "course_name": "정보시각화",
+          "priority": "support",
+          "fit_reason": "AI·데이터를 주 관심으로 두면서 화면 개발에도 관심이 있다는 점에 잘 맞습니다. 인식 결과와 불확실성을 사용자가 이해할 수 있게 표현하고, 기계학습의 설명력·신뢰도를 시각적으로 전달하는 방향을 보완합니다."
+        }
+      ],
+      "paths": {
+        "industry": {
+          "goal": "제안 목표: 영상 인식 기능을 구현·평가하고, 결과를 웹으로 전달하며 실행 자원과 시간 제약을 점검하기",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 자료구조에서 알고리즘 분석·확률·AI 기초로 확장",
+              "course_ids": [
+                "SWE2016",
+                "SWE3026",
+                "SWE3011"
+              ],
+              "note": "확률과랜덤프로세스와 인공지능개론은 기계학습에 앞서 기초를 갖추도록 앞당겼습니다.",
+              "course_names": [
+                "알고리즘개론",
+                "확률과랜덤프로세스",
+                "인공지능개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "기계학습 모델 구현과 실행 자원 관리의 기초 확보",
+              "course_ids": [
+                "SWE3050",
+                "SWE3004"
+              ],
+              "note": "기계학습원론은 심층신경망·비전 학습에 앞서 배치했습니다.",
+              "course_names": [
+                "기계학습원론",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "영상 인식 모델을 심화하고 결과를 보여 줄 웹 구현 학습",
+              "course_ids": [
+                "SWE3052",
+                "SWE3051",
+                "SWE3048"
+              ],
+              "note": "심층신경망개론과 컴퓨터비전개론은 프로젝트에 활용하도록 앞당겼습니다.",
+              "course_names": [
+                "심층신경망개론",
+                "컴퓨터비전개론",
+                "웹프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "영상 인식 응용을 통합 구현하고 시간 제약 관점에서 동작 점검",
+              "course_ids": [
+                "SWE3032",
+                "SWE3060"
+              ],
+              "note": "실시간시스템개론은 운영체제·비전 학습 후 시간 제약을 살펴보도록 늦췄습니다.",
+              "course_names": [
+                "인공지능프로젝트",
+                "실시간시스템개론"
+              ]
+            }
+          ]
+        },
+        "grad": {
+          "goal": "제안 목표: 영상 인식 모델을 구현·비교하며, 시각 표현과 데이터 조건에 따른 인식·일반화 차이를 검증한다.",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 C/C++·자료구조를 알고리즘 분석과 프로그램 실행 구조 이해로 확장",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "확률·AI의 기초 개념과 모델 실행에 쓰이는 자원 이해",
+              "course_ids": [
+                "SWE3026",
+                "SWE3011",
+                "SWE3004"
+              ],
+              "note": "인공지능개론은 기계학습에 앞서 기초를 익히도록 로드맵보다 한 학기 앞당깁니다.",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "인공지능개론",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "학습 모델의 가정 이해·구현·비교와 결과 시각화",
+              "course_ids": [
+                "SWE3050",
+                "ESW4006"
+              ],
+              "note": "기계학습원론을 로드맵보다 앞당기고, 정보시각화는 모델 구현과 함께 배치합니다.",
+              "course_names": [
+                "기계학습원론",
+                "정보시각화"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "시각 표현·정규화 방법을 비교하고 영상 인식 실험으로 재현·검증",
+              "course_ids": [
+                "SWE3052",
+                "SWE3051",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 로드맵의 4-2에서 앞당겨 영상 인식 프로젝트와 연결합니다.",
+              "course_names": [
+                "심층신경망개론",
+                "컴퓨터비전개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "보행자 포함 여부를 구분하는 작은 실험에서 기초 모델 두 개의 오탐·누락과 처리시간을 비교해 기록해 보세요. 결과를 사용자에게 어떻게 보여줄지는 화면 스케치로 남기고, 웹 구현은 다음 학기 학습과 연결하면 됩니다. 개선 목표가 분명한 결과물을 쌓으면서 AI·화면·서버 관심을 한 흐름으로 묶는 활동입니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "role.K",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "primary",
+              "purpose": "‘밝기 변화에 따른 인식 차이를 어떻게 공정하게 비교할까’를 주제로 짧은 스터디 기록을 만들어 보세요. 표현 방식에 대한 가정, 데이터 분할, 오탐·누락 기준, 고정할 실행 조건을 한 장에 정리하면 이번 학기의 확률·AI·운영체제를 다음 학기 모델 비교 계획으로 연결할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad",
+                "axis.approach",
+                "field.secondary.E"
+              ],
+              "name": "전공 스터디"
+            }
+          ]
+        },
+        "2-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "윤곽선 검출 한 가지를 구현하고, 소수 영상의 입력 크기별 결과와 처리 시간을 간단한 화면으로 비교해 보세요. 화면과 처리 부분 사이에 전달할 입력·결과 형식도 정리하면, 이번 학기의 AI·알고리즘 개념을 화면·서버 개발 관심과 함께 연결할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "role.K",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_STUDY",
+              "priority": "primary",
+              "purpose": "이미 배운 C/C++로 같은 문제를 푸는 두 알고리즘을 비교하는 소규모 스터디를 권합니다. 입력과 실행 환경을 맞추고 연산 수·처리 시간을 기록해, ‘입력 크기에 따른 시간 증가가 분석한 계산량과 일치하는가’를 검토하세요. 이번 학기의 알고리즘·구조 학습을 바탕으로, 이후 영상 인식 비교에서도 조건을 통제하고 결과를 해석하는 연습이 됩니다.",
+              "evidence_refs": [
+                "completed.LOCAL2026-98e5571c38b4",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "completed.SWE2015",
+                "goal.grad"
+              ],
+              "name": "전공 스터디"
+            }
+          ]
+        },
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "보행자 인식 결과를 확인하는 작은 웹 화면을 만들어 보세요. 입력 영상과 인식 결과를 함께 보여 주는 범위로 제한하고, 놓친 사례와 처리 시간을 기록하면 이번 학기의 비전·신경망·웹 학습을 묶고 다음 학기의 통합 구현과 시간 제약 점검을 준비할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "role.K",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "영상 인식 논문 한 편에서 데이터 구성, 비교 모델, 평가 지표를 정리하고 재현할 비교 하나만 골라 보세요. 예를 들어 학습 데이터 양이 줄면 두 모델의 성능 격차가 커진다는 가정을 두고, 평가 자료는 고정한 채 학습량만 바꿔 차이를 시각화하면 기계학습과 정보시각화를 함께 활용할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad",
+                "field.primary",
+                "axis.approach"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "복수전공을 병행하는 만큼 별도 대형 개발보다는, 영상 인식 결과를 화면으로 전달하는 흐름 하나에 범위를 한정하세요. 화면·서버 간 연결, 처리 시간, 오인식 사례를 짧게 기록하면 이번 학기의 응용 통합과 시간 제약 점검을 직무 관심에 맞는 결과물로 정리할 수 있습니다.",
+              "evidence_refs": [
+                "role.U",
+                "role.K",
+                "scene.SC01",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "시각 표현이나 정규화를 다룬 논문 한 편에서 비교 대상·데이터 분할·평가 기준을 먼저 정리하고, 변경 요소 하나만 작은 범위에서 재현해 보세요. 원래 주장과 같은 경향이 나타나는지, 달라진 데이터 조건이 결과 해석에 어떤 영향을 주는지 기록하면 이번 교과들의 비교·검증 관점을 연결할 수 있습니다.",
+              "evidence_refs": [
+                "field.primary",
+                "scene.SC01",
+                "goal.grad",
+                "axis.approach"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 53628,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 26251,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 26248
+              },
+              "output_tokens": 3408,
+              "output_tokens_details": {
+                "reasoning_tokens": 1552
+              },
+              "total_tokens": 29659
+            },
+            "elapsed_ms": 53642,
+            "queue_wait_ms": 0,
+            "output_budget": 9000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 23274,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5181,
+              "input_tokens_details": {
+                "cache_write_tokens": 5178,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5178
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1454,
+              "output_tokens_details": {
+                "reasoning_tokens": 1033
+              },
+              "total_tokens": 6635
+            },
+            "elapsed_ms": 23285,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 23781,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5183,
+              "input_tokens_details": {
+                "cache_write_tokens": 5180,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5180
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1445,
+              "output_tokens_details": {
+                "reasoning_tokens": 1034
+              },
+              "total_tokens": 6628
+            },
+            "elapsed_ms": 23794,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "2-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 60298,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5630,
+              "input_tokens_details": {
+                "cache_write_tokens": 5627,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5627
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3739,
+              "output_tokens_details": {
+                "reasoning_tokens": 1955
+              },
+              "total_tokens": 9369
+            },
+            "elapsed_ms": 60315,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 45438,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5744,
+              "input_tokens_details": {
+                "cache_write_tokens": 5741,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5741
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2908,
+              "output_tokens_details": {
+                "reasoning_tokens": 1034
+              },
+              "total_tokens": 8652
+            },
+            "elapsed_ms": 45452,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 47232,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 6220,
+              "input_tokens_details": {
+                "cache_write_tokens": 6217,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 6217
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3043,
+              "output_tokens_details": {
+                "reasoning_tokens": 1034
+              },
+              "total_tokens": 9263
+            },
+            "elapsed_ms": 47243,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 55272,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5789,
+              "input_tokens_details": {
+                "cache_write_tokens": 5786,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5786
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3564,
+              "output_tokens_details": {
+                "reasoning_tokens": 1552
+              },
+              "total_tokens": 9353
+            },
+            "elapsed_ms": 55282,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-30-47-487Z-46e5d5",
+      "source_directory": "experiments/model-benchmark/expanded",
+      "output_budgets": {
+        "select": 9000,
+        "plan": 6000,
+        "explain": 10000
+      },
+      "expanded_budgets": true
+    },
+    {
+      "student_id": "S002",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 90504,
+        "grad_plan_ready": 112103,
+        "industry_plan_ready": 114323,
+        "plans_ready": 114326,
+        "plan_phase": 23806,
+        "detail_3-2_ready": 167417,
+        "first_detail_ready": 167417,
+        "detail_3-1_ready": 174246,
+        "detail_4-1_ready": 216940,
+        "detail_4-2_ready": 223080,
+        "explanation_phase": 108752,
+        "all_ready": 223082,
+        "run_duration": 223082
+      },
+      "stage1": [
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "core",
+          "fit_reason": "수만 명의 동시 요청을 처리할 때 프로세스·메모리·입출력 자원이 어떻게 관리되는지 이해하는 핵심 기반입니다. 분산·병렬처리 시스템의 운영체제 설계까지 다뤄 서버 안정성에 대한 관심을 확장할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3022",
+          "course_name": "컴퓨터네트워크개론",
+          "priority": "core",
+          "fit_reason": "선택한 티켓팅 장면에서 요청이 서버와 오가는 통신 과정을 이해하는 핵심 교과입니다. 통신 지연에 대한 관심을 인터페이스 표준·프로토콜·OSI 모델의 관점으로 구체화할 수 있습니다."
+        },
+        {
+          "course_id": "ESW4004",
+          "course_name": "분산컴퓨팅원론",
+          "priority": "core",
+          "fit_reason": "티켓팅 요청을 여러 서버가 나눠 처리할 때 일부 서버에 장애가 생겨도 결과를 일관되게 유지하는 문제와 직접 연결됩니다. 분산 합의·일관성·결함 내성은 동시 요청과 장애 상황을 탐구할 핵심 개념입니다."
+        },
+        {
+          "course_id": "SWE2024",
+          "course_name": "시스템프로그래밍실습",
+          "priority": "core",
+          "fit_reason": "이수한 C/C++를 소켓·쓰레드·프로세스 통신을 사용하는 프로그램 개발로 이어갈 수 있습니다. 동시 요청을 받는 서버의 실행 단위와 통신 수단을 구현 관점에서 이해하는 데 적합합니다."
+        },
+        {
+          "course_id": "SWE2001",
+          "course_name": "시스템프로그램",
+          "priority": "core",
+          "fit_reason": "이수한 C/C++·자료구조를 어셈블러와 링커/로우더의 원리로 확장합니다. 서버 프로그램이 실행되기까지 관여하는 시스템 소프트웨어를 이해하는 기반을 마련할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3005",
+          "course_name": "컴퓨터구조개론",
+          "priority": "core",
+          "fit_reason": "C/C++ 이수 경험을 명령 실행·파이프라인 구조와 연결해, 서버의 처리 시간이 통신뿐 아니라 프로세서 구성에 따라 어떻게 달라지는지 살펴볼 기반입니다."
+        },
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "support",
+          "fit_reason": "자료구조 이수 경험을 알고리즘 분석으로 이어가면, 요청 규모가 커질 때 탐색·정렬 방식에 따른 처리 비용을 비교할 수 있습니다. 서버 성능을 하드웨어뿐 아니라 알고리즘 선택의 문제로도 살펴보게 해줍니다."
+        },
+        {
+          "course_id": "SWE3031",
+          "course_name": "네트워크프로젝트",
+          "priority": "core",
+          "fit_reason": "통신 지연에 대한 관심을 소켓프로그래밍과 네트워크 시뮬레이션·에뮬레이션으로 이어갈 수 있습니다. 계층·프로토콜의 원리와 구현을 함께 살펴보는 네트워크 적용 교과입니다."
+        },
+        {
+          "course_id": "SWE3021",
+          "course_name": "멀티코어컴퓨팅",
+          "priority": "core",
+          "fit_reason": "여러 서버로 요청을 나누는 분산 처리와 별개로, 한 서버 안의 여러 코어를 활용하는 방법도 중요합니다. 응용프로그램 병렬화·최적화를 통해 동시 요청 처리 성능을 서버 내부 구조와 연결해 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "support",
+          "fit_reason": "티켓팅처럼 요청량과 지연이 변동하는 상황을 확률분포·기대값과 랜덤 프로세스 모델로 바라보는 수학적 기반입니다. 시스템 성능을 하나의 고정된 수치가 아닌 변동하는 현상으로 분석하는 데 도움이 됩니다."
+        },
+        {
+          "course_id": "LOCAL2026-3cbcb85602ae",
+          "course_name": "병렬컴퓨팅개론",
+          "priority": "support",
+          "fit_reason": "동시 요청을 여러 실행 단위에 배분할 때 생기는 부하 불균형과 동기화 문제를 살펴볼 수 있습니다. 멀티코어에서 클러스터까지 다뤄 서버 내부 병렬 처리와 서버 간 자원 활용을 비교하는 확장에 적합합니다."
+        },
+        {
+          "course_id": "SWE3059",
+          "course_name": "모델링과시뮬레이션",
+          "priority": "support",
+          "fit_reason": "동시 요청과 통신 지연의 영향을 탐구할 때 시스템을 모델로 표현해 조건별 동작을 살펴보는 방법을 제공합니다. DEVS 기반 모델 프로그래밍·시뮬레이션을 시스템 분석에 연결할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3028",
+          "course_name": "캡스톤설계프로젝트",
+          "priority": "support",
+          "fit_reason": "티켓팅의 동시 요청·지연 문제를 구체적인 설계 목표로 바꾸려는 관심과 맞습니다. 문제선택·정의·분석에서 성능설계까지 이어지는 과정에서 시스템·네트워크 개념을 종합해 적용할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "explore",
+          "fit_reason": "티켓팅의 응답 지연에 대한 관심을 작업 완료 시점의 예측 가능성이라는 관점으로 넓힙니다. 실시간 운영체제와 네트워크를 통해 빠른 처리와 시간 요구사항 보장의 차이를 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "LOCAL2026-31f2ee5098e3",
+          "course_name": "초연결네트워크시스템",
+          "priority": "explore",
+          "fit_reason": "수만 명의 접속을 감당하는 네트워크를 더 깊이 탐구할 때, 엣지·클라우드 연계와 분산 서비스 아키텍처로 확장할 수 있습니다. 성능·확장성·안정성을 함께 고려하는 설계 관점이 선택한 장면과 맞닿습니다."
+        }
+      ],
+      "paths": {
+        "grad": {
+          "goal": "관심에서 도출한 탐구 목표로, 동시성·통신·장애 가정에 따른 정합성과 성능의 차이를 비교·재현·검증한다.",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "C/C++ 경험을 실행 구조·자원 관리·동시성 실험으로 확장하고, 성능 변동을 분석할 확률 기초를 쌓는다.",
+              "course_ids": [
+                "SWE3005",
+                "SWE3004",
+                "SWE2024",
+                "SWE3026"
+              ],
+              "note": "미이수한 컴퓨터구조개론·시스템프로그래밍실습을 3-1에 배치해 운영체제 학습과 연결한다.",
+              "course_names": [
+                "컴퓨터구조개론",
+                "운영체제",
+                "시스템프로그래밍실습",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "통신 계층과 프로토콜을 이해하고, 자료구조에서 이어지는 알고리즘 분석으로 처리 비용의 비교 기준을 마련한다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE2016"
+              ],
+              "note": "알고리즘개론은 3-2에 배치해 네트워크 학습과 함께 분석 기반을 보완한다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "알고리즘개론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "분산 합의·일관성·결함 내성의 가정을 이해하고, 네트워크 구현과 시뮬레이션으로 통신 조건별 차이를 탐색한다.",
+              "course_ids": [
+                "ESW4004",
+                "SWE3031"
+              ],
+              "note": "분산컴퓨팅원론은 운영체제·네트워크 기초를 학습한 뒤로 배치한다.",
+              "course_names": [
+                "분산컴퓨팅원론",
+                "네트워크프로젝트"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "탐구할 질문을 설계 목표로 구체화하고, 모델의 가정과 구현 결과를 대조하며 정합성·성능 차이를 검증한다.",
+              "course_ids": [
+                "SWE3059",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "모델링과시뮬레이션",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        },
+        "industry": {
+          "goal": "관심 장면을 바탕으로 동시 요청·장애 상황을 다루는 서버·네트워크 구현과 검증 역량을 기르고, 정합성·성능 차이를 탐구하는 방향도 열어 둔다.",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 C/C++를 시스템 실행 구조 이해와 프로세스·소켓·쓰레드 구현으로 연결한다.",
+              "course_ids": [
+                "SWE3005",
+                "SWE3004",
+                "SWE2024"
+              ],
+              "note": "2학년 로드맵의 컴퓨터구조개론·시스템프로그래밍실습을 먼저 보완한다.",
+              "course_names": [
+                "컴퓨터구조개론",
+                "운영체제",
+                "시스템프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "통신 원리와 알고리즘 비용·확률적 변동을 익혀 요청 처리 성능을 분석할 기반을 갖춘다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE2016",
+                "SWE3026"
+              ],
+              "note": "알고리즘개론과 확률과랜덤프로세스는 권장 시점보다 늦춰 네트워크 학습과 함께 배치한다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "알고리즘개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 구현 경험을 쌓고, 여러 서버의 일관성·결함 내성을 함께 검토한다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004"
+              ],
+              "note": "분산컴퓨팅원론은 로드맵 표시 위치보다 뒤에 두어 운영체제·네트워크 학습과 연결한다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "서버 내부 병렬화와 종합 설계를 연결하고, 구현 결과의 정합성·지연·안정성을 검증해 설명한다.",
+              "course_ids": [
+                "SWE3021",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "멀티코어컴퓨팅",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "티켓팅 요청 목록을 단순화한 작은 개인 프로젝트에서 탐색 방식 두 가지를 비교해 보세요. 같은 입력에서는 처리 시간을 비교하고, 이후 요청 수만 바꿔 결과를 기록하면 자료구조·알고리즘 선택과 성능의 관계를 확인할 수 있습니다. 네트워크 지연과 별개인 처리 비용을 구분하는 연습으로 범위를 한정합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "completed.SWE2015",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "통신 지연과 처리 성능의 관계를 다룬 논문 한 편을 골라 연구 질문·가정·평가 지표를 정리해 보세요. 특히 요청량과 처리 방식이 통제되어 있는지, 평균 응답시간만 보는지 분포까지 비교하는지 확인하고, 4-1에 통신·장애 조건을 바꿔 검증해 볼 질문 하나를 남기는 것이 목표입니다.",
+              "evidence_refs": [
+                "axis.approach",
+                "axis.career",
+                "type.GM",
+                "scene.SC07"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 요청 처리 프로그램 하나를 만들고, 요청 수를 단계적으로 늘리며 처리 시간과 응답 누락 여부를 기록해 보세요. 이번 학기의 프로세스·쓰레드·소켓 개념을 티켓팅 관심 장면에 연결하되, 기능 확장보다 한 가지 요청을 안정적으로 처리하는 범위에 집중하는 활동입니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "completed.LOCAL2026-98e5571c38b4",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "‘평균 요청 수가 같아도 요청이 몰리는 방식에 따라 지연 변동이 달라지는가’를 한 학기 질문으로 정해 보세요. 같은 처리 코드와 자원 조건을 유지하고 요청 간격만 바꾸어 반복 측정한 뒤, 처리 시간의 분포와 응답의 정확성을 비교하면 시스템 구현과 확률 개념을 함께 활용할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "axis.approach",
+                "axis.career",
+                "goal.grad"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 티켓 요청 처리 예제를 만들고, 동시 요청 수와 장애 유무를 한 번에 하나씩 바꿔 응답 시간·실패·중복 처리 여부를 기록해 보세요. 이번 학기의 통신 구현과 일관성 개념을 하나의 결과물로 연결하고, 개선할 항목 하나를 골라 4-2 설계의 검증 기준으로 남기는 것이 목표입니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "분산 합의나 일관성을 다룬 논문 한 편에서 통신·장애 가정과 보장 범위를 정리하고, 그중 지연 조건에 관한 질문 하나를 작은 예제로 비교해 보세요. 요청 수 등 다른 조건은 고정하고 지연 조건 두 가지의 응답 시간과 정합성 위반 여부를 기록해, 4-2에 대조할 모델 가정과 구현 조건을 구체화합니다.",
+              "evidence_refs": [
+                "axis.approach",
+                "axis.career",
+                "scene.SC07",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "4-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "optional",
+              "purpose": "티켓 요청 처리의 작은 예제를 정해 동시 처리 수만 바꾸고, 처리량·응답 지연·재고 갱신 결과를 기록해 보세요. 이번 학기의 병렬화와 종합 설계를 연결하면서 서버·네트워크 개발 목표에 맞는 설계 설명 자료로 정리할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "completed.SWE2015"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "동시성·통신 지연과 관련된 논문 한 편을 골라 요청 조건, 장애 가정, 정합성 기준, 성능 지표를 한 장으로 정리해 보세요. 그중 통신 지연 한 조건만 작은 범위에서 재현해, 이번 학기 모델과 구현을 비교할 때 어떤 조건을 같게 유지해야 하는지 점검하세요.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.grad",
+                "axis.career",
+                "type.GM"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 90490,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 25850,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 25847
+              },
+              "output_tokens": 5888,
+              "output_tokens_details": {
+                "reasoning_tokens": 3606
+              },
+              "total_tokens": 31738
+            },
+            "elapsed_ms": 90496,
+            "queue_wait_ms": 1,
+            "output_budget": 9000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 21568,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5380,
+              "input_tokens_details": {
+                "cache_write_tokens": 5377,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5377
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1309,
+              "output_tokens_details": {
+                "reasoning_tokens": 826
+              },
+              "total_tokens": 6689
+            },
+            "elapsed_ms": 21576,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 23783,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5375,
+              "input_tokens_details": {
+                "cache_write_tokens": 5372,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5372
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1447,
+              "output_tokens_details": {
+                "reasoning_tokens": 982
+              },
+              "total_tokens": 6822
+            },
+            "elapsed_ms": 23796,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 59891,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5315,
+              "input_tokens_details": {
+                "cache_write_tokens": 5312,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5312
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3865,
+              "output_tokens_details": {
+                "reasoning_tokens": 1552
+              },
+              "total_tokens": 9180
+            },
+            "elapsed_ms": 59907,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 53049,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4996,
+              "input_tokens_details": {
+                "cache_write_tokens": 4993,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4993
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3423,
+              "output_tokens_details": {
+                "reasoning_tokens": 1731
+              },
+              "total_tokens": 8419
+            },
+            "elapsed_ms": 53076,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 49511,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4818,
+              "input_tokens_details": {
+                "cache_write_tokens": 4815,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4815
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3211,
+              "output_tokens_details": {
+                "reasoning_tokens": 1372
+              },
+              "total_tokens": 8029
+            },
+            "elapsed_ms": 49519,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 48811,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5018,
+              "input_tokens_details": {
+                "cache_write_tokens": 5015,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5015
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3103,
+              "output_tokens_details": {
+                "reasoning_tokens": 1526
+              },
+              "total_tokens": 8121
+            },
+            "elapsed_ms": 48828,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-30-47-487Z-46e5d5",
+      "source_directory": "experiments/model-benchmark/expanded",
+      "output_budgets": {
+        "select": 9000,
+        "plan": 6000,
+        "explain": 10000
+      },
+      "expanded_budgets": true
+    },
+    {
+      "student_id": "S001",
+      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 27019,
+        "industry_plan_ready": 37357,
+        "grad_plan_ready": 38794,
+        "plans_ready": 38798,
+        "plan_phase": 11764,
+        "detail_3-1_ready": 65684,
+        "first_detail_ready": 65684,
+        "detail_2-2_ready": 67271,
+        "detail_3-2_ready": 93076,
+        "detail_4-1_ready": 99520,
+        "explanation_phase": 60721,
+        "all_ready": 99522,
+        "run_duration": 99522
+      },
+      "stage1": [
+        {
+          "course_id": "SWE3051",
+          "course_name": "컴퓨터비전개론",
+          "priority": "core",
+          "fit_reason": "선택한 ‘자율주행차가 보행자를 알아보게 하기’와 가장 직접적으로 연결됩니다. 영상 처리와 카메라 모델부터 물체 인식·추적까지 배워 보행자 인식 기능을 구성하는 개념을 익힐 수 있습니다."
+        },
+        {
+          "course_id": "SWE3050",
+          "course_name": "기계학습원론",
+          "priority": "core",
+          "fit_reason": "보행자 인식에 사용할 모델을 이해하려면 구현뿐 아니라 학습 방식의 차이를 알아야 합니다. 지도·비지도 학습의 기초 이론과 모델 구현을 함께 다뤄 영상 인식 학습의 기반이 됩니다."
+        },
+        {
+          "course_id": "SWE3052",
+          "course_name": "심층신경망개론",
+          "priority": "core",
+          "fit_reason": "영상 인식 관심을 합성곱 신경망의 구조와 학습 원리로 구체화할 수 있습니다. 활성화 함수, 기울기 소실, 정규화를 함께 배워 인식 모델을 개선할 때 살펴볼 개념을 갖추는 데 적합합니다."
+        },
+        {
+          "course_id": "SWE3011",
+          "course_name": "인공지능개론",
+          "priority": "core",
+          "fit_reason": "보행자 인식을 신경망 활용에만 한정하지 않고 영상표현·윤곽 검출과 연결해 이해할 수 있습니다. 탐색과 지식표현도 함께 접해 AI·데이터 분야의 기본 문제 표현 방식을 넓혀 줍니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "core",
+          "fit_reason": "영상 인식에서 다루는 데이터의 변동을 확률적으로 이해하기 위한 기반입니다. 분포·독립·기대값을 배워 기계학습의 확률 개념을 해석하는 데 연결할 수 있습니다."
+        },
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "core",
+          "fit_reason": "이미 이수한 자료구조개론을 탐색·그래프 알고리즘과 분석 기준으로 확장합니다. 영상 인식 프로그램을 구성할 때 처리 방법의 효율을 비교하는 기반이 되며, 제한된 자원에서 동작하는 로봇 관심에도 연결됩니다."
+        },
+        {
+          "course_id": "SWE3032",
+          "course_name": "인공지능프로젝트",
+          "priority": "core",
+          "fit_reason": "영상 인식에 대한 관심을 응용프로그램 구현으로 이어갈 수 있습니다. 신경망·확률기반기법 등의 이론과 이미지인식을 포함한 팀 프로젝트를 연결해 AI 기능을 실제로 구성하는 경험을 쌓는 데 적합합니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "support",
+          "fit_reason": "보행자 인식과 드론·로봇 제어라는 두 선택을 ‘정해진 시간 안에 결과를 내야 한다’는 조건으로 연결합니다. 인식 정확도뿐 아니라 작업 완료 시점과 실시간성 보장을 함께 검토하는 확장 과목입니다."
+        },
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "support",
+          "fit_reason": "영상 인식 프로그램을 장치에서 실행할 때 필요한 프로세스·메모리·입출력 관리의 기반을 다집니다. 추가로 선택한 로봇의 제한된 자원 문제와 서버 개발 관심을 공통된 시스템 개념으로 뒷받침합니다."
+        },
+        {
+          "course_id": "SWE3005",
+          "course_name": "컴퓨터구조개론",
+          "priority": "support",
+          "fit_reason": "C/C++로 작성한 프로그램이 프로세서에서 실행되는 원리를 이해하는 다음 단계입니다. 명령 실행과 파이프라인을 배워 영상 인식 기능의 처리 시간과 로봇 장치의 연산 제약을 살펴볼 기반을 마련합니다."
+        },
+        {
+          "course_id": "SWE3048",
+          "course_name": "웹프로그래밍실습",
+          "priority": "support",
+          "fit_reason": "1순위 직무인 화면 개발과 2순위인 서버 개발을 클라이언트-서버 모델로 연결합니다. AI 기능을 사용자가 접하는 웹 서비스로 확장할 때 필요한 웹 프로토콜과 자바스크립트 개발 기반을 보완합니다."
+        },
+        {
+          "course_id": "ESW4006",
+          "course_name": "정보시각화",
+          "priority": "explore",
+          "fit_reason": "AI·데이터라는 주 관심을 화면 개발 관심과 연결하는 확장 과목입니다. 인식 결과와 데이터의 특성을 사용자에게 전달하는 방법을 시각화 설계·평가 및 인터랙티브 구현 관점에서 살펴볼 수 있습니다."
+        }
+      ],
+      "paths": {
+        "industry": {
+          "goal": "영상 인식 기능을 구현·평가하고 사용자에게 제공하는 AI 응용 개발 역량을 쌓는 경로를 제안합니다.",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "이수한 C/C++·자료구조를 알고리즘 효율과 프로그램 실행 구조의 이해로 확장",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "학습 모델을 해석할 확률 기반과 장치·서버 실행을 이해할 시스템 기반 확보",
+              "course_ids": [
+                "SWE3026",
+                "SWE3004"
+              ],
+              "note": "",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "기계학습 모델 구현과 AI 기능을 제공할 웹 개발 기반 연결",
+              "course_ids": [
+                "SWE3050",
+                "SWE3048"
+              ],
+              "note": "기계학습원론은 권장 4-1보다 앞당겨 다음 학기의 영상 인식 학습과 프로젝트 기반으로 배치합니다.",
+              "course_names": [
+                "기계학습원론",
+                "웹프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "영상 인식·신경망 학습을 이미지 인식 응용 구현과 평가로 통합",
+              "course_ids": [
+                "SWE3051",
+                "SWE3052",
+                "SWE3032"
+              ],
+              "note": "컴퓨터비전개론은 권장 4-2보다 앞당겨 인공지능프로젝트와 연결합니다.",
+              "course_names": [
+                "컴퓨터비전개론",
+                "심층신경망개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        },
+        "grad": {
+          "goal": "関心からの提案：視覚表現とデータ条件による認識・汎化の違いを、実装と比較実験で確かめる。",
+          "semesters": [
+            {
+              "semester": "2-2",
+              "intent": "履修済みのC/C++・データ構造から、アルゴリズムの比較と実行時間の理解へ進む。",
+              "course_ids": [
+                "SWE2016",
+                "SWE3005"
+              ],
+              "note": "",
+              "course_names": [
+                "알고리즘개론",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-1",
+              "intent": "データの変動を捉える確率の基礎と、実験プログラムを動かす資源管理の基礎を固める。",
+              "course_ids": [
+                "SWE3026",
+                "SWE3004"
+              ],
+              "note": "",
+              "course_names": [
+                "확률과랜덤프로세스",
+                "운영체제"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "問題・画像の表現を学び、学習手法の仮定を理解して基本モデルを実装・比較する。",
+              "course_ids": [
+                "SWE3011",
+                "SWE3050"
+              ],
+              "note": "機械学習原論は、次学期の認識モデル比較につなげるため、ロードマップの4-1から前倒しする。",
+              "course_names": [
+                "인공지능개론",
+                "기계학습원론"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "視覚表現とニューラルネットワークを結び、画像認識の実装でデータ条件による結果の違いを検証する。",
+              "course_ids": [
+                "SWE3052",
+                "SWE3051",
+                "SWE3032"
+              ],
+              "note": "コンピュータビジョン概論は、画像認識の比較実験と並行して学ぶため、ロードマップの4-2から前倒しする。",
+              "course_names": [
+                "심층신경망개론",
+                "컴퓨터비전개론",
+                "인공지능프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "이미지 입력을 받아 결과를 표시하는 작은 화면·서버 연결 프로그램을 만들어 보세요. 새 인식 모델 학습까지 넓히기보다 입력 크기별 응답시간과 메모리 사용을 기록하면, 화면·서버 관심을 이번 학기의 확률·운영체제 개념과 연결하고 다음 학기 AI 기능 구현의 기반으로 남길 수 있습니다.",
+              "evidence_refs": [
+                "role.U",
+                "role.K",
+                "scene.SC01",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "이수한 C/C++로 같은 이미지 파일을 읽는 작은 프로그램을 만들고, 입력과 처리 절차를 고정한 채 동시 실행 작업 유무에 따른 처리시간을 반복 측정해 보세요. 평균과 변동을 비교해 ‘실행 환경만 달라도 측정 결과가 달라지는가’를 확인하고, 다음 학기 모델 비교에서 통제·기록할 조건을 정리하세요.",
+              "evidence_refs": [
+                "completed.LOCAL2026-98e5571c38b4",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "scene.SC02",
+                "goal.grad"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ]
+        },
+        "2-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 영상 처리 기능 하나를 구현하고 결과를 확인하는 화면에 연결해 보세요. 같은 출력을 만드는 두 처리 방식을 비교해 입력 크기별 처리 시간을 기록하면, 화면 개발 관심과 영상 인식 기능의 효율 개선을 이번 학기 개념으로 연결할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "role.U",
+                "axis.approach",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "영상 전처리 한 가지를 두 방식으로 구현하고, 입력 크기가 커질 때 처리 시간 차이가 연산량 차이로 설명되는지 비교해 보세요. 출력의 동일성을 확인하고 실행 환경을 고정한 반복 측정으로 가정을 점검하면, 이후 인식·일반화 실험에서도 계산 비용과 모델 성능을 구분해 기록하는 연습이 됩니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "completed.SWE2015"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ]
+        },
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "개인 프로젝트는 이번 학기에 구현한 기본 모델 하나의 예측 결과와 오분류 사례를 웹 화면에서 확인하는 범위로 잡아 보세요. 화면의 요청과 서버의 응답을 연결하고, 예측 실패와 전달 과정의 오류를 구분해 기록하면 다음 학기 영상 인식 프로젝트의 출발점이 됩니다.",
+              "evidence_refs": [
+                "role.U",
+                "role.K",
+                "scene.SC01",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 이미지 분류 비교 실험을 진행해 보세요. '조명 조건이 달라지면 표현 방식에 따른 성능 차이가 커지는가'를 질문으로 삼고, 데이터 분할과 모델을 고정한 채 표현 방식만 바꾸어 정확도와 오류 사례를 기록하면 다음 학기 일반화 비교를 준비할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad",
+                "axis.approach"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "수업 프로젝트와 중복되지 않는 작은 범위로, 이미지 입력과 인식 결과·오류 사례를 보여주는 화면 하나를 만들어 보세요. 화면과 서버 사이에 주고받을 정보를 정하고, 인식 오류와 표시 오류를 나눠 기록하면 이번 학기의 모델 평가를 관심 직무의 작업으로 연결할 수 있습니다.",
+              "evidence_refs": [
+                "role.U",
+                "role.K",
+                "scene.SC01",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "영상 인식의 데이터 조건이나 정규화를 비교한 논문 한 편을 골라 핵심 가정과 평가 기준을 정리하고, 비교 하나만 작게 재현해 보세요. 학습 데이터와 평가 기준을 고정한 뒤 한 조건만 바꿔 결과가 주장과 같은 방향인지 확인하면 이번 학기의 일반화 질문을 구체화할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC01",
+                "goal.grad",
+                "axis.approach"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 26988,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 26251,
+              "input_tokens_details": {
+                "cache_write_tokens": 24873,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 24873
+                },
+                "cached_tokens": 1375
+              },
+              "output_tokens": 1660,
+              "output_tokens_details": {
+                "reasoning_tokens": 261
+              },
+              "total_tokens": 27911
+            },
+            "elapsed_ms": 27008,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 10302,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4928,
+              "input_tokens_details": {
+                "cache_write_tokens": 4925,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4925
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 576,
+              "output_tokens_details": {
+                "reasoning_tokens": 203
+              },
+              "total_tokens": 5504
+            },
+            "elapsed_ms": 10318,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 11738,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4930,
+              "input_tokens_details": {
+                "cache_write_tokens": 4927,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4927
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 667,
+              "output_tokens_details": {
+                "reasoning_tokens": 221
+              },
+              "total_tokens": 5597
+            },
+            "elapsed_ms": 11754,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "2-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 28454,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4815,
+              "input_tokens_details": {
+                "cache_write_tokens": 4812,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4812
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1791,
+              "output_tokens_details": {
+                "reasoning_tokens": 252
+              },
+              "total_tokens": 6606
+            },
+            "elapsed_ms": 28465,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 26861,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4875,
+              "input_tokens_details": {
+                "cache_write_tokens": 4872,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4872
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1710,
+              "output_tokens_details": {
+                "reasoning_tokens": 59
+              },
+              "total_tokens": 6585
+            },
+            "elapsed_ms": 26876,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 27362,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5346,
+              "input_tokens_details": {
+                "cache_write_tokens": 5343,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5343
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1706,
+              "output_tokens_details": {
+                "reasoning_tokens": 157
+              },
+              "total_tokens": 7052
+            },
+            "elapsed_ms": 27379,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 32224,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5271,
+              "input_tokens_details": {
+                "cache_write_tokens": 5268,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5268
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2055,
+              "output_tokens_details": {
+                "reasoning_tokens": 96
+              },
+              "total_tokens": 7326
+            },
+            "elapsed_ms": 32242,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-16-40-572Z-3bf1a2",
+      "source_directory": "experiments/model-benchmark/baseline",
+      "output_budgets": {
+        "select": 4500,
+        "plan": 3000,
+        "explain": 6500
+      },
+      "expanded_budgets": false
+    },
+    {
+      "student_id": "S002",
+      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "status": "completed",
+      "timing_ms": {
+        "stage1_ready": 40018,
+        "industry_plan_ready": 51492,
+        "grad_plan_ready": 52848,
+        "plans_ready": 52851,
+        "plan_phase": 12820,
+        "detail_3-2_ready": 82042,
+        "first_detail_ready": 82042,
+        "detail_3-1_ready": 87024,
+        "detail_4-1_ready": 111906,
+        "detail_4-2_ready": 115907,
+        "explanation_phase": 63069,
+        "all_ready": 115922,
+        "run_duration": 115922
+      },
+      "stage1": [
+        {
+          "course_id": "SWE3004",
+          "course_name": "운영체제",
+          "priority": "core",
+          "fit_reason": "‘수만 명이 몰려도 버티기’를 서버 내부의 자원 관리 문제로 살펴볼 기반입니다. 프로세스·기억장치 관리와 분산·병렬처리 시스템 설계를 통해 요청이 겹칠 때 성능을 좌우하는 조건을 탐구할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3022",
+          "course_name": "컴퓨터네트워크개론",
+          "priority": "core",
+          "fit_reason": "선택한 Networks 관심의 중심 과목입니다. 컴퓨터 간 통신과 계층별 프로토콜을 배워 티켓팅 요청이 서버까지 전달되는 과정과 통신 지연을 이해할 토대를 마련합니다."
+        },
+        {
+          "course_id": "SWE2024",
+          "course_name": "시스템프로그래밍실습",
+          "priority": "core",
+          "fit_reason": "이미 배운 C/C++를 소켓·쓰레드·프로세스 통신을 사용하는 시스템 프로그램으로 확장합니다. 동시 요청과 서버 간 통신에 대한 관심을 실제 프로그램 동작과 연결하기에 직접적입니다."
+        },
+        {
+          "course_id": "ESW4004",
+          "course_name": "분산컴퓨팅원론",
+          "priority": "core",
+          "fit_reason": "다수의 서버로 요청을 나누면서 장애가 나도 일관된 결과를 유지하려면 무엇이 필요한지 살펴보는 심화 경로입니다. 분산 합의·일관성·결함 내성이 선택한 분산 처리와 서버 안정성 관심에 밀접하게 맞닿습니다."
+        },
+        {
+          "course_id": "SWE3031",
+          "course_name": "네트워크프로젝트",
+          "priority": "core",
+          "fit_reason": "네트워크 원리를 배우는 데서 나아가 소켓프로그래밍과 시뮬레이션·에뮬레이션으로 동작을 확인하는 적용 경로입니다. 관심 장면의 통신 지연을 계층과 프로토콜 관점에서 구체화하는 데 도움이 됩니다."
+        },
+        {
+          "course_id": "SWE3021",
+          "course_name": "멀티코어컴퓨팅",
+          "priority": "core",
+          "fit_reason": "동시 요청을 처리하는 서버의 성능을 한 컴퓨터 내부의 병렬성 관점에서도 살펴볼 수 있습니다. 응용프로그램 병렬화·최적화와 멀티코어 구조를 함께 다뤄 처리 성능이 달라지는 이유를 탐구하기 좋습니다."
+        },
+        {
+          "course_id": "SWE3005",
+          "course_name": "컴퓨터구조개론",
+          "priority": "support",
+          "fit_reason": "C/C++로 작성한 프로그램이 하드웨어에서 실행되는 원리를 보완합니다. 파이프라인과 고성능 프로세서 구성을 통해 요청 처리 시간을 소프트웨어뿐 아니라 컴퓨터 구조 측면에서도 이해할 수 있습니다."
+        },
+        {
+          "course_id": "SWE2001",
+          "course_name": "시스템프로그램",
+          "priority": "support",
+          "fit_reason": "이수한 자료구조와 C/C++를 바탕으로 링커·로우더 등 시스템 소프트웨어의 설계와 구현을 공부할 수 있습니다. 서버 프로그램을 지탱하는 소프트웨어와 하드웨어의 연결을 이해하는 기반입니다."
+        },
+        {
+          "course_id": "SWE2016",
+          "course_name": "알고리즘개론",
+          "priority": "support",
+          "fit_reason": "자료구조 이수 경험을 알고리즘의 비용을 분석하는 관점으로 확장합니다. 대량 요청을 처리할 때 탐색·정렬 등의 선택이 성능에 미치는 영향을 비교하는 이론적 기반이 됩니다."
+        },
+        {
+          "course_id": "SWE3026",
+          "course_name": "확률과랜덤프로세스",
+          "priority": "support",
+          "fit_reason": "요청량과 통신 지연이 일정하지 않은 상황을 확률적으로 바라볼 기반입니다. 분포·기대값·랜덤 프로세스는 ‘얼마나 몰릴 때 성능이 달라지는가’라는 질문의 가정을 정교하게 만드는 데 도움이 됩니다."
+        },
+        {
+          "course_id": "LOCAL2026-3cbcb85602ae",
+          "course_name": "병렬컴퓨팅개론",
+          "priority": "core",
+          "fit_reason": "동시 요청 처리에 대한 관심을 여러 코어와 클러스터의 병렬 처리로 심화할 수 있습니다. 부하 분산·동기화·성능 분석을 함께 다뤄 자원을 늘렸을 때 성능이 어떻게 달라지는지 비교할 관점을 제공합니다."
+        },
+        {
+          "course_id": "SWE3059",
+          "course_name": "모델링과시뮬레이션",
+          "priority": "support",
+          "fit_reason": "대규모 티켓팅 상황을 실제 서비스에서 곧바로 재현하기보다 모델로 구성해 살펴보는 보완 경로입니다. 모델 프로그래밍과 시뮬레이션을 통해 요청·통신 조건에 따른 동작 차이를 탐구할 수 있습니다."
+        },
+        {
+          "course_id": "SWE3060",
+          "course_name": "실시간시스템개론",
+          "priority": "explore",
+          "fit_reason": "관심 장면의 ‘버틴다’를 단순 처리량뿐 아니라 응답 시점의 예측 가능성으로 확장합니다. 실시간 운영체제와 네트워크를 통해 지연에 대한 요구를 어떻게 정의하고 분석하는지 살펴볼 수 있습니다."
+        },
+        {
+          "course_id": "LOCAL2026-31f2ee5098e3",
+          "course_name": "초연결네트워크시스템",
+          "priority": "explore",
+          "fit_reason": "네트워크 기초 이후 엣지·클라우드 연계와 분산 서비스 구조로 확장하는 심화 후보입니다. 통신 지연과 서버 안정성 관심을 시스템의 성능·확장성·안정성을 함께 고려하는 설계 문제로 이어줍니다."
+        },
+        {
+          "course_id": "SWE3028",
+          "course_name": "캡스톤설계프로젝트",
+          "priority": "support",
+          "fit_reason": "선택한 티켓팅 장면에서 처리량·지연·안정성 중 무엇을 해결할지 정의하고 설계로 이어갈 수 있는 적용 경로입니다. 문제선택·분석부터 성능 최적화까지 연결하는 과정이 시스템 관심을 종합하는 데 적합합니다."
+        }
+      ],
+      "paths": {
+        "industry": {
+          "goal": "동시 요청과 장애에도 정확하고 안정적으로 동작하는 서버·네트워크를 구현하고, 성능과 한계를 검증·설명하는 역량을 기르는 경로를 제안합니다.",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 C/C++를 시스템 프로그래밍으로 확장하고, 자원 관리와 프로그램 실행 구조를 이해한다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE3005",
+                "SWE2024"
+              ],
+              "note": "앞선 학년 로드맵의 컴퓨터구조·시스템프로그래밍실습을 시스템 기반 보완을 위해 배치합니다.",
+              "course_names": [
+                "운영체제",
+                "컴퓨터구조개론",
+                "시스템프로그래밍실습"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "통신 원리와 알고리즘 비용, 확률적 변동을 바탕으로 요청 처리 성능을 분석한다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE2016",
+                "SWE3026"
+              ],
+              "note": "알고리즘개론은 자료구조의 후속 학습으로, 확률과랜덤프로세스는 네트워크 성능 분석과 연결하도록 배치합니다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "알고리즘개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "네트워크 동작을 구현·검증하고, 분산 환경의 일관성과 결함 내성을 이해한다.",
+              "course_ids": [
+                "SWE3031",
+                "ESW4004"
+              ],
+              "note": "분산컴퓨팅원론은 운영체제·네트워크 기반을 익힌 뒤 학습하도록 배치합니다.",
+              "course_names": [
+                "네트워크프로젝트",
+                "분산컴퓨팅원론"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬화·최적화를 적용하고, 동시 요청과 장애 조건에서 결과의 정확성·성능을 검증하는 설계로 종합한다.",
+              "course_ids": [
+                "SWE3021",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "멀티코어컴퓨팅",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        },
+        "grad": {
+          "goal": "동시 요청 상황에서 통신·장애 가정에 따라 정합성과 성능이 어떻게 달라지는지 비교·검증하는 방향을 탐색한다.",
+          "semesters": [
+            {
+              "semester": "3-1",
+              "intent": "이수한 C/C++를 시스템 구현으로 확장하고 자원 관리와 실행 구조의 기초를 다진다.",
+              "course_ids": [
+                "SWE3004",
+                "SWE2024",
+                "SWE3005"
+              ],
+              "note": "로드맵상 2학년 과목인 시스템프로그래밍실습·컴퓨터구조개론을 미이수 기반 보완을 위해 배치했다.",
+              "course_names": [
+                "운영체제",
+                "시스템프로그래밍실습",
+                "컴퓨터구조개론"
+              ]
+            },
+            {
+              "semester": "3-2",
+              "intent": "통신 프로토콜과 확률적 변동을 이해해 요청량·지연을 분석할 가정을 세운다.",
+              "course_ids": [
+                "SWE3022",
+                "SWE3026"
+              ],
+              "note": "확률과랜덤프로세스를 로드맵보다 한 학기 뒤로 두어 네트워크 학습과 연결했다.",
+              "course_names": [
+                "컴퓨터네트워크개론",
+                "확률과랜덤프로세스"
+              ]
+            },
+            {
+              "semester": "4-1",
+              "intent": "분산 합의·일관성·결함 내성의 방법을 비교하고 네트워크 실험으로 동작을 확인한다.",
+              "course_ids": [
+                "ESW4004",
+                "SWE3031"
+              ],
+              "note": "분산컴퓨팅원론은 로드맵 표시 위치보다 뒤에 두어 운영체제·네트워크 기초 이후로 연결했다.",
+              "course_names": [
+                "분산컴퓨팅원론",
+                "네트워크프로젝트"
+              ]
+            },
+            {
+              "semester": "4-2",
+              "intent": "병렬화와 모델 기반 실험을 활용해 정합성·처리량·지연의 비교 질문을 설계 프로젝트로 구체화한다.",
+              "course_ids": [
+                "SWE3021",
+                "SWE3059",
+                "SWE3028"
+              ],
+              "note": "",
+              "course_names": [
+                "멀티코어컴퓨팅",
+                "모델링과시뮬레이션",
+                "캡스톤설계프로젝트"
+              ]
+            }
+          ]
+        }
+      },
+      "activities": {
+        "3-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "이수한 C/C++를 활용해 요청을 받아 처리하는 작은 모형을 만들고, 요청량과 처리 방식을 하나씩 바꾸며 처리량·응답시간·처리 결과의 정확성을 기록해 보세요. 이번 학기의 통신·알고리즘·확률 관점으로 병목의 근거를 설명하는 짧은 결과물까지 남기는 것이 목표입니다.",
+              "evidence_refs": [
+                "completed.LOCAL2026-98e5571c38b4",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "scene.SC07",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "요청 부하와 통신 지연을 다루는 논문 한 편을 골라 주장·가정·평가 지표를 정리해 보세요. 작은 재현에서는 평균 요청량을 고정하고 도착 간격의 변동성만 달리해 응답시간 분포를 비교하며, 관찰 결과가 논문의 어느 가정에 의존하는지 질문으로 남기는 데 집중하세요.",
+              "evidence_refs": [
+                "scene.SC07",
+                "axis.approach",
+                "axis.career",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "3-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "티켓팅 전체 대신 ‘남은 수량 확인과 차감’만 하는 작은 프로그램을 만들어 보세요. 동시 요청 수를 바꾸며 최종 수량의 정확성과 처리 시간을 기록하면, 이번 학기의 자원 관리·쓰레드 개념을 서버 개발의 검증 기준과 연결할 수 있습니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.industry",
+                "completed.LOCAL2026-013d3d9f5eaf"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "‘공유 수량 갱신을 동기화하면 정확성은 유지되지만 요청 수에 따른 처리 시간 변화는 달라질까?’를 작은 탐구 질문으로 잡아 보세요. 같은 초기 수량과 요청 수에서 동기화 유무를 비교하고, 최종 수량 오류와 처리 시간을 반복 기록해 가정과 결과를 구분합니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "goal.grad",
+                "axis.approach",
+                "completed.LOCAL2026-013d3d9f5eaf"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ]
+        },
+        "4-1": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 요청·응답 프로젝트 하나를 정해 요청이 몰리거나 일부 처리가 실패하는 조건에서 결과의 정확성과 응답시간을 기록해 보세요. 이번 학기의 통신 구현과 분산 시스템 개념을 연결하고, 4-2 최적화 전후를 비교할 기준을 남기는 것이 목적입니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "분산 일관성이나 결함 내성 관련 논문 한 편을 골라 통신·장애 가정, 보장하는 성질, 평가 지표를 정리해 보세요. 작은 재현에서는 요청량을 고정하고 지연 또는 장애 조건 하나만 바꿔, 주장한 보장이 유지되는지와 처리량·지연이 어떻게 달라지는지 비교하면 4-2 연구 질문의 초안이 됩니다.",
+              "evidence_refs": [
+                "axis.career",
+                "axis.approach",
+                "scene.SC07",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        },
+        "4-2": {
+          "industry": [
+            {
+              "activity_id": "ACT_PROJECT",
+              "priority": "primary",
+              "purpose": "작은 요청 처리 프로그램 하나를 정해 요청 수와 장애 조건을 바꾸며 정확성·처리량·지연을 기록해 보세요. 캡스톤과 주제를 연결해 별도 기능을 늘리기보다, 어떤 조건까지 안정적으로 동작했는지 설명하는 기록에 집중하면 좋습니다.",
+              "evidence_refs": [
+                "scene.SC07",
+                "completed.LOCAL2026-013d3d9f5eaf",
+                "goal.industry"
+              ],
+              "name": "관심 분야 개인 프로젝트"
+            }
+          ],
+          "grad": [
+            {
+              "activity_id": "ACT_PAPER",
+              "priority": "primary",
+              "purpose": "동시 요청이나 분산 처리 관련 논문 한 편을 골라 통신·장애 가정과 정합성·성능 평가 기준을 정리해 보세요. 그중 비교 하나만 작게 재현해, 같은 가정에서 결과 경향이 유지되는지 확인하면 모델링·캡스톤의 질문을 다듬을 수 있습니다.",
+              "evidence_refs": [
+                "axis.career",
+                "scene.SC07",
+                "goal.grad"
+              ],
+              "name": "논문 읽기·작은 재현"
+            }
+          ]
+        }
+      },
+      "errors": [],
+      "calls": [
+        {
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 39997,
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 25850,
+              "input_tokens_details": {
+                "cache_write_tokens": 25847,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 25847
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2561,
+              "output_tokens_details": {
+                "reasoning_tokens": 145
+              },
+              "total_tokens": 28411
+            },
+            "elapsed_ms": 40010,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 12802,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5512,
+              "input_tokens_details": {
+                "cache_write_tokens": 5509,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5509
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 755,
+              "output_tokens_details": {
+                "reasoning_tokens": 300
+              },
+              "total_tokens": 6267
+            },
+            "elapsed_ms": 12813,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 11442,
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5507,
+              "input_tokens_details": {
+                "cache_write_tokens": 5504,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5504
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 668,
+              "output_tokens_details": {
+                "reasoning_tokens": 209
+              },
+              "total_tokens": 6175
+            },
+            "elapsed_ms": 11454,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 34149,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4979,
+              "input_tokens_details": {
+                "cache_write_tokens": 4976,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4976
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2185,
+              "output_tokens_details": {
+                "reasoning_tokens": 90
+              },
+              "total_tokens": 7164
+            },
+            "elapsed_ms": 34161,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 29151,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5003,
+              "input_tokens_details": {
+                "cache_write_tokens": 5000,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5000
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1845,
+              "output_tokens_details": {
+                "reasoning_tokens": 63
+              },
+              "total_tokens": 6848
+            },
+            "elapsed_ms": 29176,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 29848,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4803,
+              "input_tokens_details": {
+                "cache_write_tokens": 4800,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4800
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1889,
+              "output_tokens_details": {
+                "reasoning_tokens": 132
+              },
+              "total_tokens": 6692
+            },
+            "elapsed_ms": 29851,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-2",
+          "status": "received",
+          "returned_model": "gpt-6.1-sol",
+          "network_ms": 28869,
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5052,
+              "input_tokens_details": {
+                "cache_write_tokens": 5049,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5049
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1836,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 6888
+            },
+            "elapsed_ms": 28872,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "source_run": "live-2026-11-29T06-16-40-572Z-3bf1a2",
+      "source_directory": "experiments/model-benchmark/baseline",
+      "output_budgets": {
+        "select": 4500,
+        "plan": 3000,
+        "explain": 6500
+      },
+      "expanded_budgets": false
+    }
+  ]
+}

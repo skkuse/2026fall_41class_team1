@@ -1,0 +1,125 @@
+{
+  "scale": "1~5, 미평가=null; 교수님 기준치 없음. 선호는 A/B/tie.",
+  "ratings": [
+    {
+      "student_id": "S006",
+      "repeat": 1,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S006",
+      "repeat": 2,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S012",
+      "repeat": 1,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S012",
+      "repeat": 2,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S013",
+      "repeat": 1,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S013",
+      "repeat": 2,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S009",
+      "repeat": 1,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S009",
+      "repeat": 2,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S015",
+      "repeat": 1,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    },
+    {
+      "student_id": "S015",
+      "repeat": 2,
+      "preference": null,
+      "course_fit_A": null,
+      "course_fit_B": null,
+      "semester_fit_A": null,
+      "semester_fit_B": null,
+      "plan_explanation_A": null,
+      "plan_explanation_B": null,
+      "comment": ""
+    }
+  ]
+}

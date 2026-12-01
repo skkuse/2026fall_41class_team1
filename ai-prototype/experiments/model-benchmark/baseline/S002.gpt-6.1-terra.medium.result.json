@@ -1,0 +1,852 @@
+{
+  "student_id": "S002",
+  "model": "gpt-6.1-terra",
+  "effort": "medium",
+  "student": {
+    "id": "S002",
+    "synthetic": true,
+    "profile": {
+      "entry_year": 2024,
+      "semester": "3-1",
+      "horizon": 4,
+      "double_major": false,
+      "completed_courses": [
+        "LOCAL2026-98e5571c38b4",
+        "LOCAL2026-013d3d9f5eaf",
+        "SWE2015"
+      ],
+      "unresolved_completed": [],
+      "credit_cap": null,
+      "activity_load": "unspecified",
+      "goals": {
+        "industry": "",
+        "grad": ""
+      }
+    },
+    "survey": {
+      "schema_version": 3,
+      "survey_version": "mini-v4-2026-11-28",
+      "student": {
+        "approach": {
+          "sum": 4,
+          "label": "M",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.3333333333333333
+        },
+        "career": {
+          "sum": -4,
+          "label": "G",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": -0.3333333333333333
+        },
+        "field": "E",
+        "subfield_tags": [
+          "Networks"
+        ],
+        "roles": [],
+        "semester": "3-1",
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "type": "GM",
+      "type_info": {
+        "name": "탐험가",
+        "axes": "대학원 · 문제 정의형",
+        "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+        "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+        "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+        "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+      },
+      "neighbor_types": [],
+      "field": "E",
+      "scenes": [
+        {
+          "id": "SC07",
+          "text": "티켓팅 때 수만 명이 몰려도 버티기",
+          "field": "E",
+          "tag": "Networks"
+        }
+      ],
+      "field_counts": {
+        "A": 0,
+        "E": 1,
+        "W": 0,
+        "C": 0,
+        "T": 0
+      },
+      "field_override": null,
+      "subfield_tags": [
+        "Networks"
+      ],
+      "secondary_fields": [],
+      "role_scores": {
+        "P": 0,
+        "U": 0,
+        "K": 0
+      },
+      "role_order": [],
+      "code": "GM-E·Networks",
+      "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+      "answers": {
+        "Q1": 2,
+        "Q2": 3,
+        "Q3": 5,
+        "Q4": 5,
+        "Q5": 1,
+        "Q6": 4,
+        "Q8": 5,
+        "Q9": 1,
+        "Q10": 5,
+        "Q11": 4,
+        "Q12": 4,
+        "Q13": 5,
+        "Q7": [
+          "SC07"
+        ],
+        "field_override": null,
+        "Q14": null,
+        "Q15": null,
+        "Q16": null
+      }
+    }
+  },
+  "pool": {
+    "courses": [
+      {
+        "course_id": "SWE3022",
+        "fit_reason": "대규모 요청이 오가는 시스템을 이해하는 데 필요한 컴퓨터 간 통신과 프로토콜의 기반을 다집니다.",
+        "priority": "core",
+        "description_evidence": [
+          "데이터 통신의 기본 개념을 근간으로 하는 상위계층의 인터페이스 표준 및 프로토콜에대한 내용을 포함하고 있다."
+        ]
+      },
+      {
+        "course_id": "SWE3004",
+        "fit_reason": "동시 요청을 처리하는 서버의 기반으로 프로세스와 자원 관리를 살펴보고, 분산·병렬 시스템의 운영체제 설계로 관심을 확장할 수 있습니다.",
+        "priority": "core",
+        "description_evidence": [
+          "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리, 보안 관리",
+          "분산 시스템 및 병렬처리 시스템 운영체제 등에 관련된 설계 사항들"
+        ]
+      },
+      {
+        "course_id": "SWE2024",
+        "fit_reason": "이수한 C·C++ 프로그래밍을 바탕으로 서버 통신에 관련된 프로세스, 소켓과 스레드를 실습할 수 있습니다.",
+        "priority": "core",
+        "description_evidence": [
+          "파일 입출력, 프로세스, 프로세스 통신, 소켓, 쓰레드를 이용한 프로그램 개발을 수행한다."
+        ]
+      },
+      {
+        "course_id": "SWE3031",
+        "fit_reason": "네트워크 계층과 프로토콜을 소켓 프로그래밍 및 시뮬레이션으로 연결해 통신 지연과 서버·네트워크 관심을 구체화할 수 있습니다.",
+        "priority": "core",
+        "description_evidence": [
+          "본 과목은 학생들이 계층과 프로토콜 관점에서 인터넷 기술을 경험하게 하게 한다.",
+          "실습은 컴퓨터 네트워크를 위한 시뮬레이션(예, OMNeT++, SUMO), 에뮬레이션(예, LAN 에뮬레이션), 소켓프로그래밍"
+        ]
+      },
+      {
+        "course_id": "ESW4004",
+        "fit_reason": "분산 합의, 일관성, 결함 내성은 장애 상황에서 정합성과 성능의 차이를 탐구하려는 관심에 직접 연결됩니다.",
+        "priority": "core",
+        "description_evidence": [
+          "분산 합의 프로토콜, 일관성 및 결함 내성을 보장하기 위한 여러 방법 및 최신 분산 플랫폼들을 학습한다."
+        ]
+      },
+      {
+        "course_id": "LOCAL2026-31f2ee5098e3",
+        "fit_reason": "분산 서비스와 네트워크 설계를 성능·확장성·안정성 관점에서 살펴보며 대규모 동시 요청에 관한 관심을 심화할 수 있습니다.",
+        "priority": "core",
+        "description_evidence": [
+          "엣지·클라우드 컴퓨팅 연계 구조, 분산 서비스 아키텍처",
+          "초연결 시스템의 성능·확장성·안정성을 고려한 시스템 설계"
+        ]
+      },
+      {
+        "course_id": "SWE3005",
+        "fit_reason": "프로세서 구조와 병렬처리 시스템을 살펴보며 서버 성능을 이해할 하드웨어 기반을 쌓습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "프로세서의 파이프라인 구성에 대해서도 자세히 설명한다.",
+          "병렬처리 컴퓨터 시스템의 구조와 개념 및 목표, 기술적인 이슈"
+        ]
+      },
+      {
+        "course_id": "SWE2001",
+        "fit_reason": "이미 배운 자료구조와 C·C++을 바탕으로 링커·로더와 하드웨어의 관계를 익혀 시스템 소프트웨어 이해를 넓힙니다.",
+        "priority": "support",
+        "description_evidence": [
+          "어셈블러, 전처리기(마이크로 프로세서), 링커/로우더, 문서편집기 등을 공부한다.",
+          "자료구조와 C/C++프로그래밍 언어에 대한 기본 지식이 도움이 될 것이다."
+        ]
+      },
+      {
+        "course_id": "SWE2016",
+        "fit_reason": "이수한 자료구조를 탐색·정렬·그래프 알고리즘과 분석 기준으로 확장해 시스템 성능을 살펴볼 기반을 다집니다.",
+        "priority": "support",
+        "description_evidence": [
+          "알고리즘 분석기준, 탐색, 정렬, 그래프, 다항식, 문자열 매칭, 비다항식 문제들"
+        ]
+      },
+      {
+        "course_id": "SWE3026",
+        "fit_reason": "확률 분포와 랜덤 프로세스는 변동하는 요청과 통신 환경을 분석하기 위한 수학적 기반으로 연결됩니다.",
+        "priority": "support",
+        "description_evidence": [
+          "컴퓨터 시스템의 분석 및 설계에 필요한 기본적인 확률 개념과 랜덤 프로세서의 모델을 소개한다."
+        ]
+      },
+      {
+        "course_id": "SWE3003",
+        "fit_reason": "티켓팅처럼 데이터를 다루는 서비스의 기반으로 관계형 모델과 파일조직을 이해하는 데 도움이 됩니다.",
+        "priority": "support",
+        "description_evidence": [
+          "데이터베이스 관리 시스템의 개념, ER 디자인, 관계형 모델, 정규화기법, 계층형 모델, 망 모델, 그리고 파일조직"
+        ]
+      },
+      {
+        "course_id": "SWE3021",
+        "fit_reason": "동시 요청 처리의 성능에 관심을 두고 멀티코어 구조와 응용프로그램 병렬화·최적화를 살펴볼 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "응용프로그램 병렬화/최적화, 멀티코어 컴퓨터구조에 관련된 기술을 공부하게 될 것이다."
+        ]
+      },
+      {
+        "course_id": "LOCAL2026-3cbcb85602ae",
+        "fit_reason": "스레드·태스크 병렬성과 부하 분산, 동기화를 함께 다뤄 대규모 처리에서 성능 차이가 생기는 이유를 탐구할 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "스레드 기반 병렬성, 데이터 병렬성, 태스크 병렬성",
+          "병렬 알고리즘 설계, 성능 분석, 부하 분산, 동기화 문제 해결"
+        ]
+      },
+      {
+        "course_id": "SWE3048",
+        "fit_reason": "티켓팅 장면을 클라이언트와 서버가 통신하는 웹 서비스 관점에서 구체화할 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "웹을 구성하는 프로토콜과, 클라이언트-서버 프로그래밍 모델, 자바 스크립트를 이용한 웹 서비스 개발 등을 실습한다."
+        ]
+      },
+      {
+        "course_id": "SWE3059",
+        "fit_reason": "인터넷 같은 복잡한 시스템을 모델링하고 시뮬레이션하는 방법은 요청과 통신 조건에 따른 시스템 동작을 탐구하는 데 보완적입니다.",
+        "priority": "explore",
+        "description_evidence": [
+          "인터넷, 교통시스템, 우주정거장, 공항, 항만 등의 인공시스템",
+          "모델링 방법론을 공부하고, 다양한 모델을 프로그래밍하고, 모델에 대한 시뮬레이션을 수행한다."
+        ]
+      },
+      {
+        "course_id": "SWE3060",
+        "fit_reason": "통신 지연에 대한 관심을 실행 시점의 예측 가능성과 실시간 네트워크라는 다른 시스템 요구사항으로 확장합니다.",
+        "priority": "explore",
+        "description_evidence": [
+          "주어진 작업 실행의 타이밍에 대한 예측 가능성을 제공하는 시스템을 실시간 시스템이라고 하며",
+          "실시간 운영체제의 설계와 기능, 실시간 네트워크의 동작"
+        ]
+      },
+      {
+        "course_id": "SWE3028",
+        "fit_reason": "대규모 요청 처리처럼 관심 있는 문제를 선택·정의하고 시스템 설계와 성능 최적화까지 연결해 볼 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "개념설계(문제선택, 정의, 분석)에서 시스템에 대한 기본설계, 성능설계(최적화)를 통해 최종 설계에 이르는 과제를 완성하게 된다."
+        ]
+      }
+    ]
+  },
+  "paths": {
+    "industry": {
+      "goal": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발 역량을 탐색한다.",
+      "semesters": [
+        {
+          "semester": "3-1",
+          "intent": "이수한 프로그래밍과 자료구조를 시스템 실행 및 성능 분석의 기반으로 확장한다.",
+          "course_ids": [
+            "SWE3004",
+            "SWE2024",
+            "SWE2016",
+            "SWE3005"
+          ],
+          "note": "시스템프로그래밍실습, 알고리즘개론, 컴퓨터구조개론은 로드맵보다 늦게 배치했다."
+        },
+        {
+          "semester": "3-2",
+          "intent": "네트워크 통신과 데이터·웹 서비스의 기반을 연결한다.",
+          "course_ids": [
+            "SWE3022",
+            "SWE3003",
+            "SWE3048"
+          ],
+          "note": "데이터베이스개론은 로드맵보다 한 학기 늦게 배치했다."
+        },
+        {
+          "semester": "4-1",
+          "intent": "네트워크 실습과 분산 시스템의 정합성·결함 내성을 심화한다.",
+          "course_ids": [
+            "SWE3031",
+            "ESW4004"
+          ],
+          "note": "분산컴퓨팅원론은 운영체제와 네트워크 기반을 쌓은 뒤 배치했다."
+        },
+        {
+          "semester": "4-2",
+          "intent": "병렬·분산 시스템 설계를 확장하고 관심 문제를 설계 결과물로 연결한다.",
+          "course_ids": [
+            "LOCAL2026-3cbcb85602ae",
+            "LOCAL2026-31f2ee5098e3",
+            "SWE3028"
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "grad": {
+      "goal": "동시성·통신·장애 조건에 따른 정합성과 성능 차이를 탐구할 기반을 쌓는다.",
+      "semesters": [
+        {
+          "semester": "3-1",
+          "intent": "자료구조와 C·C++ 이수 경험을 바탕으로 운영체제, 시스템 구현과 분석 기초를 다진다.",
+          "course_ids": [
+            "SWE3004",
+            "SWE2024",
+            "SWE2016",
+            "SWE3026"
+          ],
+          "note": "시스템프로그래밍실습과 알고리즘개론은 로드맵보다 늦게 배치했다."
+        },
+        {
+          "semester": "3-2",
+          "intent": "네트워크 프로토콜과 컴퓨터 구조를 통해 통신과 시스템 성능의 기반을 이해한다.",
+          "course_ids": [
+            "SWE3022",
+            "SWE3005"
+          ],
+          "note": "컴퓨터구조개론은 로드맵보다 늦게 배치했다."
+        },
+        {
+          "semester": "4-1",
+          "intent": "네트워크 실습과 분산 시스템의 일관성·결함 내성을 연결하고 모델링 방법을 익힌다.",
+          "course_ids": [
+            "SWE3031",
+            "ESW4004",
+            "SWE3059"
+          ],
+          "note": "분산컴퓨팅원론은 네트워크 기초 이후에, 모델링과시뮬레이션은 로드맵보다 앞서 배치했다."
+        },
+        {
+          "semester": "4-2",
+          "intent": "병렬 처리와 확장 가능한 시스템을 살펴보고 관심 문제를 설계 과제로 구체화한다.",
+          "course_ids": [
+            "LOCAL2026-3cbcb85602ae",
+            "LOCAL2026-31f2ee5098e3",
+            "SWE3028"
+          ],
+          "note": ""
+        }
+      ]
+    }
+  },
+  "details": {
+    "3-2": {
+      "summary": "3-2는 앞 학기의 시스템 기초를 통신과 서비스 이해로 연결하고, 다음 학기의 네트워크 실습과 분산 시스템 학습을 준비하는 학기입니다.",
+      "difference_summary": "두 관점 모두 컴퓨터네트워크개론으로 통신과 프로토콜의 기반을 다집니다. 취업 관점은 데이터베이스와 웹을 함께 살펴 서비스의 데이터와 통신을 연결하고, 대학원 관점은 컴퓨터구조를 함께 살펴 시스템 성능의 하드웨어 기반을 이해합니다. 컴퓨터구조개론은 취업 관점에서는 3-1, 대학원 관점에서는 3-2에 배치된 시점 차이가 있습니다.",
+      "course_reasons": [
+        {
+          "course_id": "SWE3022",
+          "persona": "industry",
+          "why_course": "컴퓨터 간 데이터 통신과 계층별 인터페이스·프로토콜의 기본 개념을 익힙니다.",
+          "why_you": "많은 요청이 몰리는 티켓팅 장면에서 서버와 클라이언트 사이의 통신을 이해하는 기반이 됩니다.",
+          "why_now": "3-1의 시스템 실행 기초를 통신으로 넓히고, 4-1의 네트워크 실습과 분산 시스템 학습을 준비합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.industry",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE3003",
+          "persona": "industry",
+          "why_course": "관계형 모델, 정규화와 파일조직을 통해 데이터베이스를 설계하고 이해하는 개념을 얻습니다.",
+          "why_you": "이미 이수한 자료구조를 바탕으로 티켓팅 서비스의 예약 정보 같은 데이터를 어떻게 표현할지 생각해 볼 수 있습니다.",
+          "why_now": "3-1의 시스템·분석 기초 뒤에 웹과 데이터 기반을 함께 연결하며, 로드맵보다 한 학기 늦은 3-2에 배치했습니다. 이후 분산 시스템의 정합성을 살펴볼 때도 데이터 관점을 이어갈 수 있습니다.",
+          "evidence_refs": [
+            "completed.SWE2015",
+            "scene.SC07",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE3048",
+          "persona": "industry",
+          "why_course": "웹 프로토콜과 클라이언트-서버 프로그래밍 모델을 익히고 웹 서비스 개발을 실습합니다.",
+          "why_you": "선택한 티켓팅 장면을 사용자의 요청이 서버로 전달되는 웹 서비스 관점에서 구체화할 수 있습니다. 이수한 C·C++ 프로그래밍 경험도 새로운 서비스 구현을 이해하는 출발점이 됩니다.",
+          "why_now": "3-1의 프로그래밍·시스템 기반을 이번 학기의 네트워크 및 데이터베이스 개념과 연결하고, 4-1의 네트워크 실습으로 이어갑니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.industry",
+            "completed.LOCAL2026-98e5571c38b4",
+            "completed.LOCAL2026-013d3d9f5eaf"
+          ]
+        },
+        {
+          "course_id": "SWE3022",
+          "persona": "grad",
+          "why_course": "데이터 통신과 계층별 프로토콜을 익혀 컴퓨터 사이의 정보 교환을 설명할 기반을 쌓습니다.",
+          "why_you": "동시 요청이 몰리는 상황에 대한 관심을 통신 지연 가정이 달라질 때 응답 시간이나 정합성이 어떻게 달라지는지 비교하는 질문으로 발전시킬 수 있습니다.",
+          "why_now": "3-1의 시스템 구현·분석 기초 위에 통신 개념을 더해, 4-1에 분산 시스템의 일관성과 결함 내성을 살펴볼 준비를 합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "axis.approach"
+          ]
+        },
+        {
+          "course_id": "SWE3005",
+          "persona": "grad",
+          "why_course": "명령 실행, 프로세서 파이프라인과 병렬처리 구조를 통해 시스템 성능의 하드웨어 기반을 이해합니다.",
+          "why_you": "시스템 관심을 바탕으로 처리 구조에 대한 가정이 달라질 때 처리 시간 비교가 어떻게 달라지는지 질문할 수 있습니다.",
+          "why_now": "3-1의 시스템 구현과 분석 기초를 하드웨어 관점으로 확장하는 배치입니다. 로드맵보다 늦은 3-2에 배우며, 4-1의 분산 시스템과 모델링 학습에 성능 관점을 더합니다.",
+          "evidence_refs": [
+            "field.primary",
+            "goal.grad",
+            "axis.approach"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "작은 티켓 예약 웹 서비스를 구상해 요청 흐름과 저장할 데이터를 정리하고, 통신·데이터베이스 개념을 한 결과물에 연결해 봅니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "goal.industry"
+            ]
+          },
+          {
+            "activity_id": "ACT_STUDY",
+            "priority": "optional",
+            "purpose": "웹 요청이 오갈 때 각 통신 계층이 맡는 역할을 서로 설명하며 다음 학기의 네트워크 실습을 준비합니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "field.primary"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "primary",
+            "purpose": "동시 요청이나 통신 지연을 다룬 논문 한 편을 골라 가정과 평가 지표를 정리하고, 지연 조건에 따른 응답 시간 비교 질문을 만들어 봅니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "goal.grad",
+              "axis.approach"
+            ]
+          },
+          {
+            "activity_id": "ACT_STUDY",
+            "priority": "optional",
+            "purpose": "네트워크 프로토콜과 프로세서 구조에서 성능에 영향을 줄 수 있는 가정을 정리하고, 무엇을 비교해야 할지 토론합니다.",
+            "evidence_refs": [
+              "field.primary",
+              "goal.grad"
+            ]
+          }
+        ]
+      }
+    },
+    "3-1": {
+      "summary": "3-1은 이수한 프로그래밍과 자료구조를 시스템의 실행 원리와 성능 분석으로 확장하고, 다음 학기의 네트워크 학습을 준비하는 학기입니다.",
+      "difference_summary": "두 관점 모두 운영체제, 시스템프로그래밍실습, 알고리즘개론으로 공통 기반을 다집니다. 산업 관점은 컴퓨터구조개론을 이번 학기에 배워 서버 성능의 하드웨어 기반을 살피고, 연구 관점은 확률과랜덤프로세스로 요청과 통신의 변동을 분석합니다. 컴퓨터구조개론은 연구 관점에서도 3-2에 배치되어 있어 선택 여부가 아닌 학습 시점의 차이입니다.",
+      "course_reasons": [
+        {
+          "course_id": "SWE3004",
+          "persona": "industry",
+          "why_course": "프로세스와 메모리 등 운영체제의 자원 관리와 병렬·분산 시스템의 설계 개념을 익힙니다.",
+          "why_you": "동시 요청과 장애를 다루는 서버에 관심이 있으므로 요청을 처리하는 시스템의 자원 관리 관점을 얻을 수 있습니다.",
+          "why_now": "프로그래밍 이수 경험을 시스템 실행 원리로 확장하고, 3-2 네트워크와 서비스 기반 학습에 연결합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.industry",
+            "completed.LOCAL2026-98e5571c38b4",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE3004",
+          "persona": "grad",
+          "why_course": "프로세스·메모리 관리와 분산·병렬 운영체제의 설계 개념을 배웁니다.",
+          "why_you": "동시 요청에 관심을 둔 만큼 자원 관리 조건이 성능에 어떤 차이를 낼지 질문하는 기반이 됩니다.",
+          "why_now": "3-1에 시스템 실행 원리를 익혀 3-2의 네트워크 통신과 컴퓨터 구조를 함께 해석할 준비를 합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE2024",
+          "persona": "industry",
+          "why_course": "파일 입출력, 프로세스 통신, 소켓과 스레드를 이용한 시스템 프로그램 개발을 익힙니다.",
+          "why_you": "이수한 C·C++을 바탕으로 관심 있는 서버 통신과 동시 요청 처리에 필요한 구현 개념을 연결합니다.",
+          "why_now": "운영체제와 함께 실행 원리와 구현을 살펴보고, 3-2 네트워크 학습으로 이어갑니다.",
+          "evidence_refs": [
+            "completed.LOCAL2026-98e5571c38b4",
+            "completed.LOCAL2026-013d3d9f5eaf",
+            "scene.SC07",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE2024",
+          "persona": "grad",
+          "why_course": "프로세스 통신, 소켓과 스레드를 이용해 시스템 프로그램을 개발하는 방법을 배웁니다.",
+          "why_you": "C·C++ 이수 경험을 바탕으로, 동시 실행 방식에 따라 처리 시간이나 결과의 정합성이 어떻게 달라지는지 비교할 구현 기반을 쌓습니다.",
+          "why_now": "3-1에 운영체제 개념과 구현을 연결하면 3-2에 통신 조건을 더해 연구 질문을 구체화할 수 있습니다.",
+          "evidence_refs": [
+            "completed.LOCAL2026-98e5571c38b4",
+            "completed.LOCAL2026-013d3d9f5eaf",
+            "goal.grad",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE2016",
+          "persona": "industry",
+          "why_course": "탐색·정렬·그래프 알고리즘과 알고리즘을 분석하는 기준을 익힙니다.",
+          "why_you": "자료구조개론에서 배운 구조를 활용해 요청이 많은 서비스에서 처리 방법의 비용을 비교하는 데 연결할 수 있습니다.",
+          "why_now": "자료구조 이수 후 분석 관점을 더해, 3-2의 데이터와 웹 서비스 기반 학습에 대비합니다.",
+          "evidence_refs": [
+            "completed.SWE2015",
+            "scene.SC07",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE2016",
+          "persona": "grad",
+          "why_course": "다양한 알고리즘과 그 성능을 비교하는 분석 기준을 배웁니다.",
+          "why_you": "자료구조 이수를 바탕으로 입력 규모가 달라질 때 대안들의 처리 비용이 어떻게 변하는지 비교할 기준을 세울 수 있습니다.",
+          "why_now": "3-1에 분석 기반을 갖추면 이후 통신과 시스템 성능을 탐구할 때 비교 대상을 명확히 정하는 데 도움이 됩니다.",
+          "evidence_refs": [
+            "completed.SWE2015",
+            "goal.grad",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE3005",
+          "persona": "industry",
+          "why_course": "프로세서의 명령 실행, 파이프라인과 병렬처리 시스템의 구조를 배웁니다.",
+          "why_you": "서버·네트워크 개발을 탐색하면서 처리 성능을 소프트웨어뿐 아니라 하드웨어 관점에서도 이해할 수 있습니다.",
+          "why_now": "3-1에 운영체제와 함께 시스템의 하드웨어 기반을 살펴보고, 3-2 서비스 학습으로 이어갑니다.",
+          "evidence_refs": [
+            "field.primary",
+            "goal.industry",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE3026",
+          "persona": "grad",
+          "why_course": "확률 분포, 기대값과 기초적인 랜덤 프로세스 모델을 익힙니다.",
+          "why_you": "동시 요청에 관한 관심을 바탕으로 요청 간격의 분포가 다르다는 가정 아래 평균 처리 지연이 어떻게 달라지는지 비교할 수학적 기반을 쌓습니다.",
+          "why_now": "3-1에 변동을 표현하는 기초를 마련해 3-2 네트워크 통신과 컴퓨터 구조의 성능 질문에 연결합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "axis.approach",
+            "profile.semester"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "동시 요청을 주제로 작은 서버 프로그램을 구상하고 요청 수에 따른 동작을 기록해, 시스템프로그래밍 개념을 관심 직무와 연결합니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "goal.industry",
+              "completed.LOCAL2026-013d3d9f5eaf"
+            ]
+          },
+          {
+            "activity_id": "ACT_STUDY",
+            "priority": "optional",
+            "purpose": "운영체제의 프로세스와 스레드 개념을 서로 설명하며 서버에서 자원을 관리하는 방식을 정리합니다.",
+            "evidence_refs": [
+              "field.primary",
+              "goal.industry"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "요청 간격에 관한 두 가정을 정하고 작은 프로그램에서 처리 시간과 결과의 정합성을 비교해, 질문·조건·결과를 기록합니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "goal.grad",
+              "axis.approach"
+            ]
+          },
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "optional",
+            "purpose": "동시성이나 통신 성능을 다룬 논문 한 편에서 연구 질문, 가정과 평가 기준을 정리해 다음 학기 네트워크 학습에 연결합니다.",
+            "evidence_refs": [
+              "goal.grad",
+              "axis.career",
+              "profile.semester"
+            ]
+          }
+        ]
+      }
+    },
+    "4-1": {
+      "summary": "4-1은 앞서 쌓은 통신과 시스템 기반을 네트워크 실습과 분산 시스템 설계 원리로 연결하고, 4-2의 병렬·분산 설계로 확장하는 학기입니다.",
+      "difference_summary": "두 관점 모두 네트워크프로젝트와 분산컴퓨팅원론을 통해 통신과 정합성의 공통 기반을 다집니다. 취업 관점은 동시 요청과 장애에 대응하는 서버 설계에 활용하고, 대학원 관점은 조건에 따른 성능과 정합성 차이를 비교하기 위해 모델링과시뮬레이션을 로드맵보다 앞당겨 함께 배치합니다.",
+      "course_reasons": [
+        {
+          "course_id": "SWE3031",
+          "persona": "industry",
+          "why_course": "네트워크 계층과 프로토콜을 소켓 프로그래밍과 시뮬레이션에 연결해 통신 동작을 살펴봅니다.",
+          "why_you": "티켓팅처럼 요청이 몰리는 상황에 관심이 있으므로, 이수한 C·C++ 프로그래밍 경험을 바탕으로 서버와 네트워크 간 통신을 구체적으로 탐색할 수 있습니다.",
+          "why_now": "3-2의 네트워크와 웹 서비스 기반을 실습으로 연결하고, 4-2에 시스템 설계 결과물을 구체화하는 데 활용합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "completed.LOCAL2026-98e5571c38b4",
+            "completed.LOCAL2026-013d3d9f5eaf",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE3031",
+          "persona": "grad",
+          "why_course": "계층과 프로토콜의 원리를 소켓 프로그래밍과 시뮬레이션을 통해 통신 동작과 연결합니다.",
+          "why_you": "동시 요청에 관심을 둔 선택에서 출발해, 요청량을 달리할 때 통신 지연이 어떻게 변하는지 비교할 질문을 세울 수 있습니다.",
+          "why_now": "3-2에 익힌 네트워크 프로토콜 기반을 관찰 가능한 통신 동작으로 연결하고, 4-2의 확장 가능한 시스템 설계에 가져갑니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "axis.approach",
+            "goal.grad"
+          ]
+        },
+        {
+          "course_id": "ESW4004",
+          "persona": "industry",
+          "why_course": "분산 합의, 일관성, 결함 내성을 통해 여러 컴퓨터가 함께 동작하는 시스템의 설계 원리를 배웁니다.",
+          "why_you": "대규모 티켓팅에서 일부 서버에 장애가 발생해도 요청과 데이터를 어떻게 다룰지 고민하는 데 연결됩니다.",
+          "why_now": "운영체제와 네트워크 기반을 쌓은 뒤 통신하는 여러 노드의 설계로 시야를 넓히고, 4-2의 병렬·분산 설계로 이어갑니다.",
+          "evidence_refs": [
+            "field.primary",
+            "scene.SC07",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "ESW4004",
+          "persona": "grad",
+          "why_course": "분산 합의와 일관성, 결함 내성의 여러 방법을 익혀 장애 조건에서 시스템이 유지해야 할 성질을 살펴봅니다.",
+          "why_you": "통신 지연과 장애를 관심 조건으로 삼아, 같은 요청 처리량에서 일관성 방식에 따라 응답 시간과 정합성이 어떻게 달라지는지 비교할 수 있습니다.",
+          "why_now": "3-2의 네트워크와 컴퓨터 구조 기반 위에서 분산 노드 간 동작을 살펴보고, 4-2의 확장 가능한 시스템 설계에 질문을 이어갑니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "axis.approach",
+            "goal.grad"
+          ]
+        },
+        {
+          "course_id": "SWE3059",
+          "persona": "grad",
+          "why_course": "복잡한 시스템을 모델로 표현하고 시뮬레이션하는 방법을 배워 조건에 따른 동작을 비교할 기반을 마련합니다.",
+          "why_you": "티켓팅 요청을 하나의 탐구 주제로 삼아, 요청 도착률을 바꿀 때 대기 시간과 처리량이 어떻게 달라지는지 같은 기준으로 비교할 수 있습니다.",
+          "why_now": "로드맵의 4-2보다 앞당겨 이번 학기에 네트워크·분산 시스템과 모델링을 연결하고, 4-2 설계에서 가정과 평가 기준을 구체화합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "axis.approach",
+            "goal.grad"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "티켓팅을 소재로 작은 요청 처리 시스템을 구상하고, 요청 증가나 장애 상황에서 어떤 대응이 필요한지 설계와 결과를 기록합니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "goal.industry",
+              "completed.SWE2015"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "primary",
+            "purpose": "분산 시스템 관련 논문 한 편에서 일관성과 성능에 관한 주장, 장애 가정, 평가 기준을 정리하고 비교할 질문을 적습니다.",
+            "evidence_refs": [
+              "goal.grad",
+              "axis.approach",
+              "scene.SC07"
+            ]
+          },
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "optional",
+            "purpose": "요청 도착률을 다르게 둔 작은 모델에서 대기 시간과 처리량을 비교하고 가정과 결과를 기록합니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "goal.grad",
+              "completed.LOCAL2026-013d3d9f5eaf"
+            ]
+          }
+        ]
+      }
+    },
+    "4-2": {
+      "summary": "4-2는 앞서 쌓은 네트워크·분산 시스템 기반을 병렬 처리와 확장 가능한 시스템 설계로 넓히고, 관심 문제를 설계 결과물로 묶는 학기입니다.",
+      "difference_summary": "두 관점 모두 병렬컴퓨팅개론, 초연결네트워크시스템, 캡스톤설계프로젝트를 선택했습니다. 공통 기반이 필요한 이유는 동시 요청을 처리하려면 처리 방식과 네트워크 구조를 함께 이해하고 설계에 연결해야 하기 때문입니다. 취업 관점은 안정적인 서비스 설계에, 대학원 관점은 조건을 바꾸어 정합성과 성능을 비교할 질문에 무게를 둡니다.",
+      "course_reasons": [
+        {
+          "course_id": "LOCAL2026-3cbcb85602ae",
+          "persona": "industry",
+          "why_course": "스레드·데이터·태스크 병렬성과 부하 분산, 동기화가 처리 성능에 미치는 영향을 배웁니다.",
+          "why_you": "동시 요청이 몰리는 서비스를 안정적으로 처리하는 데 관심이 있어, 자료구조와 프로그래밍 이수를 바탕으로 작업을 나누고 조율하는 방법을 살펴볼 수 있습니다.",
+          "why_now": "4-1에 분산 시스템의 정합성과 결함 내성을 다룬 뒤, 마지막 학기에 개별 처리의 병렬화까지 확장해 설계에 연결합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.industry",
+            "completed.SWE2015",
+            "completed.LOCAL2026-013d3d9f5eaf"
+          ]
+        },
+        {
+          "course_id": "LOCAL2026-3cbcb85602ae",
+          "persona": "grad",
+          "why_course": "병렬 처리 방식과 동기화·부하 분산을 성능 분석과 함께 이해합니다.",
+          "why_you": "동시성 조건에 따른 차이를 탐구하려는 관심에 맞춰, 같은 작업에서 병렬화 방식이나 동기화 조건을 바꾸면 처리 시간과 결과의 정합성이 어떻게 달라지는지 질문할 수 있습니다.",
+          "why_now": "4-1의 분산 시스템과 모델링 학습에 이어 병렬 처리의 비교 조건을 구체화하고, 마지막 학기의 설계 문제로 발전시킵니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "axis.approach"
+          ]
+        },
+        {
+          "course_id": "LOCAL2026-31f2ee5098e3",
+          "persona": "industry",
+          "why_course": "엣지·클라우드 연계와 분산 서비스 구조를 성능, 확장성, 안정성 관점에서 이해합니다.",
+          "why_you": "티켓팅처럼 요청이 집중되는 상황에서 서버·네트워크가 부하와 장애를 감당할 구조를 고민하는 데 연결됩니다.",
+          "why_now": "4-1의 네트워크 실습과 분산 시스템 학습을 바탕으로 마지막 학기에 서비스 구조 전체를 살펴보고 설계에 적용합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "field.primary",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "LOCAL2026-31f2ee5098e3",
+          "persona": "grad",
+          "why_course": "분산 서비스와 엣지·클라우드 구조를 배우고, 시스템의 성능·확장성·안정성을 평가하는 관점을 얻습니다.",
+          "why_you": "관심 있는 동시 요청 문제에서 요청 규모와 통신 지연을 달리할 때 구조별 응답 시간과 안정성이 어떻게 달라지는지 비교할 질문을 세울 수 있습니다.",
+          "why_now": "4-1에 익힌 분산 시스템과 모델링 방법을 확장 가능한 네트워크 구조에 적용해 마지막 학기의 탐구 주제를 구체화합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "axis.approach"
+          ]
+        },
+        {
+          "course_id": "SWE3028",
+          "persona": "industry",
+          "why_course": "문제 선택과 정의에서 시스템 기본설계, 성능 최적화, 최종 설계까지 이어지는 과정을 배웁니다.",
+          "why_you": "대규모 동시 요청과 장애 대응이라는 관심을 서비스 설계 문제로 정하고, 안정성과 처리 성능을 고려한 결과물로 연결할 수 있습니다.",
+          "why_now": "4-1의 분산 시스템 기반과 4-2의 병렬·네트워크 설계 개념을 마지막 학기의 하나의 설계로 종합합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.industry",
+            "axis.approach"
+          ]
+        },
+        {
+          "course_id": "SWE3028",
+          "persona": "grad",
+          "why_course": "관심 문제를 선택·분석하고 기본설계와 성능설계를 거쳐 최종 설계로 발전시키는 과정을 익힙니다.",
+          "why_you": "문제를 직접 정의하려는 선호를 살려, 예를 들어 동시 요청 수준에 따라 두 처리 방식의 응답 시간과 정합성이 달라지는지 비교하는 설계 질문을 세울 수 있습니다.",
+          "why_now": "4-1의 모델링과 분산 시스템 학습에 4-2의 병렬 처리 관점을 더해, 마지막 학기에 비교 기준이 있는 설계로 묶습니다.",
+          "evidence_refs": [
+            "axis.approach",
+            "scene.SC07",
+            "goal.grad"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_TEAM",
+            "priority": "primary",
+            "purpose": "캡스톤 관심 주제와 연결해 동시 요청 대응 구조의 역할과 인터페이스를 나누고, 처리 성능과 장애 대응 기준을 함께 정해 봅니다.",
+            "evidence_refs": [
+              "scene.SC07",
+              "goal.industry"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "primary",
+            "purpose": "동시성이나 분산 서비스 관련 논문을 읽고 요청 규모·통신 지연 가정과 평가 지표를 정리해 캡스톤의 비교 질문에 활용합니다.",
+            "evidence_refs": [
+              "goal.grad",
+              "axis.approach",
+              "scene.SC07"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "timing_ms": {
+    "stage1_ready": 22579,
+    "industry_plan_ready": 29680,
+    "grad_plan_ready": 30332,
+    "plans_ready": 30334,
+    "plan_phase": 7747,
+    "detail_3-2_ready": 48179,
+    "first_detail_ready": 48179,
+    "detail_3-1_ready": 52683,
+    "detail_4-1_ready": 65794,
+    "detail_4-2_ready": 71618,
+    "explanation_phase": 41283,
+    "all_ready": 71621,
+    "run_duration": 71621
+  },
+  "status": "completed",
+  "errors": []
+}

@@ -1,0 +1,749 @@
+{
+  "run_id": "live-2026-11-29T07-41-40-778Z-16ad49",
+  "live": true,
+  "status": "completed",
+  "started_at": "2026-11-29T07:41:40.866Z",
+  "stage1_few_shot": false,
+  "stage2_few_shot": false,
+  "baseline_summary": "experiments/model-benchmark/baseline-summary.json",
+  "repeats_per_student_setting": 1,
+  "expanded_budgets": false,
+  "concurrency": {
+    "cases": 1,
+    "personas": 2,
+    "explanations": 2
+  },
+  "timing_definition": "wall-clock until validated output, starting before selectCourses; includes local instrumentation; no cross-case queue",
+  "output_budgets": {
+    "select": 4500,
+    "plan": 3000,
+    "explain": 6500
+  },
+  "frozen_hashes": {
+    "ai/activities.mjs": "eaaa0df098adcbd6244bf952ae4c182fd46d741bbdcc9383968052d6ac152053",
+    "ai/cli.mjs": "3ca924667071bb7542eb78974c06f887ae68d7472265857acb702c86c397290f",
+    "ai/context.mjs": "a4f9d554a99f177b904db463396fbcc388b1fda7adbd5e6662fb1c8a103fddfa",
+    "ai/contracts.mjs": "530a927e3f336aa3eab0e7229a6fd3db1aafdc857e6c3a1170622eb14bfde0e6",
+    "ai/decision-examples.json": "e1e262ea72ff3c5b672a4e5498ffe2035b3f790e72162c0265a4c55a7968cc05",
+    "ai/evaluation.mjs": "b29d75a09213958d053b91a96e7cf82b53f8e36bbf9f3697e04a38c85adba6d9",
+    "ai/gate.mjs": "631b6cd2c3e80e27164b5375779a96c2b4a6caac8f61b9b47ae54d3791f4ecd2",
+    "ai/index.mjs": "4ff989543b0efc6bdf837f538e27502da437b7f3f229ed6faac6316f9a80ce97",
+    "ai/prepare.mjs": "d01442021d7818757af69214ee2616b27bd71a0ff5630f24235d3279ccf90cf4",
+    "ai/prompts/chat.txt": "a471d789f40296244f3701f352eff926d46ebd0df4776431f0cb957a326e53be",
+    "ai/prompts/explain.txt": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+    "ai/prompts/plan-grad.txt": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+    "ai/prompts/plan-industry.txt": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+    "ai/prompts/plan.txt": "a04deb93303f02769986aaa66cce50ef3b0b972b713a6276cd541d25b13ab77a",
+    "ai/prompts/select.txt": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+    "ai/README.md": "7574385f0aadcea42ad383111769c57808810dec04f1b08fe52f7c88bce23a61",
+    "ai/request.mjs": "af22162c646a35c9dfd05ad4dda6daea92cf7eb9410dc9aa7945b9f672622b0a",
+    "data/courses.json": "d8ead6eedd0c643c4eda22ca918f9feaf94de8923709b27772676f048e925471",
+    "data/interest-definitions.json": "0c5b0f1155f84388c4050b55afe0e05b1df396ecd7f487c07f3f889d98be2302",
+    "data/survey.json": "634e70ff235c7fa02de59d3ed4ce21bf3bd7d8782fb9d2a060a224f0b5727c47",
+    "data/synthetic-students-50.json": "a0449b64323db656f7b7b7eeb01c25108338cd052ccadd0236e1bea7e0ca8103"
+  },
+  "planned_calls": 14,
+  "cases": [
+    {
+      "name": "S001.gpt-6.1-terra.medium",
+      "student_id": "S001",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "status": "completed",
+      "input_hash": "f81e883451c27fe8c9d26a13a6ef9fb775c17b153d4efd509fb84bb8d9ea9970",
+      "calls": [
+        {
+          "name": "S001.gpt-6.1-terra.medium.select.select",
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 4500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "e92eea5c4d692b26e610cf34bfb2867abcac06fd36b6500c10e11ffc4f7b0702",
+          "started_at": "2026-11-29T07:41:40.884Z",
+          "network_ms": 21828,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:42:02.715Z",
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 24478,
+              "input_tokens_details": {
+                "cache_write_tokens": 24475,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 24475
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1694,
+              "output_tokens_details": {
+                "reasoning_tokens": 270
+              },
+              "total_tokens": 26172
+            },
+            "elapsed_ms": 21833,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-terra.medium.plan.industry",
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 3000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "c5c78f2b7afc5b0eeffce7b838c7620b6e07ece09c8858fdddfdd085ad545382",
+          "started_at": "2026-11-29T07:42:02.724Z",
+          "network_ms": 7644,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:42:10.372Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5315,
+              "input_tokens_details": {
+                "cache_write_tokens": 5312,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5312
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 552,
+              "output_tokens_details": {
+                "reasoning_tokens": 250
+              },
+              "total_tokens": 5867
+            },
+            "elapsed_ms": 7648,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-terra.medium.plan.grad",
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 3000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "204a04bd2da1c3b0cec8592a1e458c5599010e7761b5fcf8623b40558e852975",
+          "started_at": "2026-11-29T07:42:02.725Z",
+          "network_ms": 8218,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:42:10.947Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5317,
+              "input_tokens_details": {
+                "cache_write_tokens": 5314,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5314
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 602,
+              "output_tokens_details": {
+                "reasoning_tokens": 234
+              },
+              "total_tokens": 5919
+            },
+            "elapsed_ms": 8223,
+            "queue_wait_ms": 1,
+            "output_budget": 3000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-terra.medium.explain.2-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "2-2",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "8b6554f0931a1dea1f6d18c5c29eca6baabf575d4bc2164a8e1bab168f772137",
+          "started_at": "2026-11-29T07:42:10.952Z",
+          "network_ms": 13696,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:42:24.658Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4688,
+              "input_tokens_details": {
+                "cache_write_tokens": 4685,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4685
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1128,
+              "output_tokens_details": {
+                "reasoning_tokens": 136
+              },
+              "total_tokens": 5816
+            },
+            "elapsed_ms": 13708,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-terra.medium.explain.3-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "1131faabed50bf638cdcadd9d7696bebcd2efc3eff8151de93bcb107fb3430e8",
+          "started_at": "2026-11-29T07:42:10.953Z",
+          "network_ms": 14907,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:42:25.870Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5058,
+              "input_tokens_details": {
+                "cache_write_tokens": 5055,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5055
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1226,
+              "output_tokens_details": {
+                "reasoning_tokens": 62
+              },
+              "total_tokens": 6284
+            },
+            "elapsed_ms": 14919,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-terra.medium.explain.3-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "bf4cb87c3cf01fae739df563eb96e93eaa5ac1a52b6e249ab5b8ea6222ccf46e",
+          "started_at": "2026-11-29T07:42:24.663Z",
+          "network_ms": 18342,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:42:43.014Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5451,
+              "input_tokens_details": {
+                "cache_write_tokens": 5448,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5448
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1548,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 6999
+            },
+            "elapsed_ms": 18353,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-terra.medium.explain.4-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "2be03c7d5459c130c26d2dac1a473e4a30fd7965a1a52ee30291d413d1b19137",
+          "started_at": "2026-11-29T07:42:25.873Z",
+          "network_ms": 17781,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:42:43.673Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5430,
+              "input_tokens_details": {
+                "cache_write_tokens": 5427,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5427
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1498,
+              "output_tokens_details": {
+                "reasoning_tokens": 57
+              },
+              "total_tokens": 6928
+            },
+            "elapsed_ms": 17801,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "timing_ms": {
+        "stage1_ready": 21835,
+        "industry_plan_ready": 29491,
+        "grad_plan_ready": 30067,
+        "plans_ready": 30068,
+        "plan_phase": 8227,
+        "detail_2-2_ready": 43778,
+        "first_detail_ready": 43778,
+        "detail_3-1_ready": 44990,
+        "detail_3-2_ready": 62128,
+        "detail_4-1_ready": 62786,
+        "explanation_phase": 32718,
+        "all_ready": 62787,
+        "run_duration": 62787
+      },
+      "errors": [],
+      "baseline_audit": {
+        "source_directory": "experiments/model-benchmark/baseline",
+        "baseline_examples": 1,
+        "current_examples": 0,
+        "request_without_examples_equal": true,
+        "common_request_hash": "e92eea5c4d692b26e610cf34bfb2867abcac06fd36b6500c10e11ffc4f7b0702"
+      },
+      "started_at": "2026-11-29T07:41:40.881Z",
+      "stage1_count": 17,
+      "pool_hash": "9ab0e51c8bc1bd19a8149bc3f68465f8e6e8c237816420353c2ea04aeb274de7",
+      "shared_plan_input_hash": "45146d1f4354d123256a902df21135d5b825037daad1ed3ac6a170b26627cc6a",
+      "completed_at": "2026-11-29T07:42:43.675Z",
+      "plan_counts": {
+        "industry": 9,
+        "grad": 10
+      }
+    },
+    {
+      "name": "S002.gpt-6.1-terra.medium",
+      "student_id": "S002",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "status": "completed",
+      "input_hash": "56c547ad3ad4970c6a6b60736729c986cbe15ddb93128def0c850b7bbf525b17",
+      "calls": [
+        {
+          "name": "S002.gpt-6.1-terra.medium.select.select",
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 4500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "220e362e650f7026304d429aadb9c363a981608d552fb7b6985f4c09d6950837",
+          "started_at": "2026-11-29T07:42:43.704Z",
+          "network_ms": 21403,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:43:05.111Z",
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 24077,
+              "input_tokens_details": {
+                "cache_write_tokens": 22699,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 22699
+                },
+                "cached_tokens": 1375
+              },
+              "output_tokens": 1824,
+              "output_tokens_details": {
+                "reasoning_tokens": 230
+              },
+              "total_tokens": 25901
+            },
+            "elapsed_ms": 21409,
+            "queue_wait_ms": 0,
+            "output_budget": 4500
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-terra.medium.plan.grad",
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 3000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "9f6f1417cad703f5a0ab6a23653bc8f9ccbd9b88c979286a1075a533532171ca",
+          "started_at": "2026-11-29T07:43:05.118Z",
+          "network_ms": 8805,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:43:13.926Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5195,
+              "input_tokens_details": {
+                "cache_write_tokens": 5192,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5192
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 685,
+              "output_tokens_details": {
+                "reasoning_tokens": 289
+              },
+              "total_tokens": 5880
+            },
+            "elapsed_ms": 8809,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-terra.medium.plan.industry",
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 3000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "c746f792e5a1972df2539fc99b8f2375b1b076a27d20d19c9bb09a6f4c94e4b6",
+          "started_at": "2026-11-29T07:43:05.118Z",
+          "network_ms": 9565,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:43:14.687Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5190,
+              "input_tokens_details": {
+                "cache_write_tokens": 5187,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5187
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 724,
+              "output_tokens_details": {
+                "reasoning_tokens": 311
+              },
+              "total_tokens": 5914
+            },
+            "elapsed_ms": 9570,
+            "queue_wait_ms": 0,
+            "output_budget": 3000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-terra.medium.explain.3-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "b71368f97231ea6548fd6055c073593d85be26497426f5d655173c1e904fbfe7",
+          "started_at": "2026-11-29T07:43:14.699Z",
+          "network_ms": 23703,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:43:38.406Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5440,
+              "input_tokens_details": {
+                "cache_write_tokens": 5437,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5437
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2004,
+              "output_tokens_details": {
+                "reasoning_tokens": 47
+              },
+              "total_tokens": 7444
+            },
+            "elapsed_ms": 23708,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-terra.medium.explain.3-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "a2a88a556572a8d609e05d66fa790e7801246e0d80c7b07d068701aaafbed03b",
+          "started_at": "2026-11-29T07:43:14.700Z",
+          "network_ms": 19841,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:43:34.545Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5614,
+              "input_tokens_details": {
+                "cache_write_tokens": 5611,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5611
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1689,
+              "output_tokens_details": {
+                "reasoning_tokens": 53
+              },
+              "total_tokens": 7303
+            },
+            "elapsed_ms": 19846,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-terra.medium.explain.4-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "a9fda836023fa5be30a0f430c8a563846d35f82577b10267d9079de33288a8f8",
+          "started_at": "2026-11-29T07:43:34.549Z",
+          "network_ms": 19769,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:43:54.308Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5645,
+              "input_tokens_details": {
+                "cache_write_tokens": 5642,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5642
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1693,
+              "output_tokens_details": {
+                "reasoning_tokens": 39
+              },
+              "total_tokens": 7338
+            },
+            "elapsed_ms": 19760,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-terra.medium.explain.4-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-2",
+          "requested_model": "gpt-6.1-terra",
+          "effort": "medium",
+          "output_budget": 6500,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "300a8c617725db96aca18d17c9611205fc1bb359a7a72aac86deb19686d7fe8f",
+          "started_at": "2026-11-29T07:43:38.410Z",
+          "network_ms": 21655,
+          "returned_model": "gpt-6.1-terra",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T07:44:00.053Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-terra",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5302,
+              "input_tokens_details": {
+                "cache_write_tokens": 5299,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5299
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1825,
+              "output_tokens_details": {
+                "reasoning_tokens": 57
+              },
+              "total_tokens": 7127
+            },
+            "elapsed_ms": 21644,
+            "queue_wait_ms": 0,
+            "output_budget": 6500
+          }
+        }
+      ],
+      "timing_ms": {
+        "stage1_ready": 21411,
+        "grad_plan_ready": 30227,
+        "industry_plan_ready": 30987,
+        "plans_ready": 30996,
+        "plan_phase": 9581,
+        "detail_3-2_ready": 50845,
+        "first_detail_ready": 50845,
+        "detail_3-1_ready": 54706,
+        "detail_4-1_ready": 70622,
+        "detail_4-2_ready": 76368,
+        "explanation_phase": 45379,
+        "all_ready": 76376,
+        "run_duration": 76376
+      },
+      "errors": [],
+      "baseline_audit": {
+        "source_directory": "experiments/model-benchmark/baseline",
+        "baseline_examples": 1,
+        "current_examples": 0,
+        "request_without_examples_equal": true,
+        "common_request_hash": "220e362e650f7026304d429aadb9c363a981608d552fb7b6985f4c09d6950837"
+      },
+      "started_at": "2026-11-29T07:42:43.701Z",
+      "stage1_count": 18,
+      "pool_hash": "c98b1c01123f7f6cbd2083f855d0b8ffc7a382e0bce68027ee182ab03a6764d0",
+      "shared_plan_input_hash": "a0964e0f65344df42854e1fe5b9ef495ff617bb58f9eda90ca372a46f0570008",
+      "completed_at": "2026-11-29T07:44:00.063Z",
+      "plan_counts": {
+        "grad": 13,
+        "industry": 13
+      }
+    }
+  ],
+  "completed_at": "2026-11-29T07:44:00.065Z"
+}

@@ -1,0 +1,795 @@
+{
+  "student_id": "S001",
+  "model": "gpt-6.1-terra",
+  "effort": "high",
+  "student": {
+    "id": "S001",
+    "synthetic": true,
+    "profile": {
+      "entry_year": 2024,
+      "semester": "2-2",
+      "horizon": 4,
+      "double_major": true,
+      "completed_courses": [
+        "LOCAL2026-98e5571c38b4",
+        "LOCAL2026-013d3d9f5eaf",
+        "SWE2015"
+      ],
+      "unresolved_completed": [],
+      "credit_cap": null,
+      "activity_load": "unspecified",
+      "goals": {
+        "industry": "",
+        "grad": ""
+      }
+    },
+    "survey": {
+      "schema_version": 3,
+      "survey_version": "mini-v4-2026-11-28",
+      "student": {
+        "approach": {
+          "sum": -3,
+          "label": "S",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": -0.25
+        },
+        "career": {
+          "sum": 4,
+          "label": "J",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.3333333333333333
+        },
+        "field": "A",
+        "subfield_tags": [
+          "CV"
+        ],
+        "roles": [
+          "U",
+          "K"
+        ],
+        "semester": "2-2",
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "type": "JS",
+      "type_info": {
+        "name": "해결사",
+        "axes": "취업 · 문제 해결형",
+        "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+        "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+        "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+        "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+      },
+      "neighbor_types": [],
+      "field": "A",
+      "scenes": [
+        {
+          "id": "SC01",
+          "text": "자율주행차가 보행자를 알아보게 하기",
+          "field": "A",
+          "tag": "CV"
+        },
+        {
+          "id": "SC02",
+          "text": "드론·로봇을 코드로 움직이기",
+          "field": "E",
+          "tag": "Embedded"
+        }
+      ],
+      "field_counts": {
+        "A": 1,
+        "E": 1,
+        "W": 0,
+        "C": 0,
+        "T": 0
+      },
+      "field_override": "A",
+      "subfield_tags": [
+        "CV"
+      ],
+      "secondary_fields": [
+        "E"
+      ],
+      "role_scores": {
+        "P": 1,
+        "U": 1,
+        "K": 1
+      },
+      "role_order": [
+        "U",
+        "K"
+      ],
+      "code": "JS-AU",
+      "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+      "answers": {
+        "Q1": 3,
+        "Q2": 2,
+        "Q3": 5,
+        "Q4": 3,
+        "Q5": 5,
+        "Q6": 5,
+        "Q8": 3,
+        "Q9": 5,
+        "Q10": 2,
+        "Q11": 2,
+        "Q12": 2,
+        "Q13": 4,
+        "Q7": [
+          "SC01",
+          "SC02"
+        ],
+        "field_override": "A",
+        "Q14": "U",
+        "Q15": "K",
+        "Q16": "P"
+      }
+    }
+  },
+  "pool": {
+    "courses": [
+      {
+        "course_id": "SWE3051",
+        "fit_reason": "선택한 보행자 인식 장면과 직접 연결되는 물체 인식·추적과 영상 처리의 기반을 배울 수 있습니다.",
+        "priority": "core",
+        "description_evidence": [
+          "특징점 검출 및 매칭, 이미지 분류, 물체 인식 및 추적"
+        ]
+      },
+      {
+        "course_id": "SWE3011",
+        "fit_reason": "영상표현과 외곽선 검출을 인공지능의 탐색·신경망 개념과 함께 살펴보며 컴퓨터비전의 기초를 넓힐 수 있습니다.",
+        "priority": "core",
+        "description_evidence": [
+          "영상표현, 외각선 검출, 직선과 곡선의 검출 등과 같은 컴퓨터 시각"
+        ]
+      },
+      {
+        "course_id": "SWE3050",
+        "fit_reason": "영상 인식에 필요한 학습 모델을 이해하고 구현하는 기반으로, 지도학습부터 심층 신경망 기초까지 연결됩니다.",
+        "priority": "core",
+        "description_evidence": [
+          "기계 학습의 기초 이론 및 개념을 이해 및 관련 모델을 구현",
+          "선형 회귀, 로지스틱 회귀, k-최근접 이웃"
+        ]
+      },
+      {
+        "course_id": "SWE3052",
+        "fit_reason": "관심 있는 영상 인식 모델을 이해하는 데 중요한 CNN과 신경망 학습·정규화 개념을 다룹니다.",
+        "priority": "core",
+        "description_evidence": [
+          "Convolutional Neural Network, Recurrent Neural Network",
+          "다양한 dropout 기법과 regularization기법"
+        ]
+      },
+      {
+        "course_id": "SWE3032",
+        "fit_reason": "이미지 인식 응용프로그램 구현을 통해 관심 분야의 이론을 실제 문제에 적용해 볼 수 있습니다.",
+        "priority": "core",
+        "description_evidence": [
+          "인공지능게임, 이미지인식, 문서가공 등의 응용프로그램을 구현 제작한다"
+        ]
+      },
+      {
+        "course_id": "SWE3026",
+        "fit_reason": "확률분포와 기대값을 익혀 영상 데이터의 불확실성과 기계학습 모델을 이해하는 수학적 기반을 쌓을 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "확률 분포 함수, 확률 밀도 함수, 확률적 독립, 불규칙 변수, 기대값"
+        ]
+      },
+      {
+        "course_id": "SWE2016",
+        "fit_reason": "이수한 자료구조를 바탕으로 탐색과 알고리즘 분석을 익혀 영상 처리와 AI 문제를 다룰 기반을 넓힐 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "알고리즘 분석기준, 탐색, 정렬, 그래프"
+        ]
+      },
+      {
+        "course_id": "SWE3060",
+        "fit_reason": "자율주행 보행자 인식과 로봇에 대한 두 관심을 연결해, 인식 작업의 완료 시점과 실시간성 보장을 살펴볼 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "자율주행 자동차의 사물 인식 작업이 주어진 마감시간 내 완료되지 못하면",
+          "실시간성 보장이 필요한 이머징 응용(예: 자율주행 관련 기계학습)"
+        ]
+      },
+      {
+        "course_id": "SWE3027",
+        "fit_reason": "드론·로봇에 관한 추가 관심을 임베디드 운영체제와 멀티미디어 처리로 확장할 수 있습니다.",
+        "priority": "explore",
+        "description_evidence": [
+          "임베디드 플랫폼 부팅, RTOS등 임베디드시스템용 운영체제",
+          "그래픽과 멀티미디어 처리"
+        ]
+      },
+      {
+        "course_id": "SWE3004",
+        "fit_reason": "프로세스와 기억장치 관리 개념은 관심 있는 로봇·임베디드 환경의 자원 관리를 이해하는 기반이 됩니다.",
+        "priority": "support",
+        "description_evidence": [
+          "프로세스 관리, 기억장치 관리, 파일 및 입출력 관리"
+        ]
+      },
+      {
+        "course_id": "SWE3047",
+        "fit_reason": "1순위인 화면 개발과 장치 관심을 함께 살려 모바일 앱과 센서 활용을 실습할 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "안드로이드 환경에서 자바를 이용한 모바일 앱과 다양한 센서들을 활용하는 사물인터넷 앱을 개발한다"
+        ]
+      },
+      {
+        "course_id": "SWE3053",
+        "fit_reason": "화면 개발 관심을 사용자 인터페이스의 디자인뿐 아니라 프로토타이핑과 평가까지 넓힐 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "사용자 인터페이스를 디자인하고, 프로토타이핑하고, 평가하는 방법"
+        ]
+      },
+      {
+        "course_id": "SWE3048",
+        "fit_reason": "화면 개발과 서버 개발 관심을 클라이언트-서버 모델 및 웹 서비스 구현으로 연결할 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "클라이언트-서버 프로그래밍 모델, 자바 스크립트를 이용한 웹 서비스 개발"
+        ]
+      },
+      {
+        "course_id": "SWE3003",
+        "fit_reason": "2순위 서버 개발 관심에 맞춰 데이터베이스 설계와 관계형 모델의 기초를 다질 수 있습니다.",
+        "priority": "support",
+        "description_evidence": [
+          "ER 디자인, 관계형 모델, 정규화기법"
+        ]
+      },
+      {
+        "course_id": "SWE3008",
+        "fit_reason": "좌표 변환과 3차원 표현을 배우며 영상 인식에서의 시각적 데이터를 화면에 표현하는 관점까지 확장할 수 있습니다.",
+        "priority": "explore",
+        "description_evidence": [
+          "여러 가지 좌표들 사이의 변환기법",
+          "3차원 그래픽의 표현과 음영처리법"
+        ]
+      }
+    ]
+  },
+  "paths": {
+    "grad": {
+      "goal": "영상 인식의 표현과 데이터 조건에 따른 성능 차이를 탐구하고 구현 역량을 쌓는 제안 경로",
+      "semesters": [
+        {
+          "semester": "2-2",
+          "intent": "이수한 자료구조를 바탕으로 알고리즘 분석의 기초를 다진다.",
+          "course_ids": [
+            "SWE2016"
+          ],
+          "note": ""
+        },
+        {
+          "semester": "3-1",
+          "intent": "기계학습에 필요한 확률 기초와 시스템 자원 관리 개념을 익힌다.",
+          "course_ids": [
+            "SWE3026",
+            "SWE3004"
+          ],
+          "note": ""
+        },
+        {
+          "semester": "3-2",
+          "intent": "인공지능의 기초를 넓히고 영상 인식의 실시간 제약을 살펴본다.",
+          "course_ids": [
+            "SWE3011",
+            "SWE3060"
+          ],
+          "note": ""
+        },
+        {
+          "semester": "4-1",
+          "intent": "학습 모델과 영상 인식 방법을 이해하고 이미지 인식 구현에 적용한다.",
+          "course_ids": [
+            "SWE3050",
+            "SWE3052",
+            "SWE3051",
+            "SWE3032"
+          ],
+          "note": "컴퓨터비전개론은 계획 기간에 포함하기 위해 권장 로드맵의 4-2보다 앞에 배치했다."
+        }
+      ]
+    },
+    "industry": {
+      "goal": "관심에서 도출한 제안 목표인 영상 인식 기능의 설계·평가 역량을 쌓고, 화면 개발과 실시간 시스템으로 확장한다.",
+      "semesters": [
+        {
+          "semester": "2-2",
+          "intent": "이수한 자료구조에서 알고리즘과 확률 기반으로 이어간다.",
+          "course_ids": [
+            "SWE2016",
+            "SWE3026"
+          ],
+          "note": "확률과랜덤프로세스는 기계학습 기반을 위해 로드맵보다 한 학기 앞에 배치했다."
+        },
+        {
+          "semester": "3-1",
+          "intent": "인공지능 기초를 익히며 모바일 화면 구현과 운영체제 기반을 함께 다진다.",
+          "course_ids": [
+            "SWE3011",
+            "SWE3047",
+            "SWE3004"
+          ],
+          "note": "인공지능개론은 이후 기계학습으로 이어지도록 로드맵보다 한 학기 앞에 배치했다."
+        },
+        {
+          "semester": "3-2",
+          "intent": "기계학습 모델 구현을 배우고 웹 서비스와 실시간 시스템으로 확장한다.",
+          "course_ids": [
+            "SWE3050",
+            "SWE3048",
+            "SWE3060"
+          ],
+          "note": "기계학습원론은 심층신경망 학습에 앞서 로드맵보다 한 학기 앞에 배치했다."
+        },
+        {
+          "semester": "4-1",
+          "intent": "심층신경망과 컴퓨터비전을 익히며 이미지 인식 응용 구현으로 연결한다.",
+          "course_ids": [
+            "SWE3052",
+            "SWE3051",
+            "SWE3032"
+          ],
+          "note": "컴퓨터비전개론은 계획 기간 안에 영상 인식을 다루도록 로드맵보다 한 학기 앞에 배치했다."
+        }
+      ]
+    }
+  },
+  "details": {
+    "2-2": {
+      "summary": "2-2는 이수한 자료구조를 알고리즘 분석으로 확장하고, 이후 AI 학습에 필요한 기반을 다지는 학기입니다. 취업 관점에서는 확률도 이번 학기에 함께 배우고, 대학원 관점에서는 다음 학기에 이어갑니다.",
+      "difference_summary": "두 관점 모두 알고리즘개론을 공통 기반으로 선택했습니다. 확률과랜덤프로세스는 취업 관점에서 3-1의 인공지능개론에 앞서 배우도록 로드맵보다 한 학기 당겼고, 대학원 관점에서는 3-1에 배치해 시점이 다릅니다.",
+      "course_reasons": [
+        {
+          "course_id": "SWE2016",
+          "persona": "industry",
+          "why_course": "탐색·정렬·그래프와 알고리즘 분석 기준을 익혀 문제 해결 방법의 자원 사용과 효율을 비교할 수 있습니다.",
+          "why_you": "자료구조개론에서 익힌 내용을 바탕으로, 보행자 인식에 관심을 둔 영상 기능의 데이터 처리 방식을 살펴보고 화면이나 서버에서 결과를 전달할 때의 선택을 생각해 볼 수 있습니다.",
+          "why_now": "2-2에서 자료구조 다음 단계로 분석 기반을 다져 두면 3-1의 인공지능 기초와 모바일 화면 구현을 연결해 보기 좋습니다.",
+          "evidence_refs": [
+            "completed.SWE2015",
+            "scene.SC01",
+            "role.U",
+            "role.K"
+          ]
+        },
+        {
+          "course_id": "SWE3026",
+          "persona": "industry",
+          "why_course": "확률분포, 독립, 기대값을 익혀 영상 데이터의 불확실성과 기계학습 모델을 이해할 수학적 기반을 쌓습니다.",
+          "why_you": "보행자 인식이라는 관심 장면에서 입력 영상의 조건이 달라질 수 있음을 생각하고, 인식 기능의 결과를 평가하는 관점과 연결할 수 있습니다.",
+          "why_now": "로드맵의 3-1보다 한 학기 앞선 2-2에 배치해, 다음 학기의 인공지능개론과 이후 기계학습을 위한 기초를 먼저 마련합니다.",
+          "evidence_refs": [
+            "profile.semester",
+            "scene.SC01",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE2016",
+          "persona": "grad",
+          "why_course": "탐색과 정렬 등의 알고리즘을 분석 기준에 따라 비교하며, 입력 크기와 자원 사용의 관계를 살펴보는 기초를 익힙니다.",
+          "why_you": "자료구조 이수를 바탕으로 정렬된 데이터에서 순차 탐색과 이진 탐색의 비교 횟수가 입력 크기에 따라 어떻게 달라지는지 질문해 볼 수 있습니다. 조건을 고정하고 차이를 검증하는 연습은 영상 인식의 데이터 조건에 관심을 이어가는 출발점이 됩니다.",
+          "why_now": "2-2에서 알고리즘 분석을 먼저 다진 뒤 3-1의 확률 기초와 운영체제의 자원 관리 개념으로 이어갈 수 있습니다.",
+          "evidence_refs": [
+            "completed.SWE2015",
+            "profile.semester",
+            "goal.grad"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "영상 관련 항목을 검색하고 결과를 보여 주는 작은 화면을 만들어 보세요. 탐색 방식을 바꾸어 비교 횟수를 기록하면 알고리즘 학습과 화면 개발 관심을 함께 연결할 수 있습니다.",
+            "evidence_refs": [
+              "scene.SC01",
+              "role.U",
+              "axis.approach"
+            ]
+          },
+          {
+            "activity_id": "ACT_STUDY",
+            "priority": "optional",
+            "purpose": "확률분포와 기대값을 영상 인식 결과 평가와 연결해 서로 설명하고, 어떤 조건에서 해석이 달라지는지 질문해 보세요.",
+            "evidence_refs": [
+              "scene.SC01",
+              "goal.industry"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "정렬된 같은 데이터에서 순차 탐색과 이진 탐색을 비교해 보세요. 입력 크기가 커질수록 이진 탐색의 비교 횟수가 더 천천히 증가한다는 가정을 세우고, 탐색 조건과 비교 횟수를 기록합니다.",
+            "evidence_refs": [
+              "completed.SWE2015",
+              "axis.approach"
+            ]
+          },
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "optional",
+            "purpose": "영상 인식 관련 논문 한 편에서 데이터 조건과 평가 지표를 정리하고, 조건이 바뀌면 성능 차이를 어떻게 검증할지 질문을 만들어 보세요.",
+            "evidence_refs": [
+              "scene.SC01",
+              "goal.grad"
+            ]
+          }
+        ]
+      }
+    },
+    "3-1": {
+      "summary": "3-1은 2-2의 알고리즘 기반을 바탕으로 3-2의 영상 인식과 시스템 학습을 준비하는 학기입니다. 취업 관점은 인공지능과 모바일 화면 구현을 먼저 익히고, 대학원 관점은 확률과 자원 관리의 기초를 다집니다.",
+      "difference_summary": "두 관점 모두 운영체제를 선택해 시스템 자원 관리의 공통 기반을 쌓습니다. 취업 관점은 인공지능개론과 모바일앱프로그래밍실습을 이번 학기에 두고, 대학원 관점은 확률과랜덤프로세스를 선택합니다. 인공지능개론은 대학원 관점에서 3-2에, 확률과랜덤프로세스는 취업 관점에서 2-2에 배치되어 시점이 다릅니다.",
+      "course_reasons": [
+        {
+          "course_id": "SWE3011",
+          "persona": "industry",
+          "why_course": "탐색과 신경망의 기초를 익히고 영상표현과 외곽선 검출을 통해 컴퓨터비전의 기본 개념을 살펴봅니다.",
+          "why_you": "보행자 인식 장면을 선택한 관심과 연결해 영상 인식 기능을 설계·평가할 때 필요한 개념을 넓힐 수 있습니다.",
+          "why_now": "2-2의 알고리즘·확률 학습을 이어받아, 3-2 기계학습원론에 앞서 인공지능의 전체 틀을 익히도록 로드맵보다 한 학기 앞에 배치했습니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "field.primary",
+            "goal.industry",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE3047",
+          "persona": "industry",
+          "why_course": "모바일 앱의 화면과 통신, 센서를 활용하는 앱 개발을 살펴봅니다.",
+          "why_you": "1순위로 고른 화면 개발에 직접 연결되며, 센서 활용은 드론·로봇을 움직이는 장면에 대한 관심과도 맞닿아 있습니다.",
+          "why_now": "C와 C++ 프로그래밍 이수 경험을 바탕으로 이번 학기에 모바일 구현을 접하고, 3-2에는 웹 서비스로 화면 개발 범위를 넓힙니다.",
+          "evidence_refs": [
+            "role.U",
+            "scene.SC02",
+            "completed.LOCAL2026-98e5571c38b4",
+            "completed.LOCAL2026-013d3d9f5eaf"
+          ]
+        },
+        {
+          "course_id": "SWE3004",
+          "persona": "industry",
+          "why_course": "프로세스와 기억장치, 입출력을 운영체제가 관리하는 방식을 배웁니다.",
+          "why_you": "로봇·임베디드에 대한 관심을 장치의 자원 관리와 연결하고, 2순위로 선택한 서버 개발의 시스템 기반도 살펴볼 수 있습니다.",
+          "why_now": "2-2의 알고리즘 학습에서 시스템이 프로그램을 실행하는 방식으로 시야를 넓혀, 3-2의 실시간 시스템 학습을 준비합니다.",
+          "evidence_refs": [
+            "scene.SC02",
+            "field.secondary.E",
+            "role.K",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE3026",
+          "persona": "grad",
+          "why_course": "확률분포, 독립, 기대값과 랜덤 프로세스의 기초를 익혀 데이터의 불확실성을 다루는 기반을 쌓습니다.",
+          "why_you": "보행자 인식에 대한 관심을 조명 조건에 따른 인식 차이로 구체화할 때, 조건별 데이터 분포와 평균 성능을 비교하는 데 연결할 수 있습니다.",
+          "why_now": "2-2의 알고리즘 기반에 확률적 관점을 더해, 3-2에 인공지능 기초를 넓힐 때 데이터 조건과 모델 결과를 함께 생각할 수 있도록 합니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "field.primary",
+            "goal.grad",
+            "profile.semester"
+          ]
+        },
+        {
+          "course_id": "SWE3004",
+          "persona": "grad",
+          "why_course": "프로세스와 기억장치 관리 개념을 통해 프로그램 실행에 필요한 시스템 자원이 어떻게 관리되는지 이해합니다.",
+          "why_you": "드론·로봇 관심을 바탕으로, 같은 영상 처리 작업에서 메모리 한도에 따라 실행 시간이 달라진다는 가정과 그렇지 않다는 가정을 비교하는 관점으로 이어갈 수 있습니다.",
+          "why_now": "2-2에 다진 알고리즘 기반을 실행 환경으로 확장하고, 3-2의 실시간 시스템에서 시간·자원 제약을 살펴볼 준비를 합니다.",
+          "evidence_refs": [
+            "scene.SC02",
+            "field.secondary.E",
+            "goal.grad",
+            "profile.semester"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "소수 이미지의 외곽선 결과를 비교하고 모바일 화면에 표시해, 영상 정보와 인식 결과를 사용자에게 전달하는 방식을 살펴봅니다.",
+            "evidence_refs": [
+              "scene.SC01",
+              "role.U",
+              "goal.industry",
+              "axis.approach"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "primary",
+            "purpose": "영상 인식 논문을 읽으며 조명 등 데이터 조건이 달라질 때 성능이 달라진다는 가정과 평가 기준을 정리하고, 조건별 결과를 비교합니다.",
+            "evidence_refs": [
+              "scene.SC01",
+              "goal.grad",
+              "field.primary"
+            ]
+          }
+        ]
+      }
+    },
+    "3-2": {
+      "summary": "3-2는 앞 학기의 기초를 영상 인식에 필요한 모델과 시스템 관점으로 연결하고, 4-1의 컴퓨터비전 학습을 준비하는 학기입니다. 취업 관점은 기계학습과 웹 구현을 함께 다지고, 대학원 관점은 인공지능의 폭넓은 개념을 먼저 살펴봅니다.",
+      "difference_summary": "두 경로 모두 실시간시스템개론을 선택해 인식 작업의 정확도뿐 아니라 완료 시점도 살펴봅니다. 취업 관점은 기계학습원론과 웹프로그래밍실습을 이번 학기에 배치한 반면, 대학원 관점은 인공지능개론을 선택했습니다. 인공지능개론은 취업 경로에서 3-1에, 기계학습원론은 대학원 경로에서 4-1에 배치되어 있어 동일 과목의 학습 시점에도 차이가 있습니다.",
+      "course_reasons": [
+        {
+          "course_id": "SWE3050",
+          "persona": "industry",
+          "why_course": "지도학습 모델부터 신경망 기초까지 학습 모델의 개념과 구현 기반을 얻습니다.",
+          "why_you": "보행자 인식에 관심이 있고 주어진 목표를 개선하는 쪽을 선호하므로, 영상 인식 모델을 설계하고 평가하는 제안 목표와 연결됩니다.",
+          "why_now": "3-1에 계획한 인공지능개론을 바탕으로 로드맵보다 한 학기 먼저 학습 모델을 익혀, 4-1의 심층신경망과 컴퓨터비전을 준비합니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "axis.approach",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE3048",
+          "persona": "industry",
+          "why_course": "웹 프로토콜과 클라이언트-서버 모델을 익히고 웹 서비스 개발을 살펴봅니다.",
+          "why_you": "화면 개발과 서버 개발에 대한 관심을 함께 연결해, 인식 결과를 사용자에게 보여 주는 서비스의 구조를 생각할 수 있습니다.",
+          "why_now": "3-1의 모바일 화면 구현 계획에서 웹으로 범위를 넓히고, 4-1에 배울 이미지 인식 내용을 서비스와 연결할 기반을 마련합니다.",
+          "evidence_refs": [
+            "role.U",
+            "role.K",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE3060",
+          "persona": "industry",
+          "why_course": "작업의 완료 시점을 예측하고 마감시간을 고려하는 실시간 시스템의 설계·분석 개념을 익힙니다.",
+          "why_you": "보행자 인식과 드론·로봇을 모두 선택한 관심에 맞춰, 인식 결과가 필요한 시점에 전달되는지가 실제 기능에 어떤 영향을 주는지 생각할 수 있습니다.",
+          "why_now": "3-1에 계획한 운영체제 기반을 실시간성 관점으로 확장하고, 4-1의 영상 인식 학습에 시간 제약을 함께 고려할 준비를 합니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "scene.SC02",
+            "field.secondary.E",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE3011",
+          "persona": "grad",
+          "why_course": "탐색과 신경망의 기초를 영상 표현·외곽선 검출 같은 컴퓨터 시각 개념과 함께 살펴봅니다.",
+          "why_you": "보행자 인식 관심에서 출발해, 조명 조건이 달라질 때 영상 표현에 따른 검출 성능 차이가 어떻게 나타나는지 비교하는 질문으로 확장할 수 있습니다.",
+          "why_now": "3-1에 계획한 확률 기초 뒤에 인공지능의 개념적 범위를 넓히고, 4-1의 기계학습과 컴퓨터비전을 배우기 전에 영상 표현을 접합니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "field.primary",
+            "goal.grad"
+          ]
+        },
+        {
+          "course_id": "SWE3060",
+          "persona": "grad",
+          "why_course": "실시간 시스템의 주요 문제와 분석 방법을 통해 작업의 시간 제약과 실행 예측 가능성을 이해합니다.",
+          "why_you": "영상 인식과 로봇 관심을 연결해, 같은 작업 부하에서 스케줄링 방식에 따라 마감시간 내 완료 비율이 달라질 것이라는 가정을 비교할 수 있습니다.",
+          "why_now": "3-1에 계획한 시스템 자원 관리 개념을 시간 보장 관점으로 넓혀, 4-1에 배울 영상 인식 방법의 실행 조건도 함께 검토할 기반을 만듭니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "scene.SC02",
+            "field.secondary.E",
+            "goal.grad"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "작은 영상 인식 예제를 골라 결과와 평가 내용을 화면에 보여 주고, 개선할 점 하나를 정해 기록합니다. 기계학습과 웹 학습을 화면 개발 관심에 연결합니다.",
+            "evidence_refs": [
+              "scene.SC01",
+              "role.U",
+              "axis.approach",
+              "goal.industry"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "primary",
+            "purpose": "영상 인식 관련 논문 한 편에서 데이터 조건, 표현 방식, 평가 기준을 정리하고, 조건이 바뀌면 성능 차이가 어떻게 나타날지 비교 질문을 만듭니다.",
+            "evidence_refs": [
+              "scene.SC01",
+              "field.primary",
+              "goal.grad"
+            ]
+          }
+        ]
+      }
+    },
+    "4-1": {
+      "summary": "4-1은 앞 학기의 AI 기초와 실시간 시스템 관심을 심층신경망·컴퓨터비전 학습과 이미지 인식 구현으로 연결하는 학기입니다. 2-2부터 시작한 계획의 마지막 학기로, C·C++ 프로그래밍과 자료구조 이수 경험을 바탕으로 관심 분야를 구체화합니다.",
+      "difference_summary": "두 경로 모두 심층신경망개론, 컴퓨터비전개론, 인공지능프로젝트를 함께 배치합니다. 취업 경로는 3-2에 기계학습원론을 먼저 배우고 화면과 연결되는 인식 기능의 구현·평가에 초점을 둡니다. 대학원 경로는 기계학습원론을 4-1에 함께 배치하고 데이터 조건과 모델 선택에 따른 성능 차이를 비교합니다. 컴퓨터비전개론은 두 경로 모두 권장 로드맵의 4-2보다 한 학기 앞에 놓았습니다. 이는 추천 배치이며 실제 개설이나 선수조건을 뜻하지 않습니다.",
+      "course_reasons": [
+        {
+          "course_id": "SWE3052",
+          "persona": "industry",
+          "why_course": "심층신경망개론에서 CNN의 구조와 학습, 드롭아웃 및 정규화 개념을 익혀 영상 인식 모델의 동작을 이해합니다.",
+          "why_you": "보행자 인식에 관심이 있고 주어진 목표를 개선하는 쪽을 선호하므로, 인식 결과를 평가하고 모델 선택을 고민하는 기반이 됩니다.",
+          "why_now": "3-2에 배치된 기계학습원론을 바탕으로 4-1 컴퓨터비전과 인공지능프로젝트의 인식 모델을 이해하는 데 연결합니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "axis.approach",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE3051",
+          "persona": "industry",
+          "why_course": "컴퓨터비전개론에서 영상 처리, 특징점, 이미지 분류와 물체 인식·추적의 개념을 배웁니다.",
+          "why_you": "보행자를 알아보는 장면과 직접 연결되며, 인식 기능의 결과를 화면에 보여주는 개발에도 활용할 수 있습니다.",
+          "why_now": "3-2의 웹 서비스·실시간 시스템 확장에 이어 영상 인식 자체를 다루도록 권장 로드맵보다 앞선 4-1에 배치했습니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "role.U",
+            "scene.SC02",
+            "goal.industry"
+          ]
+        },
+        {
+          "course_id": "SWE3032",
+          "persona": "industry",
+          "why_course": "인공지능프로젝트는 AI 기법을 활용해 이미지 인식 등의 응용프로그램을 팀으로 구현하는 데 초점을 둡니다.",
+          "why_you": "C·C++과 자료구조를 이수한 경험을 바탕으로, 관심 있는 영상 인식 결과물을 만들고 화면 또는 서버 역할과 연결해 볼 수 있습니다.",
+          "why_now": "3-2의 기계학습과 웹 서비스 학습에 이어 4-1의 신경망·비전 개념을 응용 구현에 연결하기 좋습니다.",
+          "evidence_refs": [
+            "completed.LOCAL2026-98e5571c38b4",
+            "completed.LOCAL2026-013d3d9f5eaf",
+            "completed.SWE2015",
+            "role.U"
+          ]
+        },
+        {
+          "course_id": "SWE3050",
+          "persona": "grad",
+          "why_course": "기계학습원론에서 지도학습과 비지도학습의 기초, 여러 모델의 개념과 구현을 익힙니다.",
+          "why_you": "시각 표현과 데이터 조건에 따른 차이에 관심이 있다면, 같은 데이터에서 서로 다른 학습 모델의 성능을 비교할 출발점이 됩니다.",
+          "why_now": "3-2에 인공지능 기초와 실시간 제약을 살펴본 뒤, 4-1에 심층신경망·컴퓨터비전과 함께 학습 모델의 기초를 정리합니다.",
+          "evidence_refs": [
+            "field.primary",
+            "scene.SC01",
+            "scene.SC02",
+            "goal.grad"
+          ]
+        },
+        {
+          "course_id": "SWE3052",
+          "persona": "grad",
+          "why_course": "심층신경망개론에서 CNN과 신경망 학습, 드롭아웃 및 정규화의 개념을 익힙니다.",
+          "why_you": "영상 인식의 일반화에 관심을 두고, 다른 조건은 고정한 채 정규화 방식에 따라 새로운 영상에서 성능 차이가 달라지는지 질문할 수 있습니다.",
+          "why_now": "3-2의 AI 기초를 확장하면서 4-1에 함께 배치된 기계학습원론과 컴퓨터비전개론의 모델·영상 표현을 연결합니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "goal.grad"
+          ]
+        },
+        {
+          "course_id": "SWE3051",
+          "persona": "grad",
+          "why_course": "컴퓨터비전개론은 특징점 검출·매칭, 이미지 분류, 물체 인식·추적 등 시각 데이터를 다루는 방법을 제공합니다.",
+          "why_you": "선택한 보행자 인식 장면을 바탕으로, 같은 모델에서 조명 조건이 달라질 때 보행자 검출 재현율이 어떻게 변하는지 비교할 수 있습니다.",
+          "why_now": "3-2의 실시간 시스템 관심을 이어받아 영상 인식 방법을 탐구하도록, 권장 로드맵의 4-2보다 앞선 4-1에 배치했습니다.",
+          "evidence_refs": [
+            "scene.SC01",
+            "scene.SC02",
+            "goal.grad"
+          ]
+        },
+        {
+          "course_id": "SWE3032",
+          "persona": "grad",
+          "why_course": "인공지능프로젝트에서 AI 기법을 응용프로그램으로 구현하며 이론을 적용할 수 있습니다.",
+          "why_you": "C++과 자료구조 이수 경험을 활용해 이미지 인식 구현을 살펴보고, 데이터 조건 하나를 바꿨을 때 결과가 달라지는지 평가 기준을 정해 비교할 수 있습니다.",
+          "why_now": "3-2의 AI 기초에 이어 4-1에 함께 배우는 기계학습·신경망·비전 개념을 구현과 검증으로 묶는 자리입니다.",
+          "evidence_refs": [
+            "completed.LOCAL2026-013d3d9f5eaf",
+            "completed.SWE2015",
+            "scene.SC01",
+            "goal.grad"
+          ]
+        }
+      ],
+      "activities": {
+        "industry": [
+          {
+            "activity_id": "ACT_PROJECT",
+            "priority": "primary",
+            "purpose": "작은 이미지 인식 예시의 입력과 결과를 보여주는 화면을 구성하고, 잘못 인식한 사례를 기록해 기능 개선점을 정리합니다.",
+            "evidence_refs": [
+              "scene.SC01",
+              "role.U",
+              "axis.approach",
+              "goal.industry"
+            ]
+          },
+          {
+            "activity_id": "ACT_INTERN",
+            "priority": "optional",
+            "purpose": "영상 인식과 화면·서버 개발 직무에서 요구하는 역량을 살펴보고, 이번 학기 결과물로 보여줄 수 있는 경험을 정리합니다.",
+            "evidence_refs": [
+              "goal.industry",
+              "role.U",
+              "role.K",
+              "axis.career"
+            ]
+          }
+        ],
+        "grad": [
+          {
+            "activity_id": "ACT_PAPER",
+            "priority": "primary",
+            "purpose": "영상 인식 논문 한 편에서 데이터 조건과 평가 지표를 정리하고, 조건 변화에 따른 성능 차이를 작은 범위에서 비교합니다.",
+            "evidence_refs": [
+              "scene.SC01",
+              "goal.grad"
+            ]
+          },
+          {
+            "activity_id": "ACT_STUDY",
+            "priority": "optional",
+            "purpose": "기계학습과 비전에서 배운 모델의 가정과 평가 방법을 함께 설명하고, 조명 등 데이터 조건이 결과에 미칠 영향을 질문합니다.",
+            "evidence_refs": [
+              "field.primary",
+              "scene.SC01",
+              "goal.grad"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "timing_ms": {
+    "stage1_ready": 25531,
+    "grad_plan_ready": 34531,
+    "industry_plan_ready": 38584,
+    "plans_ready": 38585,
+    "plan_phase": 13037,
+    "detail_2-2_ready": 59332,
+    "first_detail_ready": 59332,
+    "detail_3-1_ready": 64654,
+    "detail_3-2_ready": 81641,
+    "detail_4-1_ready": 98291,
+    "explanation_phase": 59705,
+    "all_ready": 98293,
+    "run_duration": 98293
+  },
+  "status": "completed",
+  "errors": []
+}

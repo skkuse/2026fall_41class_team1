@@ -1,0 +1,6862 @@
+{
+  "survey_version": "mini-v4-2026-11-28",
+  "seed": 20261128,
+  "records": [
+    {
+      "id": "S001",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -3,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "career": {
+            "sum": 4,
+            "label": "J",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "field": "A",
+          "subfield_tags": [
+            "CV"
+          ],
+          "roles": [
+            "U",
+            "K"
+          ],
+          "semester": "2-2",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          },
+          {
+            "id": "SC02",
+            "text": "드론·로봇을 코드로 움직이기",
+            "field": "E",
+            "tag": "Embedded"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "A",
+        "subfield_tags": [
+          "CV"
+        ],
+        "secondary_fields": [
+          "E"
+        ],
+        "role_scores": {
+          "P": 1,
+          "U": 1,
+          "K": 1
+        },
+        "role_order": [
+          "U",
+          "K"
+        ],
+        "code": "JS-AU",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 2,
+          "Q3": 5,
+          "Q4": 3,
+          "Q5": 5,
+          "Q6": 5,
+          "Q8": 3,
+          "Q9": 5,
+          "Q10": 2,
+          "Q11": 2,
+          "Q12": 2,
+          "Q13": 4,
+          "Q7": [
+            "SC01",
+            "SC02"
+          ],
+          "field_override": "A",
+          "Q14": "U",
+          "Q15": "K",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S002",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 4,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "career": {
+            "sum": -4,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "field": "E",
+          "subfield_tags": [
+            "Networks"
+          ],
+          "roles": [],
+          "semester": "3-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC07",
+            "text": "티켓팅 때 수만 명이 몰려도 버티기",
+            "field": "E",
+            "tag": "Networks"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Networks"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-E·Networks",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 3,
+          "Q3": 5,
+          "Q4": 5,
+          "Q5": 1,
+          "Q6": 4,
+          "Q8": 5,
+          "Q9": 1,
+          "Q10": 5,
+          "Q11": 4,
+          "Q12": 4,
+          "Q13": 5,
+          "Q7": [
+            "SC07"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S003",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-2",
+        "horizon": 3,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -2,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "career": {
+            "sum": -2,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "field": "W",
+          "subfield_tags": [
+            "SE"
+          ],
+          "roles": [],
+          "semester": "3-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          },
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC03",
+            "text": "매일 쓰는 배달·쇼핑 앱 만들기",
+            "field": "W",
+            "tag": "SE"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "SE"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-W·SE",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 1,
+          "Q3": 5,
+          "Q4": 5,
+          "Q5": 2,
+          "Q6": 2,
+          "Q8": 4,
+          "Q9": 5,
+          "Q10": 4,
+          "Q11": 5,
+          "Q12": 5,
+          "Q13": 1,
+          "Q7": [
+            "SC03"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S004",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 0,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "career": {
+            "sum": -1,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "field": "C",
+          "subfield_tags": [
+            "시스템 보안"
+          ],
+          "roles": [],
+          "semester": "4-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          },
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC09",
+            "text": "악성 앱·보이스피싱 잡아내기",
+            "field": "C",
+            "tag": "시스템 보안"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": "C",
+        "subfield_tags": [
+          "시스템 보안"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-C·시스템 보안",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 5,
+          "Q3": 4,
+          "Q4": 2,
+          "Q5": 4,
+          "Q6": 5,
+          "Q8": 1,
+          "Q9": 3,
+          "Q10": 4,
+          "Q11": 1,
+          "Q12": 5,
+          "Q13": 5,
+          "Q7": [
+            "SC09",
+            "SC01"
+          ],
+          "field_override": "C",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S005",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": 6,
+            "label": "J",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.5
+          },
+          "field": "T",
+          "subfield_tags": [
+            "알고리즘"
+          ],
+          "roles": [
+            "U",
+            "P"
+          ],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC05",
+            "text": "아직 없는 더 빠른 알고리즘 찾기",
+            "field": "T",
+            "tag": "알고리즘"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "알고리즘"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 1,
+          "U": 2,
+          "K": 0
+        },
+        "role_order": [
+          "U",
+          "P"
+        ],
+        "code": "JM-TU",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 5,
+          "Q3": 2,
+          "Q4": 1,
+          "Q5": 4,
+          "Q6": 2,
+          "Q8": 1,
+          "Q9": 4,
+          "Q10": 3,
+          "Q11": 3,
+          "Q12": 1,
+          "Q13": 4,
+          "Q7": [
+            "SC05"
+          ],
+          "field_override": null,
+          "Q14": "U",
+          "Q15": "U",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S006",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -5,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.4166666666666667
+          },
+          "career": {
+            "sum": 3,
+            "label": "J",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.25
+          },
+          "field": "A",
+          "subfield_tags": [
+            "CV"
+          ],
+          "roles": [
+            "K",
+            "P"
+          ],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "CV"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 1,
+          "U": 1,
+          "K": 1
+        },
+        "role_order": [
+          "K",
+          "P"
+        ],
+        "code": "JS-AK",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 2,
+          "Q3": 5,
+          "Q4": 1,
+          "Q5": 5,
+          "Q6": 3,
+          "Q8": 3,
+          "Q9": 2,
+          "Q10": 2,
+          "Q11": 4,
+          "Q12": 1,
+          "Q13": 3,
+          "Q7": [
+            "SC01"
+          ],
+          "field_override": null,
+          "Q14": "K",
+          "Q15": "P",
+          "Q16": "U"
+        }
+      }
+    },
+    {
+      "id": "S007",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -2,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "career": {
+            "sum": 0,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "E",
+          "subfield_tags": [
+            "Networks"
+          ],
+          "roles": [
+            "K",
+            "U"
+          ],
+          "semester": "3-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          },
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC07",
+            "text": "티켓팅 때 수만 명이 몰려도 버티기",
+            "field": "E",
+            "tag": "Networks"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "E",
+        "subfield_tags": [
+          "Networks"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 1,
+          "K": 2
+        },
+        "role_order": [
+          "K",
+          "U"
+        ],
+        "code": "JS-EK",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 3,
+          "Q3": 5,
+          "Q4": 1,
+          "Q5": 4,
+          "Q6": 4,
+          "Q8": 2,
+          "Q9": 2,
+          "Q10": 2,
+          "Q11": 3,
+          "Q12": 2,
+          "Q13": 1,
+          "Q7": [
+            "SC07",
+            "SC01"
+          ],
+          "field_override": "E",
+          "Q14": "U",
+          "Q15": "K",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S008",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-2",
+        "horizon": 3,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 0,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "career": {
+            "sum": 2,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "field": "W",
+          "subfield_tags": [
+            "Visualization"
+          ],
+          "roles": [
+            "P",
+            "K"
+          ],
+          "semester": "3-2",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          },
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC13",
+            "text": "데이터를 한눈에 보는 대시보드 만들기",
+            "field": "W",
+            "tag": "Visualization"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Visualization"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 2,
+          "U": 0,
+          "K": 1
+        },
+        "role_order": [
+          "P",
+          "K"
+        ],
+        "code": "JS-WP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 1,
+          "Q3": 1,
+          "Q4": 4,
+          "Q5": 1,
+          "Q6": 1,
+          "Q8": 4,
+          "Q9": 5,
+          "Q10": 3,
+          "Q11": 4,
+          "Q12": 2,
+          "Q13": 2,
+          "Q7": [
+            "SC13"
+          ],
+          "field_override": null,
+          "Q14": "K",
+          "Q15": "P",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S009",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-2",
+        "horizon": 3,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 4,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "career": {
+            "sum": 1,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "field": "C",
+          "subfield_tags": [
+            "시스템 보안"
+          ],
+          "roles": [
+            "U",
+            "K"
+          ],
+          "semester": "3-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC09",
+            "text": "악성 앱·보이스피싱 잡아내기",
+            "field": "C",
+            "tag": "시스템 보안"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "시스템 보안"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 1,
+          "U": 1,
+          "K": 1
+        },
+        "role_order": [
+          "U",
+          "K"
+        ],
+        "code": "JM-CU",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 5,
+          "Q3": 5,
+          "Q4": 4,
+          "Q5": 3,
+          "Q6": 4,
+          "Q8": 4,
+          "Q9": 4,
+          "Q10": 2,
+          "Q11": 5,
+          "Q12": 4,
+          "Q13": 2,
+          "Q7": [
+            "SC09"
+          ],
+          "field_override": null,
+          "Q14": "U",
+          "Q15": "K",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S010",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -1,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "career": {
+            "sum": 0,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "T",
+          "subfield_tags": [
+            "ML 이론"
+          ],
+          "roles": [],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          },
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC15",
+            "text": "AI가 왜 그렇게 답하는지 원리 밝히기",
+            "field": "T",
+            "tag": "ML 이론"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": "T",
+        "subfield_tags": [
+          "ML 이론"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-T·ML 이론",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 1,
+          "Q3": 2,
+          "Q4": 1,
+          "Q5": 2,
+          "Q6": 3,
+          "Q8": 4,
+          "Q9": 2,
+          "Q10": 4,
+          "Q11": 5,
+          "Q12": 4,
+          "Q13": 5,
+          "Q7": [
+            "SC15",
+            "SC01"
+          ],
+          "field_override": "T",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S011",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 2,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "career": {
+            "sum": 9,
+            "label": "J",
+            "clarity": "뚜렷함",
+            "clarity_level": 3,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.75
+          },
+          "field": "A",
+          "subfield_tags": [
+            "CV"
+          ],
+          "roles": [
+            "P",
+            "U"
+          ],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "CV"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 2,
+          "U": 1,
+          "K": 0
+        },
+        "role_order": [
+          "P",
+          "U"
+        ],
+        "code": "JM-AP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 3,
+          "Q3": 5,
+          "Q4": 5,
+          "Q5": 1,
+          "Q6": 1,
+          "Q8": 1,
+          "Q9": 3,
+          "Q10": 1,
+          "Q11": 4,
+          "Q12": 1,
+          "Q13": 5,
+          "Q7": [
+            "SC01"
+          ],
+          "field_override": null,
+          "Q14": "P",
+          "Q15": "P",
+          "Q16": "U"
+        }
+      }
+    },
+    {
+      "id": "S012",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -3,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "career": {
+            "sum": 0,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "E",
+          "subfield_tags": [
+            "OS"
+          ],
+          "roles": [],
+          "semester": "4-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC12",
+            "text": "컴퓨터가 더 빨리 켜지는 운영체제 만들기",
+            "field": "E",
+            "tag": "OS"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "OS"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-E·OS",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 2,
+          "Q3": 2,
+          "Q4": 2,
+          "Q5": 5,
+          "Q6": 3,
+          "Q8": 5,
+          "Q9": 2,
+          "Q10": 2,
+          "Q11": 5,
+          "Q12": 2,
+          "Q13": 2,
+          "Q7": [
+            "SC12"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S013",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 4,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "career": {
+            "sum": -2,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "field": "W",
+          "subfield_tags": [
+            "Visualization"
+          ],
+          "roles": [],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC13",
+            "text": "데이터를 한눈에 보는 대시보드 만들기",
+            "field": "W",
+            "tag": "Visualization"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "W",
+        "subfield_tags": [
+          "Visualization"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-W·Visualization",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 3,
+          "Q3": 1,
+          "Q4": 5,
+          "Q5": 5,
+          "Q6": 5,
+          "Q8": 5,
+          "Q9": 4,
+          "Q10": 5,
+          "Q11": 1,
+          "Q12": 2,
+          "Q13": 5,
+          "Q7": [
+            "SC13",
+            "SC01"
+          ],
+          "field_override": "W",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S014",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -4,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "career": {
+            "sum": 2,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "field": "C",
+          "subfield_tags": [
+            "시스템 보안"
+          ],
+          "roles": [
+            "U",
+            "P"
+          ],
+          "semester": "4-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC09",
+            "text": "악성 앱·보이스피싱 잡아내기",
+            "field": "C",
+            "tag": "시스템 보안"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "시스템 보안"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 1,
+          "U": 1,
+          "K": 1
+        },
+        "role_order": [
+          "U",
+          "P"
+        ],
+        "code": "JS-CU",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 5,
+          "Q2": 1,
+          "Q3": 3,
+          "Q4": 1,
+          "Q5": 3,
+          "Q6": 5,
+          "Q8": 1,
+          "Q9": 4,
+          "Q10": 5,
+          "Q11": 5,
+          "Q12": 5,
+          "Q13": 4,
+          "Q7": [
+            "SC09"
+          ],
+          "field_override": null,
+          "Q14": "U",
+          "Q15": "P",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S015",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 2,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "career": {
+            "sum": -1,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "field": "T",
+          "subfield_tags": [
+            "양자컴퓨팅"
+          ],
+          "roles": [],
+          "semester": "3-1",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          },
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC10",
+            "text": "양자컴퓨터에서 도는 프로그램 연구하기",
+            "field": "T",
+            "tag": "양자컴퓨팅"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "양자컴퓨팅"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-T·양자컴퓨팅",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 5,
+          "Q2": 4,
+          "Q3": 5,
+          "Q4": 5,
+          "Q5": 2,
+          "Q6": 5,
+          "Q8": 3,
+          "Q9": 2,
+          "Q10": 1,
+          "Q11": 1,
+          "Q12": 5,
+          "Q13": 5,
+          "Q7": [
+            "SC10"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S016",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": -3,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "field": "A",
+          "subfield_tags": [
+            "NLP"
+          ],
+          "roles": [],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC06",
+            "text": "유튜브 영상을 자동으로 요약하기",
+            "field": "A",
+            "tag": "NLP"
+          },
+          {
+            "id": "SC02",
+            "text": "드론·로봇을 코드로 움직이기",
+            "field": "E",
+            "tag": "Embedded"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "A",
+        "subfield_tags": [
+          "NLP"
+        ],
+        "secondary_fields": [
+          "E"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-A·NLP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 2,
+          "Q3": 3,
+          "Q4": 1,
+          "Q5": 1,
+          "Q6": 3,
+          "Q8": 2,
+          "Q9": 1,
+          "Q10": 4,
+          "Q11": 4,
+          "Q12": 3,
+          "Q13": 1,
+          "Q7": [
+            "SC06",
+            "SC02"
+          ],
+          "field_override": "A",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S017",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-2",
+        "horizon": 3,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -4,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "career": {
+            "sum": 0,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "E",
+          "subfield_tags": [
+            "Networks"
+          ],
+          "roles": [],
+          "semester": "3-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC07",
+            "text": "티켓팅 때 수만 명이 몰려도 버티기",
+            "field": "E",
+            "tag": "Networks"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Networks"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-E·Networks",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 2,
+          "Q3": 5,
+          "Q4": 2,
+          "Q5": 1,
+          "Q6": 2,
+          "Q8": 5,
+          "Q9": 3,
+          "Q10": 1,
+          "Q11": 3,
+          "Q12": 2,
+          "Q13": 2,
+          "Q7": [
+            "SC07"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S018",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -2,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "career": {
+            "sum": 0,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "W",
+          "subfield_tags": [
+            "HCI"
+          ],
+          "roles": [],
+          "semester": "3-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          },
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC08",
+            "text": "손맛 있는 게임·인터랙티브 웹 만들기",
+            "field": "W",
+            "tag": "HCI"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "HCI"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-W·HCI",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 3,
+          "Q3": 4,
+          "Q4": 4,
+          "Q5": 2,
+          "Q6": 1,
+          "Q8": 4,
+          "Q9": 4,
+          "Q10": 3,
+          "Q11": 4,
+          "Q12": 2,
+          "Q13": 1,
+          "Q7": [
+            "SC08"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S019",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 4,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "career": {
+            "sum": 1,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "field": "C",
+          "subfield_tags": [
+            "AI 보안"
+          ],
+          "roles": [
+            "P",
+            "U"
+          ],
+          "semester": "4-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC14",
+            "text": "AI를 속이는 사진 막기",
+            "field": "C",
+            "tag": "AI 보안"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": "C",
+        "subfield_tags": [
+          "AI 보안"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 2,
+          "U": 1,
+          "K": 0
+        },
+        "role_order": [
+          "P",
+          "U"
+        ],
+        "code": "JM-CP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 5,
+          "Q3": 3,
+          "Q4": 2,
+          "Q5": 2,
+          "Q6": 4,
+          "Q8": 3,
+          "Q9": 4,
+          "Q10": 3,
+          "Q11": 3,
+          "Q12": 3,
+          "Q13": 3,
+          "Q7": [
+            "SC14",
+            "SC01"
+          ],
+          "field_override": "C",
+          "Q14": "P",
+          "Q15": "P",
+          "Q16": "U"
+        }
+      }
+    },
+    {
+      "id": "S020",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": 1,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "field": "T",
+          "subfield_tags": [
+            "알고리즘"
+          ],
+          "roles": [
+            "U",
+            "K"
+          ],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          },
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC05",
+            "text": "아직 없는 더 빠른 알고리즘 찾기",
+            "field": "T",
+            "tag": "알고리즘"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "알고리즘"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 2,
+          "K": 1
+        },
+        "role_order": [
+          "U",
+          "K"
+        ],
+        "code": "JM-TU",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 5,
+          "Q3": 5,
+          "Q4": 4,
+          "Q5": 5,
+          "Q6": 4,
+          "Q8": 5,
+          "Q9": 3,
+          "Q10": 3,
+          "Q11": 3,
+          "Q12": 1,
+          "Q13": 4,
+          "Q7": [
+            "SC05"
+          ],
+          "field_override": null,
+          "Q14": "U",
+          "Q15": "U",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S021",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 4,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "career": {
+            "sum": -1,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": true,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "field": "A",
+          "subfield_tags": [
+            "Web & IR"
+          ],
+          "roles": [],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC11",
+            "text": "넷플릭스처럼 내 취향 추천하기",
+            "field": "A",
+            "tag": "Web & IR"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Web & IR"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-A·Web & IR",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 4,
+          "Q3": 1,
+          "Q4": 2,
+          "Q5": 2,
+          "Q6": 2,
+          "Q8": 1,
+          "Q9": 1,
+          "Q10": 2,
+          "Q11": 3,
+          "Q12": 4,
+          "Q13": 2,
+          "Q7": [
+            "SC11"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S022",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 3,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.25
+          },
+          "career": {
+            "sum": -5,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.4166666666666667
+          },
+          "field": "E",
+          "subfield_tags": [
+            "Embedded"
+          ],
+          "roles": [],
+          "semester": "2-1",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC02",
+            "text": "드론·로봇을 코드로 움직이기",
+            "field": "E",
+            "tag": "Embedded"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "E",
+        "subfield_tags": [
+          "Embedded"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-E·Embedded",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 5,
+          "Q3": 5,
+          "Q4": 2,
+          "Q5": 2,
+          "Q6": 5,
+          "Q8": 3,
+          "Q9": 1,
+          "Q10": 4,
+          "Q11": 1,
+          "Q12": 2,
+          "Q13": 2,
+          "Q7": [
+            "SC02",
+            "SC01"
+          ],
+          "field_override": "E",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S023",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 0,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "career": {
+            "sum": -4,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "field": "W",
+          "subfield_tags": [
+            "Visualization"
+          ],
+          "roles": [],
+          "semester": "3-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC13",
+            "text": "데이터를 한눈에 보는 대시보드 만들기",
+            "field": "W",
+            "tag": "Visualization"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Visualization"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-W·Visualization",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 1,
+          "Q3": 4,
+          "Q4": 3,
+          "Q5": 1,
+          "Q6": 3,
+          "Q8": 5,
+          "Q9": 3,
+          "Q10": 4,
+          "Q11": 3,
+          "Q12": 5,
+          "Q13": 4,
+          "Q7": [
+            "SC13"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S024",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 2,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "career": {
+            "sum": 5,
+            "label": "J",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.4166666666666667
+          },
+          "field": "C",
+          "subfield_tags": [
+            "시스템 보안"
+          ],
+          "roles": [
+            "U",
+            "K"
+          ],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC09",
+            "text": "악성 앱·보이스피싱 잡아내기",
+            "field": "C",
+            "tag": "시스템 보안"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "시스템 보안"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 2,
+          "K": 1
+        },
+        "role_order": [
+          "U",
+          "K"
+        ],
+        "code": "JM-CU",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 1,
+          "Q3": 3,
+          "Q4": 5,
+          "Q5": 3,
+          "Q6": 5,
+          "Q8": 3,
+          "Q9": 3,
+          "Q10": 1,
+          "Q11": 3,
+          "Q12": 2,
+          "Q13": 5,
+          "Q7": [
+            "SC09"
+          ],
+          "field_override": null,
+          "Q14": "U",
+          "Q15": "U",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S025",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 3,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.25
+          },
+          "career": {
+            "sum": 3,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": true,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.25
+          },
+          "field": "T",
+          "subfield_tags": [
+            "양자컴퓨팅"
+          ],
+          "roles": [
+            "K",
+            "P"
+          ],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC10",
+            "text": "양자컴퓨터에서 도는 프로그램 연구하기",
+            "field": "T",
+            "tag": "양자컴퓨팅"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": "T",
+        "subfield_tags": [
+          "양자컴퓨팅"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 1,
+          "U": 0,
+          "K": 2
+        },
+        "role_order": [
+          "K",
+          "P"
+        ],
+        "code": "JM-TK",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 3,
+          "Q3": 1,
+          "Q4": 4,
+          "Q5": 4,
+          "Q6": 2,
+          "Q8": 5,
+          "Q9": 5,
+          "Q10": 1,
+          "Q11": 5,
+          "Q12": 4,
+          "Q13": 3,
+          "Q7": [
+            "SC10",
+            "SC01"
+          ],
+          "field_override": "T",
+          "Q14": "P",
+          "Q15": "K",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S026",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 4,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "career": {
+            "sum": -1,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "field": "A",
+          "subfield_tags": [
+            "NLP"
+          ],
+          "roles": [],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC06",
+            "text": "유튜브 영상을 자동으로 요약하기",
+            "field": "A",
+            "tag": "NLP"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "NLP"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-A·NLP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 4,
+          "Q3": 1,
+          "Q4": 3,
+          "Q5": 3,
+          "Q6": 5,
+          "Q8": 3,
+          "Q9": 3,
+          "Q10": 5,
+          "Q11": 3,
+          "Q12": 2,
+          "Q13": 3,
+          "Q7": [
+            "SC06"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S027",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -4,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "career": {
+            "sum": 0,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": true,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "E",
+          "subfield_tags": [
+            "Embedded"
+          ],
+          "roles": [
+            "P",
+            "K"
+          ],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC02",
+            "text": "드론·로봇을 코드로 움직이기",
+            "field": "E",
+            "tag": "Embedded"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Embedded"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 2,
+          "U": 0,
+          "K": 1
+        },
+        "role_order": [
+          "P",
+          "K"
+        ],
+        "code": "JS-EP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 4,
+          "Q3": 5,
+          "Q4": 1,
+          "Q5": 2,
+          "Q6": 1,
+          "Q8": 1,
+          "Q9": 1,
+          "Q10": 3,
+          "Q11": 1,
+          "Q12": 1,
+          "Q13": 3,
+          "Q7": [
+            "SC02"
+          ],
+          "field_override": null,
+          "Q14": "K",
+          "Q15": "P",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S028",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": 5,
+            "label": "J",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.4166666666666667
+          },
+          "field": "W",
+          "subfield_tags": [
+            "SE"
+          ],
+          "roles": [
+            "K",
+            "U"
+          ],
+          "semester": "3-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC03",
+            "text": "매일 쓰는 배달·쇼핑 앱 만들기",
+            "field": "W",
+            "tag": "SE"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "W",
+        "subfield_tags": [
+          "SE"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 1,
+          "K": 2
+        },
+        "role_order": [
+          "K",
+          "U"
+        ],
+        "code": "JM-WK",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 5,
+          "Q2": 3,
+          "Q3": 1,
+          "Q4": 2,
+          "Q5": 3,
+          "Q6": 5,
+          "Q8": 2,
+          "Q9": 4,
+          "Q10": 1,
+          "Q11": 3,
+          "Q12": 3,
+          "Q13": 4,
+          "Q7": [
+            "SC03",
+            "SC01"
+          ],
+          "field_override": "W",
+          "Q14": "U",
+          "Q15": "K",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S029",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": -7,
+            "label": "G",
+            "clarity": "뚜렷함",
+            "clarity_level": 3,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.5833333333333334
+          },
+          "field": "C",
+          "subfield_tags": [
+            "시스템 보안"
+          ],
+          "roles": [],
+          "semester": "4-1",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC09",
+            "text": "악성 앱·보이스피싱 잡아내기",
+            "field": "C",
+            "tag": "시스템 보안"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "시스템 보안"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-C·시스템 보안",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 2,
+          "Q3": 1,
+          "Q4": 5,
+          "Q5": 4,
+          "Q6": 3,
+          "Q8": 3,
+          "Q9": 1,
+          "Q10": 5,
+          "Q11": 1,
+          "Q12": 4,
+          "Q13": 3,
+          "Q7": [
+            "SC09"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S030",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -3,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "career": {
+            "sum": -3,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "field": "T",
+          "subfield_tags": [
+            "ML 이론"
+          ],
+          "roles": [],
+          "semester": "3-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC15",
+            "text": "AI가 왜 그렇게 답하는지 원리 밝히기",
+            "field": "T",
+            "tag": "ML 이론"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "ML 이론"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-T·ML 이론",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 2,
+          "Q3": 4,
+          "Q4": 2,
+          "Q5": 4,
+          "Q6": 4,
+          "Q8": 2,
+          "Q9": 5,
+          "Q10": 3,
+          "Q11": 1,
+          "Q12": 5,
+          "Q13": 1,
+          "Q7": [
+            "SC15"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S031",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -3,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "career": {
+            "sum": -2,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "field": "A",
+          "subfield_tags": [
+            "CV"
+          ],
+          "roles": [],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          },
+          {
+            "id": "SC02",
+            "text": "드론·로봇을 코드로 움직이기",
+            "field": "E",
+            "tag": "Embedded"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "A",
+        "subfield_tags": [
+          "CV"
+        ],
+        "secondary_fields": [
+          "E"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-A·CV",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 5,
+          "Q2": 3,
+          "Q3": 5,
+          "Q4": 3,
+          "Q5": 3,
+          "Q6": 4,
+          "Q8": 4,
+          "Q9": 3,
+          "Q10": 1,
+          "Q11": 2,
+          "Q12": 4,
+          "Q13": 2,
+          "Q7": [
+            "SC01",
+            "SC02"
+          ],
+          "field_override": "A",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S032",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 2,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "career": {
+            "sum": 0,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "E",
+          "subfield_tags": [
+            "Embedded"
+          ],
+          "roles": [],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          },
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC02",
+            "text": "드론·로봇을 코드로 움직이기",
+            "field": "E",
+            "tag": "Embedded"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Embedded"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-E·Embedded",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 5,
+          "Q3": 3,
+          "Q4": 1,
+          "Q5": 3,
+          "Q6": 3,
+          "Q8": 5,
+          "Q9": 4,
+          "Q10": 2,
+          "Q11": 1,
+          "Q12": 1,
+          "Q13": 3,
+          "Q7": [
+            "SC02"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S033",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -3,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "career": {
+            "sum": 0,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "W",
+          "subfield_tags": [
+            "HCI"
+          ],
+          "roles": [
+            "K",
+            "P"
+          ],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC08",
+            "text": "손맛 있는 게임·인터랙티브 웹 만들기",
+            "field": "W",
+            "tag": "HCI"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "HCI"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 1,
+          "U": 0,
+          "K": 2
+        },
+        "role_order": [
+          "K",
+          "P"
+        ],
+        "code": "JS-WK",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 5,
+          "Q2": 1,
+          "Q3": 2,
+          "Q4": 4,
+          "Q5": 5,
+          "Q6": 4,
+          "Q8": 2,
+          "Q9": 3,
+          "Q10": 5,
+          "Q11": 5,
+          "Q12": 3,
+          "Q13": 2,
+          "Q7": [
+            "SC08"
+          ],
+          "field_override": null,
+          "Q14": "K",
+          "Q15": "K",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S034",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -5,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": true,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.4166666666666667
+          },
+          "career": {
+            "sum": 2,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "field": "C",
+          "subfield_tags": [
+            "AI 보안"
+          ],
+          "roles": [
+            "P",
+            "U"
+          ],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          },
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC14",
+            "text": "AI를 속이는 사진 막기",
+            "field": "C",
+            "tag": "AI 보안"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": "C",
+        "subfield_tags": [
+          "AI 보안"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 2,
+          "U": 1,
+          "K": 0
+        },
+        "role_order": [
+          "P",
+          "U"
+        ],
+        "code": "JS-CP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 5,
+          "Q2": 5,
+          "Q3": 5,
+          "Q4": 2,
+          "Q5": 3,
+          "Q6": 1,
+          "Q8": 1,
+          "Q9": 2,
+          "Q10": 2,
+          "Q11": 3,
+          "Q12": 3,
+          "Q13": 3,
+          "Q7": [
+            "SC14",
+            "SC01"
+          ],
+          "field_override": "C",
+          "Q14": "P",
+          "Q15": "U",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S035",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-2",
+        "horizon": 3,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -7,
+            "label": "S",
+            "clarity": "뚜렷함",
+            "clarity_level": 3,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.5833333333333334
+          },
+          "career": {
+            "sum": -2,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "field": "T",
+          "subfield_tags": [
+            "알고리즘"
+          ],
+          "roles": [],
+          "semester": "3-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC05",
+            "text": "아직 없는 더 빠른 알고리즘 찾기",
+            "field": "T",
+            "tag": "알고리즘"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "알고리즘"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-T·알고리즘",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 1,
+          "Q3": 5,
+          "Q4": 2,
+          "Q5": 2,
+          "Q6": 1,
+          "Q8": 4,
+          "Q9": 4,
+          "Q10": 4,
+          "Q11": 1,
+          "Q12": 4,
+          "Q13": 5,
+          "Q7": [
+            "SC05"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S036",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -1,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "career": {
+            "sum": 0,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": true,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "A",
+          "subfield_tags": [
+            "Web & IR"
+          ],
+          "roles": [],
+          "semester": "3-1",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          },
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC11",
+            "text": "넷플릭스처럼 내 취향 추천하기",
+            "field": "A",
+            "tag": "Web & IR"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Web & IR"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-A·Web & IR",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 4,
+          "Q3": 5,
+          "Q4": 1,
+          "Q5": 4,
+          "Q6": 5,
+          "Q8": 5,
+          "Q9": 5,
+          "Q10": 5,
+          "Q11": 4,
+          "Q12": 2,
+          "Q13": 3,
+          "Q7": [
+            "SC11"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S037",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 3,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.25
+          },
+          "career": {
+            "sum": 0,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "E",
+          "subfield_tags": [
+            "Networks"
+          ],
+          "roles": [
+            "U",
+            "P"
+          ],
+          "semester": "4-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          }
+        ],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC07",
+            "text": "티켓팅 때 수만 명이 몰려도 버티기",
+            "field": "E",
+            "tag": "Networks"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "E",
+        "subfield_tags": [
+          "Networks"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 1,
+          "U": 1,
+          "K": 1
+        },
+        "role_order": [
+          "U",
+          "P"
+        ],
+        "code": "JM-EU",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 5,
+          "Q3": 5,
+          "Q4": 4,
+          "Q5": 1,
+          "Q6": 3,
+          "Q8": 3,
+          "Q9": 2,
+          "Q10": 4,
+          "Q11": 4,
+          "Q12": 4,
+          "Q13": 5,
+          "Q7": [
+            "SC07",
+            "SC01"
+          ],
+          "field_override": "E",
+          "Q14": "U",
+          "Q15": "P",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S038",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 2,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.16666666666666666
+          },
+          "career": {
+            "sum": -2,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "field": "W",
+          "subfield_tags": [
+            "Visualization"
+          ],
+          "roles": [],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          },
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC13",
+            "text": "데이터를 한눈에 보는 대시보드 만들기",
+            "field": "W",
+            "tag": "Visualization"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Visualization"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-W·Visualization",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 2,
+          "Q2": 3,
+          "Q3": 5,
+          "Q4": 5,
+          "Q5": 4,
+          "Q6": 5,
+          "Q8": 5,
+          "Q9": 1,
+          "Q10": 1,
+          "Q11": 4,
+          "Q12": 4,
+          "Q13": 3,
+          "Q7": [
+            "SC13"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S039",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": 1,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "field": "C",
+          "subfield_tags": [
+            "AI 보안"
+          ],
+          "roles": [
+            "P",
+            "K"
+          ],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          },
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC14",
+            "text": "AI를 속이는 사진 막기",
+            "field": "C",
+            "tag": "AI 보안"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "AI 보안"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 2,
+          "U": 0,
+          "K": 1
+        },
+        "role_order": [
+          "P",
+          "K"
+        ],
+        "code": "JM-CP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 5,
+          "Q2": 3,
+          "Q3": 3,
+          "Q4": 2,
+          "Q5": 1,
+          "Q6": 5,
+          "Q8": 3,
+          "Q9": 4,
+          "Q10": 5,
+          "Q11": 5,
+          "Q12": 3,
+          "Q13": 3,
+          "Q7": [
+            "SC14"
+          ],
+          "field_override": null,
+          "Q14": "P",
+          "Q15": "P",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S040",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -5,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.4166666666666667
+          },
+          "career": {
+            "sum": 3,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": true,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.25
+          },
+          "field": "T",
+          "subfield_tags": [
+            "양자컴퓨팅"
+          ],
+          "roles": [
+            "K",
+            "U"
+          ],
+          "semester": "3-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC10",
+            "text": "양자컴퓨터에서 도는 프로그램 연구하기",
+            "field": "T",
+            "tag": "양자컴퓨팅"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": "T",
+        "subfield_tags": [
+          "양자컴퓨팅"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 1,
+          "K": 2
+        },
+        "role_order": [
+          "K",
+          "U"
+        ],
+        "code": "JS-TK",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 4,
+          "Q3": 5,
+          "Q4": 1,
+          "Q5": 5,
+          "Q6": 1,
+          "Q8": 5,
+          "Q9": 5,
+          "Q10": 2,
+          "Q11": 1,
+          "Q12": 1,
+          "Q13": 5,
+          "Q7": [
+            "SC10",
+            "SC01"
+          ],
+          "field_override": "T",
+          "Q14": "K",
+          "Q15": "U",
+          "Q16": "K"
+        }
+      }
+    },
+    {
+      "id": "S041",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": -4,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "field": "A",
+          "subfield_tags": [
+            "NLP"
+          ],
+          "roles": [],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC06",
+            "text": "유튜브 영상을 자동으로 요약하기",
+            "field": "A",
+            "tag": "NLP"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "NLP"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-A·NLP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 2,
+          "Q3": 2,
+          "Q4": 1,
+          "Q5": 4,
+          "Q6": 5,
+          "Q8": 5,
+          "Q9": 1,
+          "Q10": 5,
+          "Q11": 3,
+          "Q12": 3,
+          "Q13": 5,
+          "Q7": [
+            "SC06"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S042",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 5,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.4166666666666667
+          },
+          "career": {
+            "sum": -4,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "field": "E",
+          "subfield_tags": [
+            "OS"
+          ],
+          "roles": [],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC12",
+            "text": "컴퓨터가 더 빨리 켜지는 운영체제 만들기",
+            "field": "E",
+            "tag": "OS"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "OS"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-E·OS",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 2,
+          "Q3": 2,
+          "Q4": 3,
+          "Q5": 2,
+          "Q6": 5,
+          "Q8": 5,
+          "Q9": 4,
+          "Q10": 3,
+          "Q11": 2,
+          "Q12": 5,
+          "Q13": 3,
+          "Q7": [
+            "SC12"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S043",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-1",
+        "horizon": 4,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 5,
+            "label": "M",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.4166666666666667
+          },
+          "career": {
+            "sum": -7,
+            "label": "G",
+            "clarity": "뚜렷함",
+            "clarity_level": 3,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.5833333333333334
+          },
+          "field": "W",
+          "subfield_tags": [
+            "HCI"
+          ],
+          "roles": [],
+          "semester": "3-1",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC08",
+            "text": "손맛 있는 게임·인터랙티브 웹 만들기",
+            "field": "W",
+            "tag": "HCI"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "W",
+        "subfield_tags": [
+          "HCI"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-W·HCI",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 5,
+          "Q3": 1,
+          "Q4": 3,
+          "Q5": 3,
+          "Q6": 4,
+          "Q8": 3,
+          "Q9": 3,
+          "Q10": 5,
+          "Q11": 2,
+          "Q12": 5,
+          "Q13": 1,
+          "Q7": [
+            "SC08",
+            "SC01"
+          ],
+          "field_override": "W",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S044",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-2",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -3,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": true,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.25
+          },
+          "career": {
+            "sum": 0,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "field": "C",
+          "subfield_tags": [
+            "SW 보안"
+          ],
+          "roles": [],
+          "semester": "2-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          },
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC04",
+            "text": "해킹 대회 문제 풀기",
+            "field": "C",
+            "tag": "SW 보안"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "SW 보안"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-C·SW 보안",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 1,
+          "Q3": 4,
+          "Q4": 1,
+          "Q5": 1,
+          "Q6": 1,
+          "Q8": 4,
+          "Q9": 1,
+          "Q10": 3,
+          "Q11": 2,
+          "Q12": 1,
+          "Q13": 5,
+          "Q7": [
+            "SC04"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S045",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -5,
+            "label": "S",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.4166666666666667
+          },
+          "career": {
+            "sum": 4,
+            "label": "J",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "field": "T",
+          "subfield_tags": [
+            "ML 이론"
+          ],
+          "roles": [
+            "P",
+            "K"
+          ],
+          "semester": "4-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC15",
+            "text": "AI가 왜 그렇게 답하는지 원리 밝히기",
+            "field": "T",
+            "tag": "ML 이론"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "ML 이론"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 1,
+          "U": 1,
+          "K": 1
+        },
+        "role_order": [
+          "P",
+          "K"
+        ],
+        "code": "JS-TP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 4,
+          "Q3": 2,
+          "Q4": 1,
+          "Q5": 5,
+          "Q6": 1,
+          "Q8": 2,
+          "Q9": 4,
+          "Q10": 2,
+          "Q11": 5,
+          "Q12": 4,
+          "Q13": 3,
+          "Q7": [
+            "SC15"
+          ],
+          "field_override": null,
+          "Q14": "P",
+          "Q15": "K",
+          "Q16": "U"
+        }
+      }
+    },
+    {
+      "id": "S046",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "3-2",
+        "horizon": 3,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -1,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "career": {
+            "sum": -4,
+            "label": "G",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.3333333333333333
+          },
+          "field": "A",
+          "subfield_tags": [
+            "CV"
+          ],
+          "roles": [],
+          "semester": "3-2",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GS",
+        "type_info": {
+          "name": "탐구자",
+          "axes": "대학원 · 문제 해결형",
+          "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+          "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+          "activities": "과제형 URP · 학부연구생 · 논문 재현",
+          "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GM",
+            "name": "탐험가",
+            "axes": "대학원 · 문제 정의형",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+            "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+            "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+            "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+          }
+        ],
+        "field": "A",
+        "scenes": [
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          },
+          {
+            "id": "SC02",
+            "text": "드론·로봇을 코드로 움직이기",
+            "field": "E",
+            "tag": "Embedded"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": "A",
+        "subfield_tags": [
+          "CV"
+        ],
+        "secondary_fields": [
+          "E"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GS-A·CV",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 1,
+          "Q2": 3,
+          "Q3": 4,
+          "Q4": 2,
+          "Q5": 5,
+          "Q6": 4,
+          "Q8": 2,
+          "Q9": 1,
+          "Q10": 5,
+          "Q11": 1,
+          "Q12": 3,
+          "Q13": 4,
+          "Q7": [
+            "SC01",
+            "SC02"
+          ],
+          "field_override": "A",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S047",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": -1,
+            "label": "S",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "career": {
+            "sum": 1,
+            "label": "J",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "field": "E",
+          "subfield_tags": [
+            "OS"
+          ],
+          "roles": [
+            "P",
+            "K"
+          ],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JS",
+        "type_info": {
+          "name": "해결사",
+          "axes": "취업 · 문제 해결형",
+          "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+          "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+          "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+          "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          },
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          }
+        ],
+        "field": "E",
+        "scenes": [
+          {
+            "id": "SC12",
+            "text": "컴퓨터가 더 빨리 켜지는 운영체제 만들기",
+            "field": "E",
+            "tag": "OS"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 1,
+          "W": 0,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "OS"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 2,
+          "U": 0,
+          "K": 1
+        },
+        "role_order": [
+          "P",
+          "K"
+        ],
+        "code": "JS-EP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 3,
+          "Q3": 4,
+          "Q4": 4,
+          "Q5": 5,
+          "Q6": 4,
+          "Q8": 3,
+          "Q9": 4,
+          "Q10": 4,
+          "Q11": 2,
+          "Q12": 3,
+          "Q13": 5,
+          "Q7": [
+            "SC12"
+          ],
+          "field_override": null,
+          "Q14": "P",
+          "Q15": "K",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S048",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 0,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "career": {
+            "sum": 4,
+            "label": "J",
+            "clarity": "약간",
+            "clarity_level": 2,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.3333333333333333
+          },
+          "field": "W",
+          "subfield_tags": [
+            "Visualization"
+          ],
+          "roles": [
+            "P"
+          ],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "JM",
+        "type_info": {
+          "name": "메이커",
+          "axes": "취업 · 문제 정의형",
+          "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+          "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+          "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+          "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "JS",
+            "name": "해결사",
+            "axes": "취업 · 문제 해결형",
+            "description": "목표가 정해지면 끝까지 해내는 유형이에요. 무엇을 할지 고르는 것보다 어떻게 하면 더 잘 해낼지 방법을 찾을 때 힘이 나요. 다들 막힌 부분을 풀어냈을 때, 결과물의 완성도가 한 단계 올라갔을 때 가장 뿌듯하고, 졸업 후 바로 현업에서 실력으로 인정받고 싶어 해요.",
+            "strength": "맡은 일을 끝까지 해내는 완성력 · 막힌 원인을 끝까지 찾아내는 집요함",
+            "activities": "산학협력 과제 · 오픈소스 이슈 해결 · 기존 서비스 개선 프로젝트",
+            "caution": "목표가 분명할 때 힘이 나는 만큼, 뭘 해야 할지 흐릿한 상황에서는 답답해지기 쉬워요. 그럴 땐 작은 목표부터 스스로 정해 보면 좋아요."
+          }
+        ],
+        "field": "W",
+        "scenes": [
+          {
+            "id": "SC13",
+            "text": "데이터를 한눈에 보는 대시보드 만들기",
+            "field": "W",
+            "tag": "Visualization"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 1,
+          "C": 0,
+          "T": 0
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "Visualization"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 3,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [
+          "P"
+        ],
+        "code": "JM-WP",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 1,
+          "Q3": 2,
+          "Q4": 2,
+          "Q5": 3,
+          "Q6": 5,
+          "Q8": 5,
+          "Q9": 4,
+          "Q10": 1,
+          "Q11": 4,
+          "Q12": 2,
+          "Q13": 4,
+          "Q7": [
+            "SC13"
+          ],
+          "field_override": null,
+          "Q14": "P",
+          "Q15": "P",
+          "Q16": "P"
+        }
+      }
+    },
+    {
+      "id": "S049",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "2-1",
+        "horizon": 4,
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 1,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0.08333333333333333
+          },
+          "career": {
+            "sum": -2,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.16666666666666666
+          },
+          "field": "C",
+          "subfield_tags": [
+            "AI 보안"
+          ],
+          "roles": [],
+          "semester": "2-1",
+          "double_major": false,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          },
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "C",
+        "scenes": [
+          {
+            "id": "SC14",
+            "text": "AI를 속이는 사진 막기",
+            "field": "C",
+            "tag": "AI 보안"
+          },
+          {
+            "id": "SC01",
+            "text": "자율주행차가 보행자를 알아보게 하기",
+            "field": "A",
+            "tag": "CV"
+          }
+        ],
+        "field_counts": {
+          "A": 1,
+          "E": 0,
+          "W": 0,
+          "C": 1,
+          "T": 0
+        },
+        "field_override": "C",
+        "subfield_tags": [
+          "AI 보안"
+        ],
+        "secondary_fields": [
+          "A"
+        ],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-C·AI 보안",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 4,
+          "Q2": 2,
+          "Q3": 4,
+          "Q4": 5,
+          "Q5": 2,
+          "Q6": 4,
+          "Q8": 5,
+          "Q9": 3,
+          "Q10": 4,
+          "Q11": 3,
+          "Q12": 1,
+          "Q13": 2,
+          "Q7": [
+            "SC14",
+            "SC01"
+          ],
+          "field_override": "C",
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    },
+    {
+      "id": "S050",
+      "synthetic": true,
+      "profile": {
+        "entry_year": 2024,
+        "semester": "4-1",
+        "horizon": 2,
+        "double_major": true,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ],
+        "unresolved_completed": [],
+        "credit_cap": null,
+        "activity_load": "unspecified",
+        "goals": {
+          "industry": "",
+          "grad": ""
+        }
+      },
+      "survey": {
+        "schema_version": 3,
+        "survey_version": "mini-v4-2026-11-28",
+        "student": {
+          "approach": {
+            "sum": 0,
+            "label": "M",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": 0
+          },
+          "career": {
+            "sum": -1,
+            "label": "G",
+            "clarity": "경계",
+            "clarity_level": 1,
+            "consistency_conflict": false,
+            "min": -12,
+            "max": 12,
+            "normalized": -0.08333333333333333
+          },
+          "field": "T",
+          "subfield_tags": [
+            "양자컴퓨팅"
+          ],
+          "roles": [],
+          "semester": "4-1",
+          "double_major": true,
+          "completed_courses": [
+            "LOCAL2026-98e5571c38b4",
+            "LOCAL2026-013d3d9f5eaf",
+            "SWE2015"
+          ]
+        },
+        "type": "GM",
+        "type_info": {
+          "name": "탐험가",
+          "axes": "대학원 · 문제 정의형",
+          "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+          "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+          "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+          "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+        },
+        "neighbor_types": [
+          {
+            "code": "GS",
+            "name": "탐구자",
+            "axes": "대학원 · 문제 해결형",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요.",
+            "strength": "한 주제를 오래 붙잡는 끈기 · 실험과 검증을 꼼꼼히 하는 정확함",
+            "activities": "과제형 URP · 학부연구생 · 논문 재현",
+            "caution": "파고드는 데 몰두하다 보면 한 일을 밖에 보여 주는 걸 미루기 쉬워요. 중간 결과라도 발표나 글로 정리해 공유해 보면 좋아요."
+          },
+          {
+            "code": "JM",
+            "name": "메이커",
+            "axes": "취업 · 문제 정의형",
+            "description": "불편한 걸 보면 \"이거 이렇게 바꾸면 되겠는데?\"가 먼저 떠오르는 유형이에요. 무엇을 할지 정하는 순간부터 신이 나고, 완벽하지 않아도 일단 형태를 만들어 사람들 반응을 보고 싶어 해요. 졸업 후에는 바로 현업에서 실제로 쓰이는 걸 만들고 싶어 해요.",
+            "strength": "생각을 빠르게 눈에 보이는 결과물로 바꾸는 실행력 · 무엇이 필요한지 먼저 알아채는 눈",
+            "activities": "해커톤 · 사이드 프로젝트 · 창업 프로그램",
+            "caution": "새로운 게 떠오르면 하던 걸 두고 넘어가기 쉬워요. 하나는 끝까지 마무리해서 내놓는 경험을 만들어 두면 좋아요."
+          }
+        ],
+        "field": "T",
+        "scenes": [
+          {
+            "id": "SC10",
+            "text": "양자컴퓨터에서 도는 프로그램 연구하기",
+            "field": "T",
+            "tag": "양자컴퓨팅"
+          }
+        ],
+        "field_counts": {
+          "A": 0,
+          "E": 0,
+          "W": 0,
+          "C": 0,
+          "T": 1
+        },
+        "field_override": null,
+        "subfield_tags": [
+          "양자컴퓨팅"
+        ],
+        "secondary_fields": [],
+        "role_scores": {
+          "P": 0,
+          "U": 0,
+          "K": 0
+        },
+        "role_order": [],
+        "code": "GM-T·양자컴퓨팅",
+        "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+        "answers": {
+          "Q1": 3,
+          "Q2": 1,
+          "Q3": 1,
+          "Q4": 3,
+          "Q5": 5,
+          "Q6": 5,
+          "Q8": 4,
+          "Q9": 5,
+          "Q10": 4,
+          "Q11": 2,
+          "Q12": 4,
+          "Q13": 4,
+          "Q7": [
+            "SC10"
+          ],
+          "field_override": null,
+          "Q14": null,
+          "Q15": null,
+          "Q16": null
+        }
+      }
+    }
+  ]
+}

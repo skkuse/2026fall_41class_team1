@@ -1,0 +1,1725 @@
+{
+  "run_id": "live-2026-11-29T05-38-22-029Z-5f666e",
+  "quality_evaluated": false,
+  "interpretation": "겹침은 반복 변동·조건 차이의 기술 통계다. 정확도·적합도·우열 점수가 아니다. 여러 비교는 같은 학생과 응답을 재사용하므로 독립 표본 수가 아니다.",
+  "structural": {
+    "planned_calls": 45,
+    "attempted_calls": 45,
+    "failed_calls": [],
+    "plan_attempted": 40,
+    "plan_completed": 40
+  },
+  "within_on": {
+    "comparisons": 10,
+    "mean_course_jaccard": 0.8947619047619048,
+    "mean_schedule_jaccard": 0.7800793650793652
+  },
+  "within_off": {
+    "comparisons": 10,
+    "mean_course_jaccard": 0.9436868686868687,
+    "mean_schedule_jaccard": 0.7667929292929293
+  },
+  "between_on_off": {
+    "comparisons": 40,
+    "mean_course_jaccard": 0.8269922438672438,
+    "mean_schedule_jaccard": 0.654953033078033
+  },
+  "conditions": {
+    "on": {
+      "mean_course_count": 7.4,
+      "mean_courses_per_semester": 2.3125,
+      "mean_empty_semesters": 0.05
+    },
+    "off": {
+      "mean_course_count": 8.35,
+      "mean_courses_per_semester": 2.6208333333333336,
+      "mean_empty_semesters": 0
+    }
+  },
+  "cases": [
+    {
+      "student_id": "S006",
+      "field": "A",
+      "type": "JS",
+      "status": "completed",
+      "conditions": {
+        "on": {
+          "completed": 4,
+          "mean_course_count": 8.5,
+          "mean_courses_per_semester": 2.125,
+          "mean_empty_semesters": 0
+        },
+        "off": {
+          "completed": 4,
+          "mean_course_count": 8.5,
+          "mean_courses_per_semester": 2.125,
+          "mean_empty_semesters": 0
+        }
+      },
+      "comparisons": [
+        {
+          "persona": "industry",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 1,
+          "schedule_jaccard": 0.6363636363636364,
+          "left_count": 9,
+          "right_count": 9,
+          "left_only": [],
+          "right_only": [],
+          "timing_changes": [
+            {
+              "course_id": "SWE2016",
+              "left": "2-1",
+              "right": "2-2"
+            },
+            {
+              "course_id": "SWE3026",
+              "left": "2-2",
+              "right": "2-1"
+            }
+          ],
+          "on_only": [],
+          "off_only": []
+        },
+        {
+          "persona": "grad",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.7777777777777778,
+          "schedule_jaccard": 0.7777777777777778,
+          "left_count": 8,
+          "right_count": 8,
+          "left_only": [
+            "SWE3003"
+          ],
+          "right_only": [
+            "SWE3004"
+          ],
+          "timing_changes": [],
+          "on_only": [
+            {
+              "course_id": "SWE3003",
+              "course_name": "데이터베이스개론"
+            }
+          ],
+          "off_only": [
+            {
+              "course_id": "SWE3004",
+              "course_name": "운영체제"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S012",
+      "field": "E",
+      "type": "GS",
+      "status": "completed",
+      "conditions": {
+        "on": {
+          "completed": 4,
+          "mean_course_count": 6,
+          "mean_courses_per_semester": 3,
+          "mean_empty_semesters": 0
+        },
+        "off": {
+          "completed": 4,
+          "mean_course_count": 7.25,
+          "mean_courses_per_semester": 3.625,
+          "mean_empty_semesters": 0
+        }
+      },
+      "comparisons": [
+        {
+          "persona": "industry",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.8571428571428571,
+          "schedule_jaccard": 0.8571428571428571,
+          "left_count": 6,
+          "right_count": 7,
+          "left_only": [],
+          "right_only": [
+            "SWE3060"
+          ],
+          "timing_changes": [],
+          "on_only": [],
+          "off_only": [
+            {
+              "course_id": "SWE3060",
+              "course_name": "실시간시스템개론"
+            }
+          ]
+        },
+        {
+          "persona": "grad",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.75,
+          "schedule_jaccard": 0.75,
+          "left_count": 6,
+          "right_count": 8,
+          "left_only": [],
+          "right_only": [
+            "SWE2001",
+            "SWE3034"
+          ],
+          "timing_changes": [],
+          "on_only": [],
+          "off_only": [
+            {
+              "course_id": "SWE2001",
+              "course_name": "시스템프로그램"
+            },
+            {
+              "course_id": "SWE3034",
+              "course_name": "임베디드시스템프로젝트"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S013",
+      "field": "W",
+      "type": "GM",
+      "status": "completed",
+      "conditions": {
+        "on": {
+          "completed": 4,
+          "mean_course_count": 6.5,
+          "mean_courses_per_semester": 1.625,
+          "mean_empty_semesters": 0.25
+        },
+        "off": {
+          "completed": 4,
+          "mean_course_count": 8.5,
+          "mean_courses_per_semester": 2.125,
+          "mean_empty_semesters": 0
+        }
+      },
+      "comparisons": [
+        {
+          "persona": "industry",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.7777777777777778,
+          "schedule_jaccard": 0.6,
+          "left_count": 7,
+          "right_count": 9,
+          "left_only": [],
+          "right_only": [
+            "SWE3047",
+            "SWE3050"
+          ],
+          "timing_changes": [
+            {
+              "course_id": "SWE3003",
+              "left": "3-1",
+              "right": "2-2"
+            }
+          ],
+          "on_only": [],
+          "off_only": [
+            {
+              "course_id": "SWE3047",
+              "course_name": "모바일앱프로그래밍실습"
+            },
+            {
+              "course_id": "SWE3050",
+              "course_name": "기계학습원론"
+            }
+          ]
+        },
+        {
+          "persona": "grad",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.5555555555555556,
+          "schedule_jaccard": 0.5555555555555556,
+          "left_count": 6,
+          "right_count": 8,
+          "left_only": [
+            "SWE3011"
+          ],
+          "right_only": [
+            "SWE2023",
+            "SWE3047",
+            "SWE3050"
+          ],
+          "timing_changes": [],
+          "on_only": [
+            {
+              "course_id": "SWE3011",
+              "course_name": "인공지능개론"
+            }
+          ],
+          "off_only": [
+            {
+              "course_id": "SWE2023",
+              "course_name": "JAVA프로그래밍실습"
+            },
+            {
+              "course_id": "SWE3047",
+              "course_name": "모바일앱프로그래밍실습"
+            },
+            {
+              "course_id": "SWE3050",
+              "course_name": "기계학습원론"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S009",
+      "field": "C",
+      "type": "JM",
+      "status": "completed",
+      "conditions": {
+        "on": {
+          "completed": 4,
+          "mean_course_count": 9.75,
+          "mean_courses_per_semester": 3.2500000000000004,
+          "mean_empty_semesters": 0
+        },
+        "off": {
+          "completed": 4,
+          "mean_course_count": 10.25,
+          "mean_courses_per_semester": 3.416666666666667,
+          "mean_empty_semesters": 0
+        }
+      },
+      "comparisons": [
+        {
+          "persona": "industry",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.9090909090909091,
+          "schedule_jaccard": 0.6153846153846154,
+          "left_count": 10,
+          "right_count": 11,
+          "left_only": [],
+          "right_only": [
+            "SWE3009"
+          ],
+          "timing_changes": [
+            {
+              "course_id": "SWE3022",
+              "left": "3-2",
+              "right": "4-1"
+            },
+            {
+              "course_id": "SWE2001",
+              "left": "4-1",
+              "right": "3-2"
+            }
+          ],
+          "on_only": [],
+          "off_only": [
+            {
+              "course_id": "SWE3009",
+              "course_name": "인터넷서비스와정보보호"
+            }
+          ]
+        },
+        {
+          "persona": "grad",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.9,
+          "schedule_jaccard": 0.7272727272727273,
+          "left_count": 9,
+          "right_count": 10,
+          "left_only": [],
+          "right_only": [
+            "SWE2001"
+          ],
+          "timing_changes": [
+            {
+              "course_id": "SWE3047",
+              "left": "4-2",
+              "right": "4-1"
+            }
+          ],
+          "on_only": [],
+          "off_only": [
+            {
+              "course_id": "SWE2001",
+              "course_name": "시스템프로그램"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "student_id": "S015",
+      "field": "T",
+      "type": "GM",
+      "status": "completed",
+      "conditions": {
+        "on": {
+          "completed": 4,
+          "mean_course_count": 6.25,
+          "mean_courses_per_semester": 1.5625,
+          "mean_empty_semesters": 0
+        },
+        "off": {
+          "completed": 4,
+          "mean_course_count": 7.25,
+          "mean_courses_per_semester": 1.8125,
+          "mean_empty_semesters": 0
+        }
+      },
+      "comparisons": [
+        {
+          "persona": "industry",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.8571428571428571,
+          "schedule_jaccard": 0.8571428571428571,
+          "left_count": 6,
+          "right_count": 7,
+          "left_only": [],
+          "right_only": [
+            "SWE3005"
+          ],
+          "timing_changes": [],
+          "on_only": [],
+          "off_only": [
+            {
+              "course_id": "SWE3005",
+              "course_name": "컴퓨터구조개론"
+            }
+          ]
+        },
+        {
+          "persona": "grad",
+          "on_repeat": 1,
+          "off_repeat": 1,
+          "course_jaccard": 0.75,
+          "schedule_jaccard": 0.75,
+          "left_count": 7,
+          "right_count": 7,
+          "left_only": [
+            "LOCAL2026-3cbcb85602ae"
+          ],
+          "right_only": [
+            "SWE3005"
+          ],
+          "timing_changes": [],
+          "on_only": [
+            {
+              "course_id": "LOCAL2026-3cbcb85602ae",
+              "course_name": "병렬컴퓨팅개론"
+            }
+          ],
+          "off_only": [
+            {
+              "course_id": "SWE3005",
+              "course_name": "컴퓨터구조개론"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "raw_comparisons": {
+    "within": [
+      {
+        "student_id": "S006",
+        "persona": "industry",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 1,
+        "left_count": 9,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S006",
+        "persona": "industry",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6363636363636364,
+        "left_count": 9,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE2016",
+            "left": "2-2",
+            "right": "2-1"
+          },
+          {
+            "course_id": "SWE3004",
+            "left": "3-1",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "grad",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.7777777777777778,
+        "left_count": 8,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3026",
+            "left": "2-2",
+            "right": "3-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "grad",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.7777777777777778,
+        "left_count": 8,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3026",
+            "left": "2-2",
+            "right": "2-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S012",
+        "persona": "industry",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 1,
+        "left_count": 6,
+        "right_count": 6,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "industry",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 1,
+        "left_count": 7,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "grad",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.7142857142857143,
+        "schedule_jaccard": 0.7142857142857143,
+        "left_count": 6,
+        "right_count": 6,
+        "left_only": [
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "right_only": [
+          "SWE3034"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "grad",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.875,
+        "schedule_jaccard": 0.875,
+        "left_count": 8,
+        "right_count": 7,
+        "left_only": [
+          "SWE3034"
+        ],
+        "right_only": [],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S013",
+        "persona": "industry",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.875,
+        "schedule_jaccard": 0.875,
+        "left_count": 7,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE3011"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S013",
+        "persona": "industry",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6363636363636364,
+        "left_count": 9,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3003",
+            "left": "2-2",
+            "right": "3-1"
+          },
+          {
+            "course_id": "SWE3048",
+            "left": "3-2",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S013",
+        "persona": "grad",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.8333333333333334,
+        "schedule_jaccard": 0.375,
+        "left_count": 6,
+        "right_count": 5,
+        "left_only": [
+          "SWE3011"
+        ],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE2016",
+            "left": "2-2",
+            "right": "2-1"
+          },
+          {
+            "course_id": "SWE3003",
+            "left": "3-1",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S013",
+        "persona": "grad",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.7777777777777778,
+        "schedule_jaccard": 0.7777777777777778,
+        "left_count": 8,
+        "right_count": 8,
+        "left_only": [
+          "SWE3050"
+        ],
+        "right_only": [
+          "SWE3011"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S009",
+        "persona": "industry",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 1,
+        "left_count": 10,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S009",
+        "persona": "industry",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.9090909090909091,
+        "schedule_jaccard": 0.9090909090909091,
+        "left_count": 11,
+        "right_count": 10,
+        "left_only": [
+          "SWE3009"
+        ],
+        "right_only": [],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S009",
+        "persona": "grad",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.9,
+        "schedule_jaccard": 0.9,
+        "left_count": 9,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [
+          "SWE2001"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S009",
+        "persona": "grad",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 1,
+        "left_count": 10,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S015",
+        "persona": "industry",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.7142857142857143,
+        "left_count": 6,
+        "right_count": 6,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE2003",
+            "left": "3-1",
+            "right": "3-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "industry",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.875,
+        "schedule_jaccard": 0.5,
+        "left_count": 7,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2003",
+            "left": "3-1",
+            "right": "3-2"
+          },
+          {
+            "course_id": "SWE2026",
+            "left": "3-2",
+            "right": "3-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "grad",
+        "condition": "on",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 0.625,
+        "schedule_jaccard": 0.4444444444444444,
+        "left_count": 7,
+        "right_count": 6,
+        "left_only": [
+          "SWE2026",
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "right_only": [
+          "SWE3005"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2003",
+            "left": "3-2",
+            "right": "4-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "grad",
+        "condition": "off",
+        "repeats": [
+          1,
+          2
+        ],
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.5555555555555556,
+        "left_count": 7,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE2026",
+            "left": "3-2",
+            "right": "4-1"
+          },
+          {
+            "course_id": "SWE3005",
+            "left": "4-1",
+            "right": "3-2"
+          }
+        ]
+      }
+    ],
+    "between": [
+      {
+        "student_id": "S006",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6363636363636364,
+        "left_count": 9,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE2016",
+            "left": "2-1",
+            "right": "2-2"
+          },
+          {
+            "course_id": "SWE3026",
+            "left": "2-2",
+            "right": "2-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6363636363636364,
+        "left_count": 9,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3026",
+            "left": "2-2",
+            "right": "2-1"
+          },
+          {
+            "course_id": "SWE3004",
+            "left": "3-1",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6363636363636364,
+        "left_count": 9,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE2016",
+            "left": "2-1",
+            "right": "2-2"
+          },
+          {
+            "course_id": "SWE3026",
+            "left": "2-2",
+            "right": "2-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6363636363636364,
+        "left_count": 9,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3026",
+            "left": "2-2",
+            "right": "2-1"
+          },
+          {
+            "course_id": "SWE3004",
+            "left": "3-1",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.7777777777777778,
+        "schedule_jaccard": 0.7777777777777778,
+        "left_count": 8,
+        "right_count": 8,
+        "left_only": [
+          "SWE3003"
+        ],
+        "right_only": [
+          "SWE3004"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S006",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.7777777777777778,
+        "schedule_jaccard": 0.6,
+        "left_count": 8,
+        "right_count": 8,
+        "left_only": [
+          "SWE3003"
+        ],
+        "right_only": [
+          "SWE3004"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3026",
+            "left": "2-2",
+            "right": "2-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.7777777777777778,
+        "schedule_jaccard": 0.6,
+        "left_count": 8,
+        "right_count": 8,
+        "left_only": [
+          "SWE3003"
+        ],
+        "right_only": [
+          "SWE3004"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3026",
+            "left": "3-1",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S006",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 0.7777777777777778,
+        "schedule_jaccard": 0.6,
+        "left_count": 8,
+        "right_count": 8,
+        "left_only": [
+          "SWE3003"
+        ],
+        "right_only": [
+          "SWE3004"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3026",
+            "left": "3-1",
+            "right": "2-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S012",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.8571428571428571,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE3060"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.8571428571428571,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE3060"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.8571428571428571,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE3060"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.8571428571428571,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE3060"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.75,
+        "schedule_jaccard": 0.75,
+        "left_count": 6,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE2001",
+          "SWE3034"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.8571428571428571,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE2001"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.75,
+        "schedule_jaccard": 0.75,
+        "left_count": 6,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE2001",
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S012",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 0.625,
+        "schedule_jaccard": 0.625,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [
+          "SWE3034"
+        ],
+        "right_only": [
+          "SWE2001",
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S013",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.7777777777777778,
+        "schedule_jaccard": 0.6,
+        "left_count": 7,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [
+          "SWE3047",
+          "SWE3050"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3003",
+            "left": "3-1",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S013",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.7777777777777778,
+        "schedule_jaccard": 0.6,
+        "left_count": 7,
+        "right_count": 9,
+        "left_only": [],
+        "right_only": [
+          "SWE3047",
+          "SWE3050"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3048",
+            "left": "3-2",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S013",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.7,
+        "schedule_jaccard": 0.5454545454545454,
+        "left_count": 8,
+        "right_count": 9,
+        "left_only": [
+          "SWE3011"
+        ],
+        "right_only": [
+          "SWE3047",
+          "SWE3050"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3003",
+            "left": "3-1",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S013",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 0.7,
+        "schedule_jaccard": 0.5454545454545454,
+        "left_count": 8,
+        "right_count": 9,
+        "left_only": [
+          "SWE3011"
+        ],
+        "right_only": [
+          "SWE3047",
+          "SWE3050"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3048",
+            "left": "3-2",
+            "right": "2-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S013",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.5555555555555556,
+        "schedule_jaccard": 0.5555555555555556,
+        "left_count": 6,
+        "right_count": 8,
+        "left_only": [
+          "SWE3011"
+        ],
+        "right_only": [
+          "SWE2023",
+          "SWE3047",
+          "SWE3050"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S013",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.75,
+        "schedule_jaccard": 0.75,
+        "left_count": 6,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE2023",
+          "SWE3047"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S013",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.625,
+        "schedule_jaccard": 0.3,
+        "left_count": 5,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE2023",
+          "SWE3047",
+          "SWE3050"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2016",
+            "left": "2-1",
+            "right": "2-2"
+          },
+          {
+            "course_id": "SWE3003",
+            "left": "2-2",
+            "right": "3-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S013",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 0.625,
+        "schedule_jaccard": 0.3,
+        "left_count": 5,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE2023",
+          "SWE3047",
+          "SWE3011"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2016",
+            "left": "2-1",
+            "right": "2-2"
+          },
+          {
+            "course_id": "SWE3003",
+            "left": "2-2",
+            "right": "3-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.9090909090909091,
+        "schedule_jaccard": 0.6153846153846154,
+        "left_count": 10,
+        "right_count": 11,
+        "left_only": [],
+        "right_only": [
+          "SWE3009"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3022",
+            "left": "3-2",
+            "right": "4-1"
+          },
+          {
+            "course_id": "SWE2001",
+            "left": "4-1",
+            "right": "3-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6666666666666666,
+        "left_count": 10,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3022",
+            "left": "3-2",
+            "right": "4-1"
+          },
+          {
+            "course_id": "SWE2001",
+            "left": "4-1",
+            "right": "3-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.9090909090909091,
+        "schedule_jaccard": 0.6153846153846154,
+        "left_count": 10,
+        "right_count": 11,
+        "left_only": [],
+        "right_only": [
+          "SWE3009"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3022",
+            "left": "3-2",
+            "right": "4-1"
+          },
+          {
+            "course_id": "SWE2001",
+            "left": "4-1",
+            "right": "3-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.6666666666666666,
+        "left_count": 10,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3022",
+            "left": "3-2",
+            "right": "4-1"
+          },
+          {
+            "course_id": "SWE2001",
+            "left": "4-1",
+            "right": "3-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.9,
+        "schedule_jaccard": 0.7272727272727273,
+        "left_count": 9,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [
+          "SWE2001"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3047",
+            "left": "4-2",
+            "right": "4-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.9,
+        "schedule_jaccard": 0.7272727272727273,
+        "left_count": 9,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [
+          "SWE2001"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3047",
+            "left": "4-2",
+            "right": "4-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.8181818181818182,
+        "left_count": 10,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3047",
+            "left": "4-2",
+            "right": "4-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S009",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 1,
+        "schedule_jaccard": 0.8181818181818182,
+        "left_count": 10,
+        "right_count": 10,
+        "left_only": [],
+        "right_only": [],
+        "timing_changes": [
+          {
+            "course_id": "SWE3047",
+            "left": "4-2",
+            "right": "4-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.8571428571428571,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE3005"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S015",
+        "persona": "industry",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.75,
+        "schedule_jaccard": 0.4,
+        "left_count": 6,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE3005",
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2003",
+            "left": "3-1",
+            "right": "3-2"
+          },
+          {
+            "course_id": "SWE2026",
+            "left": "3-2",
+            "right": "3-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.625,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE3005"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2003",
+            "left": "3-2",
+            "right": "3-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "industry",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 0.75,
+        "schedule_jaccard": 0.5555555555555556,
+        "left_count": 6,
+        "right_count": 8,
+        "left_only": [],
+        "right_only": [
+          "SWE3005",
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2026",
+            "left": "3-2",
+            "right": "3-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 1,
+        "course_jaccard": 0.75,
+        "schedule_jaccard": 0.75,
+        "left_count": 7,
+        "right_count": 7,
+        "left_only": [
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "right_only": [
+          "SWE3005"
+        ],
+        "timing_changes": []
+      },
+      {
+        "student_id": "S015",
+        "persona": "grad",
+        "on_repeat": 1,
+        "off_repeat": 2,
+        "course_jaccard": 0.75,
+        "schedule_jaccard": 0.5555555555555556,
+        "left_count": 7,
+        "right_count": 7,
+        "left_only": [
+          "LOCAL2026-3cbcb85602ae"
+        ],
+        "right_only": [
+          "SWE3005"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2026",
+            "left": "3-2",
+            "right": "4-1"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 1,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.4444444444444444,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE2026"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE3005",
+            "left": "3-2",
+            "right": "4-1"
+          },
+          {
+            "course_id": "SWE2003",
+            "left": "4-1",
+            "right": "3-2"
+          }
+        ]
+      },
+      {
+        "student_id": "S015",
+        "persona": "grad",
+        "on_repeat": 2,
+        "off_repeat": 2,
+        "course_jaccard": 0.8571428571428571,
+        "schedule_jaccard": 0.625,
+        "left_count": 6,
+        "right_count": 7,
+        "left_only": [],
+        "right_only": [
+          "SWE2026"
+        ],
+        "timing_changes": [
+          {
+            "course_id": "SWE2003",
+            "left": "4-1",
+            "right": "3-2"
+          }
+        ]
+      }
+    ]
+  },
+  "validation_seen_ids": [
+    "S006",
+    "S012",
+    "S013",
+    "S009",
+    "S015"
+  ],
+  "remaining_unreviewed_validation": [
+    "S003",
+    "S004",
+    "S005",
+    "S007",
+    "S008",
+    "S010",
+    "S011",
+    "S014",
+    "S016",
+    "S022",
+    "S028",
+    "S029",
+    "S031",
+    "S037",
+    "S040"
+  ]
+}

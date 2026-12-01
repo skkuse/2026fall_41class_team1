@@ -1,0 +1,1270 @@
+{
+  "version": "v3.3-paired-decisions",
+  "note": "기존 합성 50명에서 선택한 입력이다. 같은 사례의 두 관점은 동일 후보·중립 근거를 받는다. 수작업 설명용 결정 예시이며 교수님 정답이나 모델 성능 평가 결과가 아니다.",
+  "select": [
+    {
+      "input": {
+        "student_context": {
+          "student": {
+            "approach": {
+              "sum": 4,
+              "label": "M",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": 0.3333333333333333
+            },
+            "career": {
+              "sum": -4,
+              "label": "G",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.3333333333333333
+            },
+            "field": "E",
+            "subfield_tags": [
+              "Networks"
+            ],
+            "roles": [],
+            "semester": "3-1",
+            "double_major": false,
+            "completed_courses": [
+              "LOCAL2026-98e5571c38b4",
+              "LOCAL2026-013d3d9f5eaf",
+              "SWE2015"
+            ]
+          },
+          "axes": {
+            "approach": {
+              "sum": 4,
+              "label": "M",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": 0.3333333333333333,
+              "name": "문제 접근",
+              "positive": {
+                "code": "M",
+                "name": "문제 정의형",
+                "definition": "무엇을·왜 할지 정하고 새로운 문제를 발견하는 쪽의 선호"
+              },
+              "negative": {
+                "code": "S",
+                "name": "문제 해결형",
+                "definition": "주어진 목표를 어떻게 더 잘 달성할지 해결·개선하는 쪽의 선호"
+              },
+              "interpretation": "자기보고 선호이며 능력·경험을 판정하지 않습니다."
+            },
+            "career": {
+              "sum": -4,
+              "label": "G",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.3333333333333333,
+              "name": "졸업 후 진로",
+              "positive": {
+                "code": "J",
+                "name": "취업 방향",
+                "definition": "현업에서 실제로 쓰이는 결과물과 경력을 쌓는 쪽의 선호"
+              },
+              "negative": {
+                "code": "G",
+                "name": "대학원 방향",
+                "definition": "연구 질문을 실험·분석하고 깊이 탐구하는 쪽의 선호"
+              },
+              "interpretation": "자기보고 선호이며 능력·경험을 판정하지 않습니다."
+            }
+          },
+          "primary_field": {
+            "code": "E",
+            "name": "시스템·임베디드",
+            "description": "기계와 컴퓨터가 더 빠르고 튼튼하게 돌아가게 만들어요.",
+            "activities_M": "메이커톤 · IoT 작품 만들기",
+            "activities_S": "로봇·임베디드 경진대회 · 오픈소스 성능 개선"
+          },
+          "selected_scenes": [
+            {
+              "id": "SC07",
+              "text": "티켓팅 때 수만 명이 몰려도 버티기",
+              "field": "E",
+              "tag": "Networks",
+              "field_name": "시스템·임베디드",
+              "meaning": {
+                "keywords": [
+                  "동시 요청",
+                  "통신 지연",
+                  "분산 처리",
+                  "서버 안정성"
+                ],
+                "industry": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+                "grad": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이"
+              }
+            }
+          ],
+          "type": {
+            "code": "GM",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요."
+          },
+          "roles": [],
+          "completed_courses": [
+            {
+              "course_id": "LOCAL2026-98e5571c38b4",
+              "course_name": "프로그래밍기초와실습(C)",
+              "official_code": null
+            },
+            {
+              "course_id": "LOCAL2026-013d3d9f5eaf",
+              "course_name": "공학컴퓨터프로그래밍(C++)",
+              "official_code": null
+            },
+            {
+              "course_id": "SWE2015",
+              "course_name": "자료구조개론",
+              "official_code": "SWE2015"
+            }
+          ],
+          "goals": {
+            "industry": {
+              "text": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            },
+            "grad": {
+              "text": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            }
+          },
+          "constraints": {
+            "planning_start": "3-1",
+            "horizon": 4,
+            "double_major": false,
+            "credit_cap": null,
+            "activity_load": "unspecified",
+            "difficulty_data": "not_provided"
+          }
+        },
+        "candidate_count": {
+          "minimum": 1,
+          "maximum": 2
+        },
+        "candidates": [
+          {
+            "course_id": "SWE3004",
+            "course_name": "운영체제",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 1
+              }
+            ],
+            "notes": [],
+            "description": "운영체제는 컴퓨터 시스템을 구성하는 가장 핵심적인 부분 중의 하나이며 시스템의 자원들을 관리하고 사용자 인터페이스를 제공하는 역할을 한다. 본 과목에서는 우선 운영체제라는 소프트웨어에 대한 기본적인 개념들을 다루고, 프로세스 관리, 기억장치 관리, 파일 및 입출력 관리, 보안 관리 등 운영체제의 핵심적인 기능들을 공부하며, 마지막으로 분산 시스템 및 병렬처리 시스템 운영체제 등에 관련된 설계 사항들을 공부한다. 또한 현재 대표적인 표준 운영체제로 알려진 Unix, Linux 등의 운영체제들이 어떠한 특성을 가지고 있는지를 공부한다.",
+            "description_source": {
+              "file": "roadmap_2026_with_homepage.csv",
+              "row": 10,
+              "url": "https://cse.skku.edu/cse/dept_curriculum.do?pager.offset=0&lang=All",
+              "course_code": "SWE3004",
+              "homepage_course_code": "SWE3004"
+            }
+          },
+          {
+            "course_id": "SWE3022",
+            "course_name": "컴퓨터네트워크개론",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 2
+              }
+            ],
+            "notes": [],
+            "description": "데이터 통신의 기본 개념을 근간으로 하는 상위계층의 인터페이스 표준 및 프로토콜에대한 내용을 포함하고 있다. 컴퓨터 대 컴퓨터 통신, 다양한 표준 인터페이스와 이들 을 보조하는 프로토콜을 이용한 데이터 통신의 여러 다른 형태의 동작 모드를 주로 다루고, OSI에 대한 OSI 표준 모델에 관한 다양한 응용지향 프로토콜을 통해 공동의 산재된 정보처리 목적을 얻기 위하여 정보를 멀리 떨어진 다른 응용과 정보를 교환하기 위해 응용처리 수단을 제공한다.",
+            "description_source": {
+              "file": "roadmap_2026_with_homepage.csv",
+              "row": 13,
+              "url": "https://cse.skku.edu/cse/dept_curriculum.do?pager.offset=0&lang=All",
+              "course_code": "SWE3022",
+              "homepage_course_code": "SWE3022"
+            }
+          }
+        ]
+      },
+      "output": {
+        "courses": [
+          {
+            "course_id": "SWE3004",
+            "fit_reason": "시스템 관심을 프로세스·메모리·동기화의 기반과 연결합니다.",
+            "priority": "core",
+            "description_evidence": [
+              "운영체제는 컴퓨터 시스템을 구성하는 가장 핵심적인 부분 중의 하나이며 시스템의 자원들을 관리하고 사용자 인터페이스를 제공하는 역할을 한다. 본 과목에서는 우선 운영체제라는 소프트웨어에 대한 기본적인 개념들을 다루고,"
+            ]
+          },
+          {
+            "course_id": "SWE3022",
+            "fit_reason": "시스템 간 요청을 이해하는 통신 원리의 기반으로 연결합니다.",
+            "priority": "core",
+            "description_evidence": [
+              "데이터 통신의 기본 개념을 근간으로 하는 상위계층의 인터페이스 표준 및 프로토콜에대한 내용을 포함하고 있다. 컴퓨터 대 컴퓨터 통신, 다양한 표준 인터페이스와 이들 을 보조하는 프로토콜을 이용한 데이터 통신의 여러 "
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "plan": [
+    {
+      "case_id": "agreement",
+      "student_id": "S002",
+      "input": {
+        "student_context": {
+          "student": {
+            "approach": {
+              "sum": 4,
+              "label": "M",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": 0.3333333333333333
+            },
+            "career": {
+              "sum": -4,
+              "label": "G",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.3333333333333333
+            },
+            "field": "E",
+            "subfield_tags": [
+              "Networks"
+            ],
+            "roles": [],
+            "semester": "3-1",
+            "double_major": false,
+            "completed_courses": [
+              "LOCAL2026-98e5571c38b4",
+              "LOCAL2026-013d3d9f5eaf",
+              "SWE2015"
+            ]
+          },
+          "axes": {
+            "approach": {
+              "sum": 4,
+              "label": "M",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": 0.3333333333333333,
+              "name": "문제 접근",
+              "positive": {
+                "code": "M",
+                "name": "문제 정의형",
+                "definition": "무엇을·왜 할지 정하고 새로운 문제를 발견하는 쪽의 선호"
+              },
+              "negative": {
+                "code": "S",
+                "name": "문제 해결형",
+                "definition": "주어진 목표를 어떻게 더 잘 달성할지 해결·개선하는 쪽의 선호"
+              },
+              "interpretation": "자기보고 선호이며 능력·경험을 판정하지 않습니다."
+            },
+            "career": {
+              "sum": -4,
+              "label": "G",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.3333333333333333,
+              "name": "졸업 후 진로",
+              "positive": {
+                "code": "J",
+                "name": "취업 방향",
+                "definition": "현업에서 실제로 쓰이는 결과물과 경력을 쌓는 쪽의 선호"
+              },
+              "negative": {
+                "code": "G",
+                "name": "대학원 방향",
+                "definition": "연구 질문을 실험·분석하고 깊이 탐구하는 쪽의 선호"
+              },
+              "interpretation": "자기보고 선호이며 능력·경험을 판정하지 않습니다."
+            }
+          },
+          "primary_field": {
+            "code": "E",
+            "name": "시스템·임베디드",
+            "description": "기계와 컴퓨터가 더 빠르고 튼튼하게 돌아가게 만들어요.",
+            "activities_M": "메이커톤 · IoT 작품 만들기",
+            "activities_S": "로봇·임베디드 경진대회 · 오픈소스 성능 개선"
+          },
+          "selected_scenes": [
+            {
+              "id": "SC07",
+              "text": "티켓팅 때 수만 명이 몰려도 버티기",
+              "field": "E",
+              "tag": "Networks",
+              "field_name": "시스템·임베디드",
+              "meaning": {
+                "keywords": [
+                  "동시 요청",
+                  "통신 지연",
+                  "분산 처리",
+                  "서버 안정성"
+                ],
+                "industry": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+                "grad": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이"
+              }
+            }
+          ],
+          "type": {
+            "code": "GM",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요."
+          },
+          "roles": [],
+          "completed_courses": [
+            {
+              "course_id": "LOCAL2026-98e5571c38b4",
+              "course_name": "프로그래밍기초와실습(C)",
+              "official_code": null
+            },
+            {
+              "course_id": "LOCAL2026-013d3d9f5eaf",
+              "course_name": "공학컴퓨터프로그래밍(C++)",
+              "official_code": null
+            },
+            {
+              "course_id": "SWE2015",
+              "course_name": "자료구조개론",
+              "official_code": "SWE2015"
+            }
+          ],
+          "goals": {
+            "industry": {
+              "text": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            },
+            "grad": {
+              "text": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            }
+          },
+          "constraints": {
+            "planning_start": "3-1",
+            "horizon": 4,
+            "double_major": false,
+            "credit_cap": null,
+            "activity_load": "unspecified",
+            "difficulty_data": "not_provided"
+          }
+        },
+        "persona": "industry",
+        "goal": {
+          "text": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+          "source": "derived",
+          "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+        },
+        "planning_semesters": [
+          "3-1",
+          "3-2"
+        ],
+        "pool": {
+          "courses": [
+            {
+              "course_id": "SWE3004",
+              "fit_reason": "시스템 관심을 프로세스·메모리·동기화의 기반과 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "운영체제는 컴퓨터 시스템을 구성하는 가장 핵심적인 부분 중의 하나이며 시스템의 자원들을 관리하고 사용자 인터페이스를 제공하는 역할을 한다. 본 과목에서는 우선 운영체제라는 소프트웨어에 대한 기본적인 개념들을 다루고,"
+              ]
+            },
+            {
+              "course_id": "SWE3022",
+              "fit_reason": "시스템 간 요청을 이해하는 통신 원리의 기반으로 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "데이터 통신의 기본 개념을 근간으로 하는 상위계층의 인터페이스 표준 및 프로토콜에대한 내용을 포함하고 있다. 컴퓨터 대 컴퓨터 통신, 다양한 표준 인터페이스와 이들 을 보조하는 프로토콜을 이용한 데이터 통신의 여러 "
+              ]
+            }
+          ]
+        },
+        "course_metadata": [
+          {
+            "course_id": "SWE3004",
+            "course_name": "운영체제",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 1
+              }
+            ],
+            "notes": []
+          },
+          {
+            "course_id": "SWE3022",
+            "course_name": "컴퓨터네트워크개론",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 2
+              }
+            ],
+            "notes": []
+          }
+        ]
+      },
+      "output": {
+        "goal": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+        "semesters": [
+          {
+            "semester": "3-1",
+            "intent": "두 관점에 필요한 시스템 실행의 공통 기반을 다지는 단계",
+            "course_ids": [
+              "SWE3004"
+            ],
+            "note": ""
+          },
+          {
+            "semester": "3-2",
+            "intent": "요청과 통신의 구현 판단으로 확장하는 단계",
+            "course_ids": [
+              "SWE3022"
+            ],
+            "note": ""
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "agreement",
+      "student_id": "S002",
+      "input": {
+        "student_context": {
+          "student": {
+            "approach": {
+              "sum": 4,
+              "label": "M",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": 0.3333333333333333
+            },
+            "career": {
+              "sum": -4,
+              "label": "G",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.3333333333333333
+            },
+            "field": "E",
+            "subfield_tags": [
+              "Networks"
+            ],
+            "roles": [],
+            "semester": "3-1",
+            "double_major": false,
+            "completed_courses": [
+              "LOCAL2026-98e5571c38b4",
+              "LOCAL2026-013d3d9f5eaf",
+              "SWE2015"
+            ]
+          },
+          "axes": {
+            "approach": {
+              "sum": 4,
+              "label": "M",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": 0.3333333333333333,
+              "name": "문제 접근",
+              "positive": {
+                "code": "M",
+                "name": "문제 정의형",
+                "definition": "무엇을·왜 할지 정하고 새로운 문제를 발견하는 쪽의 선호"
+              },
+              "negative": {
+                "code": "S",
+                "name": "문제 해결형",
+                "definition": "주어진 목표를 어떻게 더 잘 달성할지 해결·개선하는 쪽의 선호"
+              },
+              "interpretation": "자기보고 선호이며 능력·경험을 판정하지 않습니다."
+            },
+            "career": {
+              "sum": -4,
+              "label": "G",
+              "clarity": "약간",
+              "clarity_level": 2,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.3333333333333333,
+              "name": "졸업 후 진로",
+              "positive": {
+                "code": "J",
+                "name": "취업 방향",
+                "definition": "현업에서 실제로 쓰이는 결과물과 경력을 쌓는 쪽의 선호"
+              },
+              "negative": {
+                "code": "G",
+                "name": "대학원 방향",
+                "definition": "연구 질문을 실험·분석하고 깊이 탐구하는 쪽의 선호"
+              },
+              "interpretation": "자기보고 선호이며 능력·경험을 판정하지 않습니다."
+            }
+          },
+          "primary_field": {
+            "code": "E",
+            "name": "시스템·임베디드",
+            "description": "기계와 컴퓨터가 더 빠르고 튼튼하게 돌아가게 만들어요.",
+            "activities_M": "메이커톤 · IoT 작품 만들기",
+            "activities_S": "로봇·임베디드 경진대회 · 오픈소스 성능 개선"
+          },
+          "selected_scenes": [
+            {
+              "id": "SC07",
+              "text": "티켓팅 때 수만 명이 몰려도 버티기",
+              "field": "E",
+              "tag": "Networks",
+              "field_name": "시스템·임베디드",
+              "meaning": {
+                "keywords": [
+                  "동시 요청",
+                  "통신 지연",
+                  "분산 처리",
+                  "서버 안정성"
+                ],
+                "industry": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+                "grad": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이"
+              }
+            }
+          ],
+          "type": {
+            "code": "GM",
+            "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요."
+          },
+          "roles": [],
+          "completed_courses": [
+            {
+              "course_id": "LOCAL2026-98e5571c38b4",
+              "course_name": "프로그래밍기초와실습(C)",
+              "official_code": null
+            },
+            {
+              "course_id": "LOCAL2026-013d3d9f5eaf",
+              "course_name": "공학컴퓨터프로그래밍(C++)",
+              "official_code": null
+            },
+            {
+              "course_id": "SWE2015",
+              "course_name": "자료구조개론",
+              "official_code": "SWE2015"
+            }
+          ],
+          "goals": {
+            "industry": {
+              "text": "동시 요청과 장애 상황을 다루는 서버·네트워크 개발",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            },
+            "grad": {
+              "text": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            }
+          },
+          "constraints": {
+            "planning_start": "3-1",
+            "horizon": 4,
+            "double_major": false,
+            "credit_cap": null,
+            "activity_load": "unspecified",
+            "difficulty_data": "not_provided"
+          }
+        },
+        "persona": "grad",
+        "goal": {
+          "text": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이",
+          "source": "derived",
+          "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+        },
+        "planning_semesters": [
+          "3-1",
+          "3-2"
+        ],
+        "pool": {
+          "courses": [
+            {
+              "course_id": "SWE3004",
+              "fit_reason": "시스템 관심을 프로세스·메모리·동기화의 기반과 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "운영체제는 컴퓨터 시스템을 구성하는 가장 핵심적인 부분 중의 하나이며 시스템의 자원들을 관리하고 사용자 인터페이스를 제공하는 역할을 한다. 본 과목에서는 우선 운영체제라는 소프트웨어에 대한 기본적인 개념들을 다루고,"
+              ]
+            },
+            {
+              "course_id": "SWE3022",
+              "fit_reason": "시스템 간 요청을 이해하는 통신 원리의 기반으로 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "데이터 통신의 기본 개념을 근간으로 하는 상위계층의 인터페이스 표준 및 프로토콜에대한 내용을 포함하고 있다. 컴퓨터 대 컴퓨터 통신, 다양한 표준 인터페이스와 이들 을 보조하는 프로토콜을 이용한 데이터 통신의 여러 "
+              ]
+            }
+          ]
+        },
+        "course_metadata": [
+          {
+            "course_id": "SWE3004",
+            "course_name": "운영체제",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 1
+              }
+            ],
+            "notes": []
+          },
+          {
+            "course_id": "SWE3022",
+            "course_name": "컴퓨터네트워크개론",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 2
+              }
+            ],
+            "notes": []
+          }
+        ]
+      },
+      "output": {
+        "goal": "동시성·통신·장애 가정에 따른 정합성 및 성능의 차이",
+        "semesters": [
+          {
+            "semester": "3-1",
+            "intent": "두 관점에 필요한 시스템 실행의 공통 기반을 다지는 단계",
+            "course_ids": [
+              "SWE3004"
+            ],
+            "note": ""
+          },
+          {
+            "semester": "3-2",
+            "intent": "통신 가정과 시스템 동작의 비교로 확장하는 단계",
+            "course_ids": [
+              "SWE3022"
+            ],
+            "note": ""
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "difference",
+      "student_id": "S036",
+      "input": {
+        "student_context": {
+          "student": {
+            "approach": {
+              "sum": -1,
+              "label": "S",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.08333333333333333
+            },
+            "career": {
+              "sum": 0,
+              "label": "G",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": true,
+              "min": -12,
+              "max": 12,
+              "normalized": 0
+            },
+            "field": "A",
+            "subfield_tags": [
+              "Web & IR"
+            ],
+            "roles": [],
+            "semester": "3-1",
+            "double_major": true,
+            "completed_courses": [
+              "LOCAL2026-98e5571c38b4",
+              "LOCAL2026-013d3d9f5eaf",
+              "SWE2015"
+            ]
+          },
+          "axes": {
+            "approach": {
+              "sum": -1,
+              "label": "S",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.08333333333333333,
+              "name": "문제 접근",
+              "positive": {
+                "code": "M",
+                "name": "문제 정의형",
+                "definition": "무엇을·왜 할지 정하고 새로운 문제를 발견하는 쪽의 선호"
+              },
+              "negative": {
+                "code": "S",
+                "name": "문제 해결형",
+                "definition": "주어진 목표를 어떻게 더 잘 달성할지 해결·개선하는 쪽의 선호"
+              },
+              "interpretation": "경계 선호이므로 양쪽 가능성을 함께 고려합니다."
+            },
+            "career": {
+              "sum": 0,
+              "label": "G",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": true,
+              "min": -12,
+              "max": 12,
+              "normalized": 0,
+              "name": "졸업 후 진로",
+              "positive": {
+                "code": "J",
+                "name": "취업 방향",
+                "definition": "현업에서 실제로 쓰이는 결과물과 경력을 쌓는 쪽의 선호"
+              },
+              "negative": {
+                "code": "G",
+                "name": "대학원 방향",
+                "definition": "연구 질문을 실험·분석하고 깊이 탐구하는 쪽의 선호"
+              },
+              "interpretation": "경계 선호이므로 양쪽 가능성을 함께 고려합니다."
+            }
+          },
+          "primary_field": {
+            "code": "A",
+            "name": "AI·데이터",
+            "description": "보고, 듣고, 추천하는 똑똑한 프로그램을 만들어요.",
+            "activities_M": "AI를 활용한 서비스 아이디어 공모전",
+            "activities_S": "AI 경진대회(데이콘 · 캐글)"
+          },
+          "selected_scenes": [
+            {
+              "id": "SC11",
+              "text": "넷플릭스처럼 내 취향 추천하기",
+              "field": "A",
+              "tag": "Web & IR",
+              "field_name": "AI·데이터",
+              "meaning": {
+                "keywords": [
+                  "추천",
+                  "정보 검색",
+                  "사용자·항목 관계"
+                ],
+                "industry": "추천·검색 기능의 데이터 처리와 결과 평가",
+                "grad": "사용자·항목 표현과 추천·검색 평가 조건의 차이"
+              }
+            }
+          ],
+          "type": {
+            "code": "GS",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요."
+          },
+          "roles": [],
+          "completed_courses": [
+            {
+              "course_id": "LOCAL2026-98e5571c38b4",
+              "course_name": "프로그래밍기초와실습(C)",
+              "official_code": null
+            },
+            {
+              "course_id": "LOCAL2026-013d3d9f5eaf",
+              "course_name": "공학컴퓨터프로그래밍(C++)",
+              "official_code": null
+            },
+            {
+              "course_id": "SWE2015",
+              "course_name": "자료구조개론",
+              "official_code": "SWE2015"
+            }
+          ],
+          "goals": {
+            "industry": {
+              "text": "추천·검색 기능의 데이터 처리와 결과 평가",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            },
+            "grad": {
+              "text": "사용자·항목 표현과 추천·검색 평가 조건의 차이",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            }
+          },
+          "constraints": {
+            "planning_start": "3-1",
+            "horizon": 4,
+            "double_major": true,
+            "credit_cap": null,
+            "activity_load": "unspecified",
+            "difficulty_data": "not_provided"
+          }
+        },
+        "persona": "industry",
+        "goal": {
+          "text": "추천·검색 기능의 데이터 처리와 결과 평가",
+          "source": "derived",
+          "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+        },
+        "planning_semesters": [
+          "3-1",
+          "3-2"
+        ],
+        "pool": {
+          "courses": [
+            {
+              "course_id": "SWE3050",
+              "fit_reason": "AI 관심의 기반인 학습 방법과 모델 이해에 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "본 과목은 기계 학습의 기초 이론 및 개념을 이해 및 관련 모델을 구현 해 보는 것을 목표로 한다. 구체적으로는 교사 학습 기법은 선형 회귀, 로지스틱 회귀, k-최근접 이웃, Naive Bayes, Decision"
+              ]
+            },
+            {
+              "course_id": "SWE3032",
+              "fit_reason": "AI 방법을 문제에 적용하고 결과를 검토하는 경험에 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "본 과목은 프로젝트를 기반으로 여러 가지 인공지능 기법의 기본 지식을 습득하고 이를 활용한 프로그래밍에 대한 학습을 목표로 한다. 학생들은 탐색, 지식표현, 확률기반기법, 인공신경망 등의 기본 이론을 학습하고, 팀 "
+              ]
+            },
+            {
+              "course_id": "SWE3026",
+              "fit_reason": "모델과 데이터의 불확실성을 이해하는 수학적 기반에 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "컴퓨터 시스템의 분석 및 설계에 필요한 기본적인 확률 개념과 랜덤 프로세서의 모델을 소개한다. 확률 분포 함수, 확률 밀도 함수, 확률적 독립, 불규칙 변수, 기대값, 가우시안 및 지수분포 함수, 특성 함수 등의 내"
+              ]
+            }
+          ]
+        },
+        "course_metadata": [
+          {
+            "course_id": "SWE3050",
+            "course_name": "기계학습원론",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 4,
+                "term": 1
+              }
+            ],
+            "notes": []
+          },
+          {
+            "course_id": "SWE3032",
+            "course_name": "인공지능프로젝트",
+            "code_status": "official",
+            "credits": 2,
+            "categories": [
+              "실험실습"
+            ],
+            "field": "A",
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 4,
+                "term": 1
+              }
+            ],
+            "notes": []
+          },
+          {
+            "course_id": "SWE3026",
+            "course_name": "확률과랜덤프로세스",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공심화"
+            ],
+            "field": "A",
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 1
+              }
+            ],
+            "notes": []
+          }
+        ]
+      },
+      "output": {
+        "goal": "추천·검색 기능의 데이터 처리와 결과 평가",
+        "semesters": [
+          {
+            "semester": "3-1",
+            "intent": "두 관점에 필요한 학습 방법의 공통 기반을 다지는 단계",
+            "course_ids": [
+              "SWE3050"
+            ],
+            "note": ""
+          },
+          {
+            "semester": "3-2",
+            "intent": "학습 방법을 문제에 적용하고 결과를 검토하는 단계",
+            "course_ids": [
+              "SWE3032"
+            ],
+            "note": ""
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "difference",
+      "student_id": "S036",
+      "input": {
+        "student_context": {
+          "student": {
+            "approach": {
+              "sum": -1,
+              "label": "S",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.08333333333333333
+            },
+            "career": {
+              "sum": 0,
+              "label": "G",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": true,
+              "min": -12,
+              "max": 12,
+              "normalized": 0
+            },
+            "field": "A",
+            "subfield_tags": [
+              "Web & IR"
+            ],
+            "roles": [],
+            "semester": "3-1",
+            "double_major": true,
+            "completed_courses": [
+              "LOCAL2026-98e5571c38b4",
+              "LOCAL2026-013d3d9f5eaf",
+              "SWE2015"
+            ]
+          },
+          "axes": {
+            "approach": {
+              "sum": -1,
+              "label": "S",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": false,
+              "min": -12,
+              "max": 12,
+              "normalized": -0.08333333333333333,
+              "name": "문제 접근",
+              "positive": {
+                "code": "M",
+                "name": "문제 정의형",
+                "definition": "무엇을·왜 할지 정하고 새로운 문제를 발견하는 쪽의 선호"
+              },
+              "negative": {
+                "code": "S",
+                "name": "문제 해결형",
+                "definition": "주어진 목표를 어떻게 더 잘 달성할지 해결·개선하는 쪽의 선호"
+              },
+              "interpretation": "경계 선호이므로 양쪽 가능성을 함께 고려합니다."
+            },
+            "career": {
+              "sum": 0,
+              "label": "G",
+              "clarity": "경계",
+              "clarity_level": 1,
+              "consistency_conflict": true,
+              "min": -12,
+              "max": 12,
+              "normalized": 0,
+              "name": "졸업 후 진로",
+              "positive": {
+                "code": "J",
+                "name": "취업 방향",
+                "definition": "현업에서 실제로 쓰이는 결과물과 경력을 쌓는 쪽의 선호"
+              },
+              "negative": {
+                "code": "G",
+                "name": "대학원 방향",
+                "definition": "연구 질문을 실험·분석하고 깊이 탐구하는 쪽의 선호"
+              },
+              "interpretation": "경계 선호이므로 양쪽 가능성을 함께 고려합니다."
+            }
+          },
+          "primary_field": {
+            "code": "A",
+            "name": "AI·데이터",
+            "description": "보고, 듣고, 추천하는 똑똑한 프로그램을 만들어요.",
+            "activities_M": "AI를 활용한 서비스 아이디어 공모전",
+            "activities_S": "AI 경진대회(데이콘 · 캐글)"
+          },
+          "selected_scenes": [
+            {
+              "id": "SC11",
+              "text": "넷플릭스처럼 내 취향 추천하기",
+              "field": "A",
+              "tag": "Web & IR",
+              "field_name": "AI·데이터",
+              "meaning": {
+                "keywords": [
+                  "추천",
+                  "정보 검색",
+                  "사용자·항목 관계"
+                ],
+                "industry": "추천·검색 기능의 데이터 처리와 결과 평가",
+                "grad": "사용자·항목 표현과 추천·검색 평가 조건의 차이"
+              }
+            }
+          ],
+          "type": {
+            "code": "GS",
+            "description": "문제 하나를 붙잡으면 풀릴 때까지 놓지 않는 유형이에요. 주어진 문제를 실험과 분석으로 차근차근 풀어 가는 과정이 잘 맞고, 남들이 지나친 디테일에서 원인을 찾아내요. 대학원에서 한 분야를 깊게 파고 싶어 해요."
+          },
+          "roles": [],
+          "completed_courses": [
+            {
+              "course_id": "LOCAL2026-98e5571c38b4",
+              "course_name": "프로그래밍기초와실습(C)",
+              "official_code": null
+            },
+            {
+              "course_id": "LOCAL2026-013d3d9f5eaf",
+              "course_name": "공학컴퓨터프로그래밍(C++)",
+              "official_code": null
+            },
+            {
+              "course_id": "SWE2015",
+              "course_name": "자료구조개론",
+              "official_code": "SWE2015"
+            }
+          ],
+          "goals": {
+            "industry": {
+              "text": "추천·검색 기능의 데이터 처리와 결과 평가",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            },
+            "grad": {
+              "text": "사용자·항목 표현과 추천·검색 평가 조건의 차이",
+              "source": "derived",
+              "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+            }
+          },
+          "constraints": {
+            "planning_start": "3-1",
+            "horizon": 4,
+            "double_major": true,
+            "credit_cap": null,
+            "activity_load": "unspecified",
+            "difficulty_data": "not_provided"
+          }
+        },
+        "persona": "grad",
+        "goal": {
+          "text": "사용자·항목 표현과 추천·검색 평가 조건의 차이",
+          "source": "derived",
+          "note": "선택 관심에서 도출한 제안 목표이며 확정된 진로가 아닙니다."
+        },
+        "planning_semesters": [
+          "3-1",
+          "3-2"
+        ],
+        "pool": {
+          "courses": [
+            {
+              "course_id": "SWE3050",
+              "fit_reason": "AI 관심의 기반인 학습 방법과 모델 이해에 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "본 과목은 기계 학습의 기초 이론 및 개념을 이해 및 관련 모델을 구현 해 보는 것을 목표로 한다. 구체적으로는 교사 학습 기법은 선형 회귀, 로지스틱 회귀, k-최근접 이웃, Naive Bayes, Decision"
+              ]
+            },
+            {
+              "course_id": "SWE3032",
+              "fit_reason": "AI 방법을 문제에 적용하고 결과를 검토하는 경험에 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "본 과목은 프로젝트를 기반으로 여러 가지 인공지능 기법의 기본 지식을 습득하고 이를 활용한 프로그래밍에 대한 학습을 목표로 한다. 학생들은 탐색, 지식표현, 확률기반기법, 인공신경망 등의 기본 이론을 학습하고, 팀 "
+              ]
+            },
+            {
+              "course_id": "SWE3026",
+              "fit_reason": "모델과 데이터의 불확실성을 이해하는 수학적 기반에 연결합니다.",
+              "priority": "core",
+              "description_evidence": [
+                "컴퓨터 시스템의 분석 및 설계에 필요한 기본적인 확률 개념과 랜덤 프로세서의 모델을 소개한다. 확률 분포 함수, 확률 밀도 함수, 확률적 독립, 불규칙 변수, 기대값, 가우시안 및 지수분포 함수, 특성 함수 등의 내"
+              ]
+            }
+          ]
+        },
+        "course_metadata": [
+          {
+            "course_id": "SWE3050",
+            "course_name": "기계학습원론",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공코어"
+            ],
+            "field": null,
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 4,
+                "term": 1
+              }
+            ],
+            "notes": []
+          },
+          {
+            "course_id": "SWE3032",
+            "course_name": "인공지능프로젝트",
+            "code_status": "official",
+            "credits": 2,
+            "categories": [
+              "실험실습"
+            ],
+            "field": "A",
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 4,
+                "term": 1
+              }
+            ],
+            "notes": []
+          },
+          {
+            "course_id": "SWE3026",
+            "course_name": "확률과랜덤프로세스",
+            "code_status": "official",
+            "credits": 3,
+            "categories": [
+              "전공심화"
+            ],
+            "field": "A",
+            "modifiers": [],
+            "roadmap": [
+              {
+                "year": 3,
+                "term": 1
+              }
+            ],
+            "notes": []
+          }
+        ]
+      },
+      "output": {
+        "goal": "사용자·항목 표현과 추천·검색 평가 조건의 차이",
+        "semesters": [
+          {
+            "semester": "3-1",
+            "intent": "두 관점에 필요한 학습 방법의 공통 기반을 다지는 단계",
+            "course_ids": [
+              "SWE3050"
+            ],
+            "note": ""
+          },
+          {
+            "semester": "3-2",
+            "intent": "불확실성의 가정을 이해해 모델을 비교하는 단계",
+            "course_ids": [
+              "SWE3026"
+            ],
+            "note": ""
+          }
+        ]
+      }
+    }
+  ]
+}

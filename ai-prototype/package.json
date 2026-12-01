@@ -1,0 +1,16 @@
+{
+  "name": "sw-mbti-course-advisor-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "test": "node --test scripts/ai-personas.test.mjs scripts/evaluation.test.mjs",
+    "sample": "node examples/run-student.mjs",
+    "benchmark": "node scripts/benchmark-models.mjs",
+    "evaluate": "node scripts/evaluate-personas.mjs",
+    "examples:build": "node scripts/build-examples.mjs"
+  }
+}

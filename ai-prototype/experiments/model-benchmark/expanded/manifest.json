@@ -1,0 +1,734 @@
+{
+  "run_id": "live-2026-11-29T06-30-47-487Z-46e5d5",
+  "live": true,
+  "status": "completed",
+  "started_at": "2026-11-29T06:30:47.580Z",
+  "stage1_few_shot": true,
+  "stage2_few_shot": false,
+  "repeats_per_student_setting": 1,
+  "expanded_budgets": true,
+  "concurrency": {
+    "cases": 1,
+    "personas": 2,
+    "explanations": 2
+  },
+  "timing_definition": "wall-clock until validated output, starting before selectCourses; includes local instrumentation; no cross-case queue",
+  "output_budgets": {
+    "select": 9000,
+    "plan": 6000,
+    "explain": 10000
+  },
+  "frozen_hashes": {
+    "ai/activities.mjs": "eaaa0df098adcbd6244bf952ae4c182fd46d741bbdcc9383968052d6ac152053",
+    "ai/cli.mjs": "3ca924667071bb7542eb78974c06f887ae68d7472265857acb702c86c397290f",
+    "ai/context.mjs": "a4f9d554a99f177b904db463396fbcc388b1fda7adbd5e6662fb1c8a103fddfa",
+    "ai/contracts.mjs": "530a927e3f336aa3eab0e7229a6fd3db1aafdc857e6c3a1170622eb14bfde0e6",
+    "ai/decision-examples.json": "e1e262ea72ff3c5b672a4e5498ffe2035b3f790e72162c0265a4c55a7968cc05",
+    "ai/evaluation.mjs": "b29d75a09213958d053b91a96e7cf82b53f8e36bbf9f3697e04a38c85adba6d9",
+    "ai/gate.mjs": "631b6cd2c3e80e27164b5375779a96c2b4a6caac8f61b9b47ae54d3791f4ecd2",
+    "ai/index.mjs": "4ff989543b0efc6bdf837f538e27502da437b7f3f229ed6faac6316f9a80ce97",
+    "ai/prepare.mjs": "d01442021d7818757af69214ee2616b27bd71a0ff5630f24235d3279ccf90cf4",
+    "ai/prompts/chat.txt": "a471d789f40296244f3701f352eff926d46ebd0df4776431f0cb957a326e53be",
+    "ai/prompts/explain.txt": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+    "ai/prompts/plan-grad.txt": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+    "ai/prompts/plan-industry.txt": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+    "ai/prompts/plan.txt": "a04deb93303f02769986aaa66cce50ef3b0b972b713a6276cd541d25b13ab77a",
+    "ai/prompts/select.txt": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+    "ai/README.md": "7574385f0aadcea42ad383111769c57808810dec04f1b08fe52f7c88bce23a61",
+    "ai/request.mjs": "af22162c646a35c9dfd05ad4dda6daea92cf7eb9410dc9aa7945b9f672622b0a",
+    "data/courses.json": "d8ead6eedd0c643c4eda22ca918f9feaf94de8923709b27772676f048e925471",
+    "data/interest-definitions.json": "0c5b0f1155f84388c4050b55afe0e05b1df396ecd7f487c07f3f889d98be2302",
+    "data/survey.json": "634e70ff235c7fa02de59d3ed4ce21bf3bd7d8782fb9d2a060a224f0b5727c47",
+    "data/synthetic-students-50.json": "a0449b64323db656f7b7b7eeb01c25108338cd052ccadd0236e1bea7e0ca8103"
+  },
+  "planned_calls": 14,
+  "cases": [
+    {
+      "name": "S002.gpt-6.1-sol.high",
+      "student_id": "S002",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "completed",
+      "input_hash": "c9ff07eb4e261ee192e68589ee1f99d0b598f456bb6953d8c87b1960e00b2a35",
+      "calls": [
+        {
+          "name": "S002.gpt-6.1-sol.high.select.select",
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 9000,
+          "few_shot_count": 1,
+          "status": "received",
+          "request_hash": "ad14b1ba010ced2df0fb9fd0d775cae27d1bec2aebe2c68a5bdb1a0b5368b09d",
+          "started_at": "2026-11-29T06:30:47.600Z",
+          "network_ms": 90490,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:32:18.093Z",
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 25850,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 25847
+              },
+              "output_tokens": 5888,
+              "output_tokens_details": {
+                "reasoning_tokens": 3606
+              },
+              "total_tokens": 31738
+            },
+            "elapsed_ms": 90496,
+            "queue_wait_ms": 1,
+            "output_budget": 9000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-sol.high.plan.grad",
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 6000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "a4b7f81f8e9f09c5004b621c06c184b69254c2d3b3f72d5edd99bd620a4c2cfa",
+          "started_at": "2026-11-29T06:32:18.119Z",
+          "network_ms": 21568,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:32:39.693Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5380,
+              "input_tokens_details": {
+                "cache_write_tokens": 5377,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5377
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1309,
+              "output_tokens_details": {
+                "reasoning_tokens": 826
+              },
+              "total_tokens": 6689
+            },
+            "elapsed_ms": 21576,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-sol.high.plan.industry",
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 6000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "86d3529a560e167d34c0e968887b402a0c51d820ef5980f75fd711be303f440d",
+          "started_at": "2026-11-29T06:32:18.120Z",
+          "network_ms": 23783,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:32:41.913Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5375,
+              "input_tokens_details": {
+                "cache_write_tokens": 5372,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5372
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1447,
+              "output_tokens_details": {
+                "reasoning_tokens": 982
+              },
+              "total_tokens": 6822
+            },
+            "elapsed_ms": 23796,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-sol.high.explain.3-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "32919771887258f8895f1394b0ad32b8a7f16b7551332e8befbb8c82fae72c41",
+          "started_at": "2026-11-29T06:32:41.928Z",
+          "network_ms": 59891,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:33:41.830Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5315,
+              "input_tokens_details": {
+                "cache_write_tokens": 5312,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5312
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3865,
+              "output_tokens_details": {
+                "reasoning_tokens": 1552
+              },
+              "total_tokens": 9180
+            },
+            "elapsed_ms": 59907,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-sol.high.explain.3-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "4084d0f604863fabb0112dd851d3bbe71d7f599eb20cd6b934fc8bf97409238b",
+          "started_at": "2026-11-29T06:32:41.930Z",
+          "network_ms": 53049,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:33:35.003Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4996,
+              "input_tokens_details": {
+                "cache_write_tokens": 4993,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4993
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3423,
+              "output_tokens_details": {
+                "reasoning_tokens": 1731
+              },
+              "total_tokens": 8419
+            },
+            "elapsed_ms": 53076,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-sol.high.explain.4-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "fb5b32949ec37edbd275835c8ab431c5e017e703695c3a3fc4055b0f2d0814a1",
+          "started_at": "2026-11-29T06:33:35.009Z",
+          "network_ms": 49511,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:34:24.526Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 4818,
+              "input_tokens_details": {
+                "cache_write_tokens": 4815,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 4815
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3211,
+              "output_tokens_details": {
+                "reasoning_tokens": 1372
+              },
+              "total_tokens": 8029
+            },
+            "elapsed_ms": 49519,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "name": "S002.gpt-6.1-sol.high.explain.4-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-2",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "f7fc89620634b9c48097fe5824b71d336cd501f7cbba4b8c00300904d037f404",
+          "started_at": "2026-11-29T06:33:41.841Z",
+          "network_ms": 48811,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:34:30.666Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5018,
+              "input_tokens_details": {
+                "cache_write_tokens": 5015,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5015
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3103,
+              "output_tokens_details": {
+                "reasoning_tokens": 1526
+              },
+              "total_tokens": 8121
+            },
+            "elapsed_ms": 48828,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        }
+      ],
+      "timing_ms": {
+        "stage1_ready": 90504,
+        "grad_plan_ready": 112103,
+        "industry_plan_ready": 114323,
+        "plans_ready": 114326,
+        "plan_phase": 23806,
+        "detail_3-2_ready": 167417,
+        "first_detail_ready": 167417,
+        "detail_3-1_ready": 174246,
+        "detail_4-1_ready": 216940,
+        "detail_4-2_ready": 223080,
+        "explanation_phase": 108752,
+        "all_ready": 223082,
+        "run_duration": 223082
+      },
+      "errors": [],
+      "started_at": "2026-11-29T06:30:47.596Z",
+      "stage1_count": 15,
+      "pool_hash": "f5873b39520222cfc57dbea1b4a61d06c6cec910c88f0f1d23f5ee0a92e2e8d7",
+      "shared_plan_input_hash": "90e7916857be3540b9a92d4c65c05631bbed45b7c1b909afff46d70063cdebfb",
+      "completed_at": "2026-11-29T06:34:30.670Z",
+      "plan_counts": {
+        "grad": 10,
+        "industry": 10
+      }
+    },
+    {
+      "name": "S001.gpt-6.1-sol.high",
+      "student_id": "S001",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "completed",
+      "input_hash": "cfdff3f64b60988354ab4198fd379d128d58e50845c15c2051114d08f0aab366",
+      "calls": [
+        {
+          "name": "S001.gpt-6.1-sol.high.select.select",
+          "stage": "select",
+          "persona": null,
+          "semester": null,
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 9000,
+          "few_shot_count": 1,
+          "status": "received",
+          "request_hash": "16eaeff5df57b45a7ac8c0fb4fac36d0829f582f4389ee39f51854d0f02e05ce",
+          "started_at": "2026-11-29T06:34:30.727Z",
+          "network_ms": 53628,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:35:24.362Z",
+          "usage": {
+            "stage": "select",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "8ed4317593a8be137252062716e9eaf5ce9cbe41f330edd8739541f54ecf6aec",
+            "few_shot_count": 1,
+            "usage": {
+              "input_tokens": 26251,
+              "input_tokens_details": {
+                "cache_write_tokens": 0,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 0
+                },
+                "cached_tokens": 26248
+              },
+              "output_tokens": 3408,
+              "output_tokens_details": {
+                "reasoning_tokens": 1552
+              },
+              "total_tokens": 29659
+            },
+            "elapsed_ms": 53642,
+            "queue_wait_ms": 0,
+            "output_budget": 9000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-sol.high.plan.industry",
+          "stage": "plan",
+          "persona": "industry",
+          "semester": null,
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 6000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "9ec0d236e772bfa1da49075fcb80e4def3dafc8ae56b5a98d124ce4330728276",
+          "started_at": "2026-11-29T06:35:24.382Z",
+          "network_ms": 23274,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:35:47.664Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "0598e2df9bd8a3440d3550c2203da8ea7008f77eba286bf4768d74fcfb9727b5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5181,
+              "input_tokens_details": {
+                "cache_write_tokens": 5178,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5178
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1454,
+              "output_tokens_details": {
+                "reasoning_tokens": 1033
+              },
+              "total_tokens": 6635
+            },
+            "elapsed_ms": 23285,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-sol.high.plan.grad",
+          "stage": "plan",
+          "persona": "grad",
+          "semester": null,
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 6000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "fcd6cd5e12df14902a0b9ce4845a8fbdfc631e13c10d00729c84d4b1b43b3418",
+          "started_at": "2026-11-29T06:35:24.383Z",
+          "network_ms": 23781,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:35:48.173Z",
+          "usage": {
+            "stage": "plan",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "79075bd795ad4e48276035791425ef9260caf1f4fd0b43341661bb690af4ddc5",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5183,
+              "input_tokens_details": {
+                "cache_write_tokens": 5180,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5180
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 1445,
+              "output_tokens_details": {
+                "reasoning_tokens": 1034
+              },
+              "total_tokens": 6628
+            },
+            "elapsed_ms": 23794,
+            "queue_wait_ms": 0,
+            "output_budget": 6000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-sol.high.explain.2-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "2-2",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "02bcc18475e743e2901769fa8e5ae6f457fd194602d67c3db86c40a923b2e1f2",
+          "started_at": "2026-11-29T06:35:48.186Z",
+          "network_ms": 60298,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:36:48.498Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5630,
+              "input_tokens_details": {
+                "cache_write_tokens": 5627,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5627
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3739,
+              "output_tokens_details": {
+                "reasoning_tokens": 1955
+              },
+              "total_tokens": 9369
+            },
+            "elapsed_ms": 60315,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-sol.high.explain.3-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-1",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "17f73df481e122f32ce6cb1ec12f9b6c9e4fc960e9bbd6d8efb30f852ca73877",
+          "started_at": "2026-11-29T06:35:48.193Z",
+          "network_ms": 45438,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:36:33.641Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5744,
+              "input_tokens_details": {
+                "cache_write_tokens": 5741,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5741
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 2908,
+              "output_tokens_details": {
+                "reasoning_tokens": 1034
+              },
+              "total_tokens": 8652
+            },
+            "elapsed_ms": 45452,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-sol.high.explain.3-2",
+          "stage": "explain",
+          "persona": null,
+          "semester": "3-2",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "3e5176a2f77a2fe28365bab450c839520bc68acb2c9bab97d40fe65ac54e1ef1",
+          "started_at": "2026-11-29T06:36:33.650Z",
+          "network_ms": 47232,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:37:20.889Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 6220,
+              "input_tokens_details": {
+                "cache_write_tokens": 6217,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 6217
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3043,
+              "output_tokens_details": {
+                "reasoning_tokens": 1034
+              },
+              "total_tokens": 9263
+            },
+            "elapsed_ms": 47243,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        },
+        {
+          "name": "S001.gpt-6.1-sol.high.explain.4-1",
+          "stage": "explain",
+          "persona": null,
+          "semester": "4-1",
+          "requested_model": "gpt-6.1-sol",
+          "effort": "high",
+          "output_budget": 10000,
+          "few_shot_count": 0,
+          "status": "received",
+          "request_hash": "25abaa874820b8ded6bc849cc73d52a4a4d0137d3a072567d849205416fb35e2",
+          "started_at": "2026-11-29T06:36:48.504Z",
+          "network_ms": 55272,
+          "returned_model": "gpt-6.1-sol",
+          "http_status": 200,
+          "response_status": "completed",
+          "completed_at": "2026-11-29T06:37:43.781Z",
+          "usage": {
+            "stage": "explain",
+            "model": "gpt-6.1-sol",
+            "prompt_version": "v3.3",
+            "prompt_sha256": "c303aff23b2baddd75d89a522ced068b97849c5a16c9fdce55645b2c6538058c",
+            "few_shot_count": 0,
+            "usage": {
+              "input_tokens": 5789,
+              "input_tokens_details": {
+                "cache_write_tokens": 5786,
+                "cache_write_tokens_details": {
+                  "ttl_12h_tokens": 0,
+                  "ttl_30m_tokens": 5786
+                },
+                "cached_tokens": 0
+              },
+              "output_tokens": 3564,
+              "output_tokens_details": {
+                "reasoning_tokens": 1552
+              },
+              "total_tokens": 9353
+            },
+            "elapsed_ms": 55282,
+            "queue_wait_ms": 0,
+            "output_budget": 10000
+          }
+        }
+      ],
+      "timing_ms": {
+        "stage1_ready": 53654,
+        "industry_plan_ready": 76956,
+        "grad_plan_ready": 77466,
+        "plans_ready": 77468,
+        "plan_phase": 23800,
+        "detail_3-1_ready": 122936,
+        "first_detail_ready": 122936,
+        "detail_2-2_ready": 137792,
+        "detail_3-2_ready": 170184,
+        "detail_4-1_ready": 193081,
+        "explanation_phase": 115613,
+        "all_ready": 193084,
+        "run_duration": 193084
+      },
+      "errors": [],
+      "started_at": "2026-11-29T06:34:30.714Z",
+      "stage1_count": 13,
+      "pool_hash": "96af790fa93d88b702b35bf07188378bab0389f2a99e6380f8b51fcf4926c409",
+      "shared_plan_input_hash": "67d9a21df1eca170e0667a2c2597604b1f1316e1e7273c408ce2ba687f8a1deb",
+      "completed_at": "2026-11-29T06:37:43.789Z",
+      "plan_counts": {
+        "industry": 10,
+        "grad": 10
+      }
+    }
+  ],
+  "completed_at": "2026-11-29T06:37:43.809Z"
+}

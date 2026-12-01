@@ -1,0 +1,138 @@
+{
+  "student_id": "S002",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "student": {
+    "id": "S002",
+    "synthetic": true,
+    "profile": {
+      "entry_year": 2024,
+      "semester": "3-1",
+      "horizon": 4,
+      "double_major": false,
+      "completed_courses": [
+        "LOCAL2026-98e5571c38b4",
+        "LOCAL2026-013d3d9f5eaf",
+        "SWE2015"
+      ],
+      "unresolved_completed": [],
+      "credit_cap": null,
+      "activity_load": "unspecified",
+      "goals": {
+        "industry": "",
+        "grad": ""
+      }
+    },
+    "survey": {
+      "schema_version": 3,
+      "survey_version": "mini-v4-2026-11-28",
+      "student": {
+        "approach": {
+          "sum": 4,
+          "label": "M",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": 0.3333333333333333
+        },
+        "career": {
+          "sum": -4,
+          "label": "G",
+          "clarity": "약간",
+          "clarity_level": 2,
+          "consistency_conflict": false,
+          "min": -12,
+          "max": 12,
+          "normalized": -0.3333333333333333
+        },
+        "field": "E",
+        "subfield_tags": [
+          "Networks"
+        ],
+        "roles": [],
+        "semester": "3-1",
+        "double_major": false,
+        "completed_courses": [
+          "LOCAL2026-98e5571c38b4",
+          "LOCAL2026-013d3d9f5eaf",
+          "SWE2015"
+        ]
+      },
+      "type": "GM",
+      "type_info": {
+        "name": "탐험가",
+        "axes": "대학원 · 문제 정의형",
+        "description": "수업을 듣다가도 \"이건 왜 이렇게 되지?\" 하고 새 질문이 생기는 유형이에요. 정해진 답을 찾는 것보다 아직 아무도 묻지 않은 걸 묻는 게 즐겁고, 관심이 여러 분야에 걸쳐 있어요. 대학원에서 자기 주제로 연구하고 싶어 해요.",
+        "strength": "새로운 문제를 발견하는 호기심 · 서로 다른 분야를 잇는 시야",
+        "activities": "자유 주제 URP · 연구 동아리 · 논문 읽기 모임",
+        "caution": "궁금한 게 계속 생겨서 한 주제에 오래 머물기 어려워지기 쉬워요. 한 학기에 한 주제만 정해 작은 결과물까지 만들어 보면 좋아요."
+      },
+      "neighbor_types": [],
+      "field": "E",
+      "scenes": [
+        {
+          "id": "SC07",
+          "text": "티켓팅 때 수만 명이 몰려도 버티기",
+          "field": "E",
+          "tag": "Networks"
+        }
+      ],
+      "field_counts": {
+        "A": 0,
+        "E": 1,
+        "W": 0,
+        "C": 0,
+        "T": 0
+      },
+      "field_override": null,
+      "subfield_tags": [
+        "Networks"
+      ],
+      "secondary_fields": [],
+      "role_scores": {
+        "P": 0,
+        "U": 0,
+        "K": 0
+      },
+      "role_order": [],
+      "code": "GM-E·Networks",
+      "scoring_note": "선명도 구간과 일관성 조정은 미니검사 v4의 현재 가정값입니다.",
+      "answers": {
+        "Q1": 2,
+        "Q2": 3,
+        "Q3": 5,
+        "Q4": 5,
+        "Q5": 1,
+        "Q6": 4,
+        "Q8": 5,
+        "Q9": 1,
+        "Q10": 5,
+        "Q11": 4,
+        "Q12": 4,
+        "Q13": 5,
+        "Q7": [
+          "SC07"
+        ],
+        "field_override": null,
+        "Q14": null,
+        "Q15": null,
+        "Q16": null
+      }
+    }
+  },
+  "pool": null,
+  "paths": {},
+  "details": {},
+  "timing_ms": {
+    "run_duration": 69232
+  },
+  "status": "failed",
+  "errors": [
+    {
+      "stage": "select",
+      "message": "AI select 출력이 완료되지 않았습니다. 출력 범위를 확인하고 이 단계만 재시도해 주세요."
+    }
+  ]
+}

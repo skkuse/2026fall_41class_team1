@@ -1,0 +1,9 @@
+{
+  "student_id": "S006",
+  "persona": "industry",
+  "repeat": 1,
+  "pool_hash": "44f57f00ba78c4abb3eccffbc076b90c7050e059ae65a7be49e5d752dd86bb62",
+  "common_input_hash": "08961d75de6ee0593e6a9e9ad2a34048913da045c89e99ae5987059bfebda5cd",
+  "on_request_hash": "b623dd1474afb644b7310a6493f0813e74944c3b06f7eae2c71498bb737498c2",
+  "off_request_hash": "b278bae97577d6b3baba708f48c3a1c45a8cda63f3be642c47f5d5a97c91f633"
+}
