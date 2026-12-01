@@ -25,6 +25,7 @@ backend/
 │  ├─ prereqs_2026-2_premapping.csv / _report.txt  # 2026-2 수업계획서 선이수과목 원문 (도구 결과 그대로)
 │  ├─ activities_undergrad.csv/.json     # 비교과: 학생성공센터 비교과 가이드 학부 대상·진행 중·마감 전 프로그램 (AI팀 입력용)
 │  ├─ migrate_courses_field_asxw.sql     # 이미 만든 courses 표의 분야 코드 E→S, C→X (웹 마이그레이션과 같은 내용)
+│  ├─ graduation_summary.csv/.sql        # 졸업요건 요약 (웹 getGraduationRequirement 형식, 원전공 학번 구간별 4줄). 값은 graduation_requirements 에서
 │  ├─ graduation_requirements.csv/.sql   # 학과 졸업평가 요건 (원전공·복수전공, 학번/진입 시기별 11개 규칙) + Supabase 표 만들기·넣기
 │  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
 │  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73, 나머지 3과목은 GLS 수업계획서 목록에서 직접 확인 (76/76)
@@ -118,7 +119,7 @@ backend/
   `cd backend/crawler && python offered_status.py ../db/roadmap_2026_with_homepage.csv --term 2027-1 --syllabus ../db/prereqs_2027-1_premapping.csv --csv ../db/courses_offered_2027-1.csv --sql ../db/courses_offered_2027-1.sql`
   (도구로 읽지 않고 직접 확인한 과목은 `--manual 학수번호 --manual-source "출처"` 로 더한다) → 만들어진 SQL 을 Supabase 에서 실행.
 
-## 졸업요건 데이터 (`db/graduation_requirements.*`)
+## 졸업요건 데이터 (`db/graduation_requirements.*`, `db/graduation_summary.*`)
 
 - 출처: [학과 졸업평가 지침 전문 개정안(25.06.01) PDF](https://cse.skku.edu/_res/cse/etc/cse_com_grad_evaluation_terms_250601.pdf) (학과 홈페이지 졸업요건 페이지의 초록색 버튼으로 받는 파일)와 [학과 홈페이지 졸업요건 페이지](https://cse.skku.edu/cse/dept_require.do). 줄마다 `source`·`source_url`(페이지)·`source_doc_url`(PDF)·`collected_at` 에 적어 두었다.
 - 학과 졸업평가 지침(2025-06-01 시행)의 '졸업평가 대상 및 이수 내용'을 학번(입학년도)·복수전공 진입 시기별로 한 줄씩 옮겼다. 지침에 없는 값은 넣지 않았다.
@@ -127,6 +128,21 @@ backend/
 - **학과 확인이 필요한 2가지**: ① 1만라인프로젝트 규정이 '2024학번 이전'(B 이상)·'2024학번 이후'(이수만)로 적혀 2024학번이 겹친다 → 전공코어 기초필수가 '2024학번부터 적용'인 것에 맞춰 2024학번은 '이후'로 넣었다. ② 지침에 산학협력프로젝트 학수번호가 없어 로드맵의 `SWE2028`(1학점)을 넣었는데, 2024-04 학과 안내 PDF에는 다른 번호(SWE2017·SWE2025 등)가 있다.
 - 총 이수학점·교양·3품 같은 학교 전체 졸업학점 기준은 들어 있지 않다 (공식 출처를 아직 못 구함).
 - 명세서 7장의 15개 표에는 없는 새 표다 → 7장에도 추가해야 한다.
+
+### 요약 표 `graduation_summary` (웹 형식)
+
+웹(`getGraduationRequirement`)이 읽는 형식에 맞춘 요약이다 (12/1 웹 요청). 상세 표 `graduation_requirements` 는 그대로 두고, 그 값을 원전공 학번 구간별 한 줄로 묶었다. 세부 조건(지정 과목, 최소 학점, 면제)은 상세 표에만 있으므로 `rule_ids` 로 이어 본다.
+
+| summary_id | 학번 | foundation_included | internship_required | 근거 (지침 제3조) |
+|---|---|---|---|---|
+| `major_~2016` | ~2016 | false | false | 1호 |
+| `major_2017-2021` | 2017~2021 | false | true | 2호 |
+| `major_2022-2023` | 2022~2023 | false | true | 3호 |
+| `major_2024~` | 2024~ | true | true | 3호·6호 |
+
+- `foundation_included` = 전공코어 기초필수 4과목 이수 요건이 있는지, `internship_required` = 졸업평가 인턴십이 필요한지 (웹 담당과 뜻 확인 필요).
+- **`core_required`·`advanced_required` 는 비어 있다.** 출처가 서로 다르다: 2025학년도 학위과정별 학점이수표(학교 홈페이지 > 대학현황 > 요람, [ibook](https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY) 229~230쪽)는 소프트웨어학과 단일전공 전공코어 21·전공심화 33학점, GLS 학점이수표 화면은 전공코어 33·전공심화 21학점이다 (전공 합계 56·졸업 130학점은 같음). 학점이수표는 2025학년도 것만 있어 다른 학번에 맞는지도 모른다. 학과 확인 후 채운다. 웹과 단위(학점/과목 수)도 맞춰야 한다.
+- 복수전공은 진입 학기 기준이라 학번 구간 형식에 넣지 않았다 (상세 표에 있음).
 
 ## 1. Supabase 에 테이블 만들기 (처음 한 번)
 
@@ -140,6 +156,7 @@ backend/
 6. 새 query 에 `db/course_prerequisites_2026.sql` 내용을 붙여 넣고 **Run** → 마지막 줄 결과가 30 이면 정상 (선수과목 30쌍)
 - 이미 표를 만든 DB 라면 먼저 `db/migrate_courses_field_asxw.sql` 을 한 번 실행해 분야 코드 제약을 A/S/W/X 로 바꾼다 (안 하면 4번 upsert 가 S·X 값에서 실패한다).
 7. 새 query 에 `db/graduation_requirements.sql` 내용을 붙여 넣고 **Run** → `graduation_requirements` 표 생성 + 11행. 확인: `select count(*) from public.graduation_requirements;` → 11
+   이어서 `db/graduation_summary.sql` 을 **Run** → `graduation_summary` 표 생성 + 4행 (마지막 줄 결과 4)
 8. 새 query 에 `db/courses_offered_2026-2.sql` 내용을 붙여 넣고 **Run** → 마지막 줄 결과가 confirmed 36 / not_offered 40 이면 정상 (2026-2 개설여부)
 
 - `courses_2026_upsert.sql` 은 `roadmap_2026_with_homepage.csv` 에서 만든다: `cd backend/crawler && python to_sql.py ../db/roadmap_2026_with_homepage.csv --catalog ../db/homepage_courses_all.json > ../db/courses_2026_upsert.sql`
