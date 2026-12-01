@@ -1,0 +1,116 @@
+{
+  "semesters": [
+    {
+      "semester": "3-1",
+      "industry": [
+        {
+          "activity_id": "ACT_OSS",
+          "priority": "primary",
+          "purpose": "시스템 관련 오픈소스의 이슈를 재현하고 수정을 제안하며 기존 코드와 리뷰를 경험한다. 운영체제 수업을 이수한 시스템프로그램 지식과 연결하고 변경·리뷰 기록을 남긴다.",
+          "evidence_refs": [
+            "field.primary",
+            "axis.approach",
+            "completed.SWE2001",
+            "scene.SC12"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_STUDY",
+          "priority": "primary",
+          "purpose": "운영체제의 자원 관리와 동기화 조건을 함께 질문하고 예외를 설명하며 정리 노트와 발표를 만든다.",
+          "evidence_refs": [
+            "scene.SC12",
+            "completed.SWE2001",
+            "goal.grad"
+          ]
+        }
+      ]
+    },
+    {
+      "semester": "3-2",
+      "industry": [
+        {
+          "activity_id": "ACT_SERVICE_CONTEST",
+          "priority": "primary",
+          "purpose": "웹 서비스 공모전에서 팀과 역할을 나눠 서비스를 구현하고 사용자 반응을 받는다. 웹프로그래밍실습과 연결해 서비스 결과물과 피드백을 남긴다.",
+          "evidence_refs": [
+            "scene.SC03",
+            "field.secondary.W",
+            "role.K",
+            "role.P"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_PAPER",
+          "priority": "primary",
+          "purpose": "통신 또는 스케줄링 관련 논문의 가정과 평가 조건을 모임에서 검토하고 일부 결과를 재현한다. 컴퓨터네트워크개론과 연결해 재현 결과 표와 요약을 남긴다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "scene.SC12",
+            "goal.grad"
+          ]
+        }
+      ]
+    },
+    {
+      "semester": "4-1",
+      "industry": [
+        {
+          "activity_id": "ACT_LOAD_DEPLOY",
+          "priority": "primary",
+          "purpose": "작은 서버에 부하를 걸고 배포를 자동화하며 병목과 실패를 관찰한다. 분산컴퓨팅원론과 연결해 측정 표와 배포 스크립트를 남긴다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "role.K",
+            "goal.industry",
+            "axis.approach"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_PROJECT",
+          "priority": "primary",
+          "purpose": "논문 재현 경험을 바탕으로 분산 환경의 장애 조건과 동작을 비교하는 개인 프로젝트를 진행한다. 완성 기준을 정해 공개 저장소와 회고를 남긴다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "field.primary"
+          ]
+        }
+      ]
+    },
+    {
+      "semester": "4-2",
+      "industry": [
+        {
+          "activity_id": "ACT_PORTFOLIO",
+          "priority": "primary",
+          "purpose": "오픈소스 기여, 서비스 결과물, 부하 측정 기록을 묶어 문제 해결 과정과 협업 경험을 설명하는 포트폴리오를 만든다. 캡스톤 결과도 지원 자료에 연결한다.",
+          "evidence_refs": [
+            "goal.industry",
+            "role.K",
+            "axis.career",
+            "type.JS"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_URP",
+          "priority": "primary",
+          "purpose": "앞선 재현과 프로젝트에서 생긴 질문을 바탕으로 관련 연구실과 학부연구 참여를 탐색한다. 멀티코어컴퓨팅의 동기화 관심을 연결해 연구 질문서나 연구 노트를 준비한다.",
+          "evidence_refs": [
+            "goal.grad",
+            "scene.SC12",
+            "axis.career"
+          ]
+        }
+      ]
+    }
+  ]
+}

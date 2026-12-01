@@ -1,0 +1,18 @@
+{
+ "input_summary": {
+  "term": "3-1",
+  "candidates": 53
+ },
+ "out": {
+  "industry": {
+   "announcement_id": "41e9105674bf81f4a580e4e09123cb77",
+   "matched_activity_id": "NONE",
+   "reason": "서울 야간경제 활성화 해커톤은 팀과 AI 아이디어를 구체화해 결과물로 구현하는 활동으로, 서비스 기획에 관심 있는 학생의 협업·구현 경험에 도움이 됩니다. 오픈소스 기여 활동과는 직접 일치하지 않습니다."
+  },
+  "grad": {
+   "announcement_id": "NONE",
+   "matched_activity_id": "NONE",
+   "reason": "시스템·네트워크 분야의 전공 스터디나 연구 탐색과 직접 연결되는 신청 가능한 비교과 공고를 확인하기 어렵습니다."
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+  "semesters": [
+    {
+      "semester": "3-1",
+      "industry": [
+        {
+          "activity_id": "ACT_OSS",
+          "priority": "primary",
+          "purpose": "시스템 관련 오픈소스의 이슈를 재현하고 수정을 제출해 기존 코드와 리뷰를 경험한다. 운영체제 학습과 연결해 변경 내용과 리뷰 기록을 남긴다.",
+          "evidence_refs": [
+            "axis.approach",
+            "field.primary",
+            "completed.SWE2001",
+            "scene.SC12"
+          ]
+        },
+        {
+          "activity_id": "ACT_CLUB",
+          "priority": "optional",
+          "purpose": "시스템이나 서버 개발 학술 동아리에서 관심사를 나누고 함께 공부할 사람을 만나며 정기 활동 기록을 쌓는다.",
+          "evidence_refs": [
+            "field.primary",
+            "role.K",
+            "profile.semester"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_PAPER",
+          "priority": "primary",
+          "purpose": "운영체제의 동기화나 자원 관리에 관한 논문을 모임에서 읽고 평가 조건 일부를 재현한다. 가정과 결과를 비교한 표와 요약을 남긴다.",
+          "evidence_refs": [
+            "scene.SC12",
+            "completed.SWE2001",
+            "goal.grad"
+          ]
+        },
+        {
+          "activity_id": "ACT_CLUB",
+          "priority": "optional",
+          "purpose": "시스템 분야 학술 동아리에서 다른 학생의 탐구 주제와 질문을 접하고 활동 기록을 남긴다.",
+          "evidence_refs": [
+            "field.primary",
+            "profile.semester"
+          ]
+        }
+      ]
+    },
+    {
+      "semester": "3-2",
+      "industry": [
+        {
+          "activity_id": "ACT_SERVICE_CONTEST",
+          "priority": "primary",
+          "purpose": "팀으로 웹 서비스 공모전에 참여해 역할을 나누고 서비스를 구현하며 사용자 반응을 받아 본다. 웹프로그래밍실습의 맥락을 실제 서비스 결과물로 확장한다.",
+          "evidence_refs": [
+            "scene.SC03",
+            "field.secondary.W",
+            "role.K",
+            "role.P"
+          ]
+        },
+        {
+          "activity_id": "ACT_USER_RESEARCH",
+          "priority": "optional",
+          "purpose": "서비스 사용자 인터뷰로 불편을 듣고 개선 기획안을 작성해 서버 개발 외에 기획 관점도 경험한다.",
+          "evidence_refs": [
+            "role.P",
+            "scene.SC03",
+            "field.secondary.W"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_PROJECT",
+          "priority": "primary",
+          "purpose": "관심 있는 통신 동작을 스스로 정한 범위에서 구현하고 조건별 차이를 기록한다. 컴퓨터네트워크개론과 연결해 공개 저장소와 회고를 남긴다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "completed.SWE2001"
+          ]
+        },
+        {
+          "activity_id": "ACT_SEMINAR",
+          "priority": "optional",
+          "purpose": "시스템·네트워크 연구 세미나를 참관해 어떤 가정에서 문제를 다루는지 살펴보고 후속 질문을 정리한다.",
+          "evidence_refs": [
+            "field.primary",
+            "scene.SC07",
+            "goal.grad"
+          ]
+        }
+      ]
+    },
+    {
+      "semester": "4-1",
+      "industry": [
+        {
+          "activity_id": "ACT_LOAD_DEPLOY",
+          "priority": "primary",
+          "purpose": "작은 서버에 부하를 걸고 배포를 자동화하며 동시 요청에서 나타나는 병목과 실패를 관찰한다. 분산컴퓨팅원론과 연결해 측정 표와 배포 스크립트를 남긴다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "role.K",
+            "axis.approach",
+            "goal.industry"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_URP",
+          "priority": "primary",
+          "purpose": "분산 환경의 통신·장애와 일관성을 다루는 연구실을 탐색하고 참여 조건과 질문을 준비한다. 참여하게 되면 연구 과정을 노트로 남긴다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "goal.grad",
+            "field.primary"
+          ]
+        }
+      ]
+    },
+    {
+      "semester": "4-2",
+      "industry": [
+        {
+          "activity_id": "ACT_INTERN",
+          "priority": "primary",
+          "purpose": "백엔드·시스템 SW 직무의 요구 역량과 지원 조건을 살펴보고 직무 분석 노트와 인턴십·현장실습 지원서 초안을 준비한다.",
+          "evidence_refs": [
+            "goal.industry",
+            "role.K",
+            "axis.career",
+            "type.JS"
+          ]
+        },
+        {
+          "activity_id": "ACT_PORTFOLIO",
+          "priority": "optional",
+          "purpose": "앞서 진행한 오픈소스 기여와 부하 테스트의 과정·결과를 정리해 지원서와 면담에서 설명할 포트폴리오를 만든다.",
+          "evidence_refs": [
+            "goal.industry",
+            "role.K",
+            "axis.career"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_LOAD_DEPLOY",
+          "priority": "primary",
+          "purpose": "작은 서버에 조건별 부하를 걸고 배포를 자동화하며 성능과 실패를 관찰한다. 멀티코어컴퓨팅에서 배운 병렬 실행을 떠올리며 측정 조건과 결과 표, 배포 스크립트를 남긴다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "scene.SC12",
+            "goal.grad",
+            "axis.approach"
+          ]
+        }
+      ]
+    }
+  ]
+}

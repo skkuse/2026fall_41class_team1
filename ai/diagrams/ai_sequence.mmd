@@ -1,0 +1,34 @@
+sequenceDiagram
+    actor S as 학생
+    participant FE as 프론트엔드
+    participant BE as 백엔드(API 서버)
+    participant DB as Supabase DB
+    participant GPT as GPT API
+
+    S->>FE: 교과 추천 요청
+    FE->>BE: POST /api/recommendations/courses
+    BE->>DB: 설문 결과·이수 과목 조회
+    BE->>DB: 후보 과목 조회(개설·선수조건·이수 제외)
+    BE->>DB: recommendation_runs 생성 (generating)
+    BE-->>FE: run_id
+
+    rect rgb(240,240,240)
+    Note over BE,GPT: 1단계: 후보 선별 (n개)
+    BE->>GPT: 학생 축 정보 + 후보 + few-shot 예시
+    GPT-->>BE: 선별 과목(JSON)
+    BE->>BE: 코드 검증(후보 포함·이수 제외·중복·선수조건)
+    BE->>DB: 1단계 결과 저장
+    Note over BE,GPT: 2단계: 학기별 구성 (공통 1 + 페르소나별 1)
+    BE->>GPT: 1단계 결과 + 학생 유형 + 강의계획서 유무
+    GPT-->>BE: 학기별 추천·이유(JSON)
+    BE->>BE: 코드 검증(학기 배치·선수 관계·개수)
+    end
+
+    alt 검증 통과
+        BE->>DB: recommendation_items 저장, ready
+    else 위반·시간 초과·API 거절
+        BE->>DB: failed + 원인 기록
+    end
+    FE->>BE: GET /api/recommendations/runs/{run_id}
+    BE-->>FE: status, 학기별 추천(선수 관계 포함)
+    FE-->>S: 로드맵에 학기별 과목 표시

@@ -1,0 +1,46 @@
+classDiagram
+    class RecommendationService {
+        +requestCourses(user_id, response_id) run_id
+        +getRun(run_id) RunResult
+    }
+    class CandidateBuilder {
+        +build(student, courses) Candidate[]
+        -excludeCompleted()
+        -checkPrerequisites()
+        -checkOffered(term)
+    }
+    class PromptBuilder {
+        +stage1(student, candidates, examples) Prompt
+        +stage2(selected, student, syllabusFlags) Prompt
+        -loadFewShotExamples()
+    }
+    class GptClient {
+        +call(prompt, jsonSchema) JsonResult
+        -retry()
+        -timeout
+    }
+    class OutputValidator {
+        +validate(result, student, candidates) Violation[]
+        -inCandidates()
+        -noDuplicates()
+        -prerequisiteOrder()
+        -termParity()
+        -maxPerTerm()
+    }
+    class RunRepository {
+        +createRun() run_id
+        +saveStage(run_id, stage, json)
+        +saveItems(run_id, items)
+        +markFailed(run_id, cause)
+    }
+    class SeniorLetterService {
+        +write(run_id, persona) Letter
+    }
+
+    RecommendationService --> CandidateBuilder
+    RecommendationService --> PromptBuilder
+    RecommendationService --> GptClient
+    RecommendationService --> OutputValidator
+    RecommendationService --> RunRepository
+    SeniorLetterService --> RunRepository : 검증된 추천 결과만 사용
+    SeniorLetterService --> GptClient

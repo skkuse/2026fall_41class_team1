@@ -1,0 +1,413 @@
+{
+  "3-1": {
+    "summary": "3-1은 이수한 프로그래밍과 시스템 기초를 운영체제·데이터베이스로 연결하고, 다음 학기의 통신과 서비스 학습을 준비하는 학기입니다. 두 관점 모두 공통 기반을 다지되, 현직자 관점은 시스템 구현을, 연구자 관점은 성능 분석의 기초를 더합니다.",
+    "difference_summary": "운영체제와 데이터베이스개론은 두 관점에 공통입니다. 현직자 관점에서는 동시 요청을 처리하는 서버의 자원과 데이터를 관리하는 데 초점을 두고 시스템프로그래밍실습을 함께 배치했습니다. 연구자 관점에서는 자원 관리와 트랜잭션의 가정에 따라 성능과 정합성이 어떻게 달라지는지 살펴보기 위해 확률과랜덤프로세스를 더했습니다. 연구 방향은 선택한 관심에서 도출한 탐색 목표입니다.",
+    "course_reasons": [
+      {
+        "course_id": "SWE3004",
+        "persona": "industry",
+        "why_course": "프로세스, 스케줄링, 메모리와 동기화 등 운영체제가 자원을 관리하는 개념을 익힙니다.",
+        "why_you": "운영체제에 관심을 둔 선택과 서버를 안정적으로 개발하겠다는 목표를, 이수한 시스템프로그램·컴퓨터구조 지식에 연결합니다.",
+        "why_now": "기존 시스템 기초를 실행 흐름과 자원 관리로 확장한 뒤, 다음 학기 네트워크와 서비스 설계를 이해하는 기반으로 삼습니다.",
+        "evidence_refs": [
+          "scene.SC12",
+          "role.K",
+          "goal.industry",
+          "completed.SWE2001"
+        ]
+      },
+      {
+        "course_id": "SWE3003",
+        "persona": "industry",
+        "why_course": "데이터의 구조와 질의, 트랜잭션 등 서비스의 데이터를 관리하는 기본 개념을 얻습니다.",
+        "why_you": "쇼핑·배달 앱에 대한 관심을 1순위 서버 개발 및 2순위 기획 관심과 연결해, 서비스 요구에 맞는 데이터 관리를 생각할 수 있습니다.",
+        "why_now": "동시 요청을 받는 서비스의 데이터 기반을 먼저 익히고, 다음 학기 서비스 설계와 웹 구현 맥락으로 이어갑니다.",
+        "evidence_refs": [
+          "scene.SC03",
+          "field.secondary.W",
+          "role.K",
+          "role.P"
+        ]
+      },
+      {
+        "course_id": "SWE2024",
+        "persona": "industry",
+        "why_course": "시스템 프로그래밍을 실습 관점에서 다루며 프로그램과 시스템 자원의 관계를 익힙니다.",
+        "why_you": "이미 이수한 C와 시스템프로그램을 바탕으로, 정해진 목표를 구현하고 개선하는 선호를 시스템 SW 개발 목표에 연결합니다.",
+        "why_now": "운영체제를 배우는 이번 학기에 시스템 실습을 함께 배치하고 다음 학기의 네트워크 학습으로 이어갑니다. 로드맵상 2-2 과목을 계획의 3-1에 배치한 것이므로 실제 개설과 선수조건은 별도 확인이 필요합니다.",
+        "evidence_refs": [
+          "completed.LOCAL2026-98e5571c38b4",
+          "completed.SWE2001",
+          "axis.approach",
+          "goal.industry"
+        ]
+      },
+      {
+        "course_id": "SWE3004",
+        "persona": "grad",
+        "why_course": "프로세스와 스케줄링, 메모리와 동기화의 기본 개념을 통해 자원 관리 방식을 비교할 틀을 얻습니다.",
+        "why_you": "운영체제를 더 빠르게 만들고 싶다는 관심에서 출발해, 같은 작업량에서 스케줄링 방식에 따라 응답 시간과 자원 사용률이 어떻게 달라지는지 탐색할 수 있습니다.",
+        "why_now": "이수한 시스템프로그램과 컴퓨터구조 위에 운영체제 개념을 쌓고, 다음 학기의 시간 제약에 따른 스케줄링 이해로 이어갑니다.",
+        "evidence_refs": [
+          "scene.SC12",
+          "goal.grad",
+          "completed.SWE2001",
+          "completed.SWE3005"
+        ]
+      },
+      {
+        "course_id": "SWE3003",
+        "persona": "grad",
+        "why_course": "트랜잭션과 동시성 제어의 기초를 통해 데이터 정합성을 설명하는 개념을 익힙니다.",
+        "why_you": "많은 동시 요청을 견디는 서비스에 대한 관심을, 같은 요청 조건에서 트랜잭션 격리 수준에 따라 정합성과 처리량이 어떻게 달라지는지 묻는 방향으로 연결합니다.",
+        "why_now": "이번 학기에 데이터 정합성의 기초를 다져 두면 다음 학기 통신 원리를 배울 때 요청과 데이터 처리의 관계를 함께 생각할 수 있습니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "goal.grad",
+          "profile.semester"
+        ]
+      },
+      {
+        "course_id": "SWE3026",
+        "persona": "grad",
+        "why_course": "확률과 랜덤 프로세스의 개념을 통해 시간에 따라 달라지는 요청과 성능을 분석할 기반을 마련합니다.",
+        "why_you": "동시 요청과 성능 차이에 대한 관심을 요청 도착 간격의 분포 가정이 달라질 때 대기시간 분포가 어떻게 바뀌는지 비교하는 질문으로 확장합니다.",
+        "why_now": "이수한 알고리즘 기초에 분석 관점을 보태고, 다음 학기의 통신과 시간 제약을 살펴보기 전에 변동성을 표현할 기반을 쌓습니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "goal.grad",
+          "completed.SWE2016",
+          "profile.semester"
+        ]
+      }
+    ],
+    "activities": {
+      "industry": [
+        {
+          "activity_id": "ACT_PORTFOLIO",
+          "priority": "primary",
+          "purpose": "이수한 시스템 기초와 이번 학기에 정리할 내용을 서버 개발 목표에 맞춰 글과 포트폴리오로 정리합니다. 지원이나 면담에서 관심 분야와 학습 흐름을 설명할 근거를 만들 수 있습니다.",
+          "evidence_refs": [
+            "role.K",
+            "goal.industry",
+            "completed.SWE2001",
+            "profile.semester"
+          ]
+        },
+        {
+          "activity_id": "ACT_OSS",
+          "priority": "optional",
+          "purpose": "시스템 관련 오픈소스에서 부담이 작은 문서 개선부터 제안해 다른 사람의 코드와 리뷰 과정을 경험합니다. 리뷰를 요청한 변경 기록을 협업 경험으로 남길 수 있습니다.",
+          "evidence_refs": [
+            "field.primary",
+            "axis.approach",
+            "role.K",
+            "profile.semester"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_SEMINAR",
+          "priority": "primary",
+          "purpose": "시스템 연구 세미나를 참관하며 자원 관리나 동시성 연구가 어떤 가정과 평가 기준을 쓰는지 살펴봅니다. 관심 주제에 대한 메모와 후속 질문을 남겨 연구 방향을 탐색합니다.",
+          "evidence_refs": [
+            "field.primary",
+            "scene.SC12",
+            "goal.grad",
+            "profile.semester"
+          ]
+        }
+      ]
+    }
+  },
+  "3-2": {
+    "summary": "3-2는 3-1에 계획한 운영체제·데이터베이스 기초를 통신과 시스템 설계로 넓히고, 4-1의 분산 처리와 통신 구현을 준비하는 학기입니다. 현업 관점은 서비스 설계와 웹 구현에, 연구 탐색 관점은 시간 제약과 스케줄링에 더 집중합니다.",
+    "difference_summary": "두 관점 모두 컴퓨터네트워크개론을 통해 통신 기반을 다집니다. 현업 관점에는 소프트웨어공학개론과 웹프로그래밍실습이 더해져 사용자 서비스의 설계와 구현을 연결합니다. 연구 탐색 관점에서는 실시간시스템개론을 통해 작업과 마감 조건에 따른 스케줄링 결과를 살펴봅니다.",
+    "course_reasons": [
+      {
+        "course_id": "SWE3022",
+        "persona": "industry",
+        "why_course": "네트워크 계층과 통신 프로토콜의 원리를 익혀 서버 간 요청과 응답이 전달되는 흐름을 이해합니다.",
+        "why_you": "대규모 티켓팅 요청을 견디는 서버에 관심이 있고, 동시 요청에도 안정적으로 응답하는 백엔드 개발을 목표로 하기 때문입니다.",
+        "why_now": "3-1에 계획한 운영체제·데이터베이스 기초 위에 통신 원리를 더하고, 4-1의 분산 처리와 통신 구현으로 이어갑니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "role.K",
+          "goal.industry",
+          "profile.semester"
+        ]
+      },
+      {
+        "course_id": "SWE3002",
+        "persona": "industry",
+        "why_course": "소프트웨어의 요구사항, 설계, 검증을 연결해 변경과 협업을 고려하는 관점을 익힙니다.",
+        "why_you": "배달·쇼핑 앱을 선택한 관심과 서버 개발 직무를 연결해, 기능 구현뿐 아니라 서비스 요구를 일관되게 다루는 데 도움이 됩니다.",
+        "why_now": "3-1의 시스템 기초 계획을 바탕으로 서비스 전체의 설계 관점을 갖춘 뒤, 4-1에 분산 처리로 확장할 수 있습니다.",
+        "evidence_refs": [
+          "scene.SC03",
+          "field.secondary.W",
+          "role.K",
+          "profile.semester"
+        ]
+      },
+      {
+        "course_id": "SWE3048",
+        "persona": "industry",
+        "why_course": "웹 서비스의 요청과 응답을 비롯한 구현 흐름을 익힙니다.",
+        "why_you": "웹·앱 서비스에 대한 추가 관심과 매일 쓰는 앱을 만들고 싶다는 선택을 서버 개발 목표와 연결합니다.",
+        "why_now": "3-1에 계획한 데이터베이스 기초를 서비스 구현 맥락에 놓고, 4-1의 통신 구현으로 넘어가기 전에 웹 흐름을 살펴봅니다.",
+        "evidence_refs": [
+          "field.secondary.W",
+          "scene.SC03",
+          "role.K",
+          "profile.semester"
+        ]
+      },
+      {
+        "course_id": "SWE3022",
+        "persona": "grad",
+        "why_course": "통신 프로토콜과 네트워크 계층을 이해해 지연과 손실 같은 조건을 구분할 기반을 얻습니다.",
+        "why_you": "대규모 동시 요청에 대한 관심을 ‘지연이나 손실 조건이 바뀌면 응답시간과 전달 성공률이 어떻게 달라지는가’라는 비교 질문으로 발전시킬 수 있습니다.",
+        "why_now": "3-1에 계획한 운영체제·트랜잭션과 확률 기초에 통신 조건을 더하고, 4-1의 분산 환경에서 장애와 일관성을 살펴볼 준비를 합니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "goal.grad",
+          "profile.semester"
+        ]
+      },
+      {
+        "course_id": "SWE3060",
+        "persona": "grad",
+        "why_course": "시간 제약과 마감 조건을 고려한 실시간 시스템과 스케줄링의 기본 개념을 익힙니다.",
+        "why_you": "운영체제와 자원 관리에 대한 관심을 바탕으로, 작업 도착과 마감 조건에 따라 스케줄링 방식별 마감 준수율이 어떻게 달라지는지 탐색할 수 있습니다.",
+        "why_now": "3-1에 계획한 운영체제와 확률 기반 다음에 자원 관리의 시간 제약을 살펴보고, 4-1에는 통신과 장애 조건으로 탐색을 넓힙니다.",
+        "evidence_refs": [
+          "scene.SC12",
+          "completed.SWE2001",
+          "completed.SWE3005",
+          "goal.grad"
+        ]
+      }
+    ],
+    "activities": {
+      "industry": [
+        {
+          "activity_id": "ACT_PORTFOLIO",
+          "priority": "primary",
+          "purpose": "기존 시스템 학습과 구현 경험을 서버 개발 관점에서 정리해 지원서와 면담에서 설명할 근거를 만듭니다. 이번 학기의 네트워크 학습도 관련 글로 연결할 수 있습니다.",
+          "evidence_refs": [
+            "completed.SWE2001",
+            "completed.SWE3005",
+            "role.K",
+            "goal.industry"
+          ]
+        },
+        {
+          "activity_id": "ACT_OSS",
+          "priority": "optional",
+          "purpose": "서버나 네트워크 관련 공개 프로젝트에서 문서 개선 한 건부터 참여해 다른 사람의 코드와 리뷰 과정을 경험하고, 제출하거나 리뷰받은 변경을 남깁니다.",
+          "evidence_refs": [
+            "axis.approach",
+            "field.primary",
+            "role.K",
+            "scene.SC07"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_SEMINAR",
+          "priority": "primary",
+          "purpose": "통신이나 자원 관리 관련 연구 세미나를 참관하며 연구자가 어떤 가정과 평가 기준을 쓰는지 접합니다. 세미나 메모와 후속 질문을 남겨 연구 방향을 탐색합니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "scene.SC12",
+            "goal.grad",
+            "field.primary"
+          ]
+        },
+        {
+          "activity_id": "ACT_STUDY",
+          "priority": "optional",
+          "purpose": "전공 스터디에서 스케줄링의 가정과 예외를 서로 질문하고 설명하며 비교 관점을 넓힙니다. 논의 내용은 정리 노트나 발표로 남깁니다.",
+          "evidence_refs": [
+            "scene.SC12",
+            "goal.grad",
+            "axis.approach"
+          ]
+        }
+      ]
+    }
+  },
+  "4-1": {
+    "summary": "4-1은 3-2의 통신 기반을 분산 환경으로 확장하고, 4-2의 병렬 실행 학습으로 연결하는 단계입니다. 분산컴퓨팅원론의 학석공통 로드맵 표시 위치는 권장 학기인지 미확인입니다. 4-1 배치는 학습 계획이며 실제 개설과 수강 조건은 확인해야 합니다.",
+    "difference_summary": "두 관점 모두 분산컴퓨팅원론과 네트워크프로젝트를 선택했습니다. 통신과 분산 처리의 공통 기반이 필요하기 때문입니다. 현직자 관점은 안정적으로 응답하는 서버를 만드는 데, 연구자 관점은 통신·장애 조건에 따른 정합성과 성능을 비교하는 데 초점을 둡니다.",
+    "course_reasons": [
+      {
+        "course_id": "ESW4004",
+        "persona": "industry",
+        "why_course": "분산컴퓨팅원론은 여러 컴퓨터가 통신하며 작업을 처리할 때 생기는 장애와 일관성 문제를 이해하는 기반을 제공합니다.",
+        "why_you": "동시 요청에도 안정적으로 응답하는 백엔드·시스템 SW를 만들고 싶다는 목표와 티켓팅 서버에 관한 선택에 연결됩니다.",
+        "why_now": "3-2의 네트워크 원리를 분산 처리로 확장한 뒤, 4-2의 병렬 실행과 데이터베이스 구현을 서비스 설계와 연결하기 좋습니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "role.K",
+          "goal.industry",
+          "field.primary"
+        ]
+      },
+      {
+        "course_id": "SWE3031",
+        "persona": "industry",
+        "why_course": "네트워크프로젝트는 통신을 구현하고 동작을 확인하며 데이터가 오가는 과정을 구체적으로 이해하는 경험을 제공합니다.",
+        "why_you": "서버 개발을 1순위로 선택했고, 요청이 몰리는 상황에서도 응답하는 서비스를 만들고 싶다는 목표에 통신 구현 경험이 맞닿습니다.",
+        "why_now": "3-2에서 익힌 네트워크와 서비스 설계 맥락을 구현으로 이어 가고, 4-2에서 서비스 설계·구현을 종합하기 전 경험을 쌓는 순서입니다.",
+        "evidence_refs": [
+          "role.K",
+          "scene.SC07",
+          "scene.SC03",
+          "goal.industry"
+        ]
+      },
+      {
+        "course_id": "ESW4004",
+        "persona": "grad",
+        "why_course": "분산 환경의 통신, 장애와 일관성을 이해해 여러 처리 주체 사이에서 결과가 어떻게 유지되는지 살펴볼 기반을 얻습니다.",
+        "why_you": "티켓팅 서버와 운영체제 장면에서 도출한 연구 방향에 맞춰, 장애 조건에 따라 정합성과 응답 성능이 어떻게 달라지는지 비교하는 질문으로 이어갈 수 있습니다.",
+        "why_now": "3-2의 통신 원리와 시간 제약에 따른 스케줄링을 분산 환경으로 넓힌 뒤, 4-2에 병렬 실행과 동기화 방식의 성능 차이를 살펴보는 흐름입니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "scene.SC12",
+          "completed.SWE2001",
+          "goal.grad"
+        ]
+      },
+      {
+        "course_id": "SWE3031",
+        "persona": "grad",
+        "why_course": "네트워크 통신을 구현하고 동작을 확인하면서 통신 과정과 결과를 검증하는 관점을 익힙니다.",
+        "why_you": "동시 요청과 통신에 대한 관심을 바탕으로, 요청 수준이 달라질 때 응답 시간과 실패율이 어떻게 달라지는지 비교하는 연구 질문을 구체화할 수 있습니다.",
+        "why_now": "3-2에서 배운 통신 원리를 구현 관점에서 살펴보고, 4-2의 병렬 실행·동기화 탐구로 이어 가는 위치입니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "field.primary",
+          "completed.SWE2015",
+          "goal.grad"
+        ]
+      }
+    ],
+    "activities": {
+      "industry": [
+        {
+          "activity_id": "ACT_PORTFOLIO",
+          "priority": "primary",
+          "purpose": "학습과 프로젝트 경험을 글과 저장소로 정리해 서버 개발 지원과 면담에서 설명할 근거를 남겨 보세요. 네트워크프로젝트에서 얻은 경험도 연결할 수 있습니다.",
+          "evidence_refs": [
+            "role.K",
+            "goal.industry",
+            "axis.career"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_SEMINAR",
+          "priority": "primary",
+          "purpose": "분산 환경의 통신이나 장애를 다루는 연구 세미나를 참관하고 주장과 평가 조건을 메모해 보세요. 장애 가정이 달라지면 정합성과 성능이 어떻게 바뀌는지 후속 질문으로 남길 수 있습니다.",
+          "evidence_refs": [
+            "scene.SC07",
+            "field.primary",
+            "goal.grad"
+          ]
+        }
+      ]
+    }
+  },
+  "4-2": {
+    "summary": "4-2는 앞서 쌓은 시스템·네트워크 기반을 병렬 실행과 서비스 구현 또는 성능 비교로 연결하며 학습 흐름을 마무리하는 학기입니다. 두 관점 모두 멀티코어컴퓨팅을 선택하고, 현직자 관점에서는 데이터베이스와 종합 설계를 더합니다.",
+    "difference_summary": "두 관점은 4-1의 분산 처리·통신 학습과 4-2의 멀티코어컴퓨팅을 공유합니다. 현직자 관점은 데이터베이스프로젝트와 캡스톤설계프로젝트를 더해 서버와 서비스 구현까지 연결하고, 연구자 관점은 병렬 실행과 동기화 방식의 성능 차이를 비교하는 데 집중합니다.",
+    "course_reasons": [
+      {
+        "course_id": "SWE3021",
+        "persona": "industry",
+        "why_course": "여러 코어에서 작업을 병렬로 실행할 때의 자원 활용과 동기화 개념을 익힙니다.",
+        "why_you": "동시 요청에도 안정적으로 응답하는 서버를 만들고 싶다는 목표와 운영체제 관심을 실행 흐름과 자원 관리 관점에서 연결할 수 있습니다.",
+        "why_now": "4-1의 분산 처리와 통신에서 시야를 한 시스템 내부의 병렬 실행으로 넓혀 마지막 학기에 종합합니다.",
+        "evidence_refs": [
+          "scene.SC07",
+          "scene.SC12",
+          "role.K",
+          "goal.industry"
+        ]
+      },
+      {
+        "course_id": "SWE3033",
+        "persona": "industry",
+        "why_course": "데이터를 구조화하고 저장·조회하는 방식과 데이터베이스를 활용한 구현을 연결합니다.",
+        "why_you": "쇼핑·배달 서비스와 서버 개발에 대한 관심을 사용자의 요청을 뒷받침하는 데이터 처리로 이어 갈 수 있습니다. 이수한 자료구조 개념도 데이터를 다루는 관점에서 연결됩니다.",
+        "why_now": "4-1에 다룬 통신·분산 처리에 이어, 마지막 학기에는 서비스가 사용하는 데이터를 구현 관점에서 살펴볼 차례입니다.",
+        "evidence_refs": [
+          "scene.SC03",
+          "field.secondary.W",
+          "role.K",
+          "completed.SWE2015"
+        ]
+      },
+      {
+        "course_id": "SWE3028",
+        "persona": "industry",
+        "why_course": "요구를 바탕으로 소프트웨어를 설계하고 구현 결과를 종합하는 흐름을 익힙니다.",
+        "why_you": "실제로 쓰이는 서비스에 대한 관심과 서버 개발 목표를 하나의 결과물로 연결하기 좋습니다. 무엇을 만들지 정하는 기획 직무에 대한 두 번째 관심도 설계 관점에 보탤 수 있습니다.",
+        "why_now": "4-1의 통신·분산 처리와 4-2에 함께 선택한 병렬 실행·데이터베이스 학습을 바탕으로 마지막 학기에 설계와 구현을 종합합니다.",
+        "evidence_refs": [
+          "scene.SC03",
+          "role.K",
+          "role.P",
+          "goal.industry"
+        ]
+      },
+      {
+        "course_id": "SWE3021",
+        "persona": "grad",
+        "why_course": "병렬 실행과 동기화 개념을 바탕으로, 작업량이 같을 때 동기화 방식에 따라 처리량과 정합성이 어떻게 달라지는지 비교할 기준을 세웁니다.",
+        "why_you": "운영체제의 자원 관리에 관심을 보였고 시스템프로그램과 컴퓨터구조개론을 이수했습니다. 이를 관심에서 도출한 자원 관리·동기화 방식의 성능 및 안정성 비교 질문으로 이어 갈 수 있습니다.",
+        "why_now": "4-1의 분산 환경에서 통신과 장애를 살펴본 뒤, 마지막 학기에는 한 시스템 내부의 병렬 실행과 동기화 조건에 초점을 좁힙니다.",
+        "evidence_refs": [
+          "scene.SC12",
+          "completed.SWE2001",
+          "completed.SWE3005",
+          "goal.grad"
+        ]
+      }
+    ],
+    "activities": {
+      "industry": [
+        {
+          "activity_id": "ACT_PORTFOLIO",
+          "priority": "primary",
+          "purpose": "마지막 학기에 지금까지의 서버·시스템 학습과 프로젝트 경험을 정리해, 지원서나 면담에서 본인의 구현 선택과 결과를 설명할 포트폴리오를 만듭니다. 캡스톤에서 나온 결과도 함께 정리할 수 있습니다.",
+          "evidence_refs": [
+            "axis.career",
+            "role.K",
+            "goal.industry",
+            "profile.semester"
+          ]
+        }
+      ],
+      "grad": [
+        {
+          "activity_id": "ACT_SEMINAR",
+          "priority": "primary",
+          "purpose": "시스템 분야 연구 세미나를 참관하며 동기화 방식의 성능을 비교할 때 어떤 작업량과 실행 조건을 가정하는지 살펴봅니다. 멀티코어 학습에서 생긴 궁금증을 세미나 메모와 후속 질문으로 정리해 연구 방향을 탐색합니다.",
+          "evidence_refs": [
+            "scene.SC12",
+            "field.primary",
+            "goal.grad",
+            "profile.semester"
+          ]
+        }
+      ]
+    }
+  }
+}
