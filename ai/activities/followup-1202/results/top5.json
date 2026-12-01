@@ -1,0 +1,37 @@
+{
+ "top": [
+  {
+   "announcement_id": "41e9105674bf81f4a580e4e09123cb77",
+   "advice_industry": "AI 아이디어를 팀과 구현하는 해커톤에서 서비스 기획과 개발 협업을 경험할 수 있어요. 만 15~39세 참가 조건과 무박 2일의 부담을 확인하고, 서버 개발 역할을 맡을 수 있을지도 팀과 상의해 보세요.",
+   "advice_grad": "결과물을 구체화할 때 어떤 요구를 우선했고 구현 방식을 어떻게 선택했는지 기록하면 서비스 설계와 검증에 관한 질문으로 발전시킬 수 있어요.",
+   "evidence_refs": [
+    "scene.SC03",
+    "role.K",
+    "role.P",
+    "axis.career"
+   ]
+  },
+  {
+   "announcement_id": "4259105674bf81eba802f0ef381b8c1a",
+   "advice_industry": "현장실습 제도와 신청 절차를 알아보고 참가자 후기를 들으며, 백엔드·시스템 SW 진로에 맞는 실습을 어떻게 준비할지 질문해 보세요. 오늘 열리는 설명회이므로 참여 가능 시간을 먼저 확인하세요.",
+   "advice_grad": "현장실습에서 다루는 문제와 연구에서 탐구할 질문이 어떻게 다른지 생각해 보는 출발점으로 삼아도 좋아요.",
+   "evidence_refs": [
+    "role.K",
+    "goal.industry",
+    "axis.career",
+    "goal.grad"
+   ]
+  },
+  {
+   "announcement_id": "41d9105674bf818ca478cad02fb68c70",
+   "advice_industry": "다양한 배경의 팀원과 생활 속 문제를 발굴하는 프로젝트예요. 서비스 기획에 관심이 있다면 개발로 이어질 만한 문제를 팀과 논의해 볼 수 있지만, 90시간의 참여 부담을 먼저 살펴보세요.",
+   "advice_grad": "문제를 발굴하는 과정에서 사용자 요구를 어떻게 확인하고 우선순위를 정하는지 살펴보면 서비스 설계에 관한 탐색 질문을 만들 수 있어요.",
+   "evidence_refs": [
+    "role.P",
+    "scene.SC03",
+    "field.secondary.W",
+    "axis.approach"
+   ]
+  }
+ ]
+}
