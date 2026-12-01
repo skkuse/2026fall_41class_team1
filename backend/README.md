@@ -133,15 +133,17 @@ backend/
 
 웹(`getGraduationRequirement`)이 읽는 형식에 맞춘 요약이다 (12/1 웹 요청). 상세 표 `graduation_requirements` 는 그대로 두고, 그 값을 원전공 학번 구간별 한 줄로 묶었다. 세부 조건(지정 과목, 최소 학점, 면제)은 상세 표에만 있으므로 `rule_ids` 로 이어 본다.
 
-| summary_id | 학번 | foundation_included | internship_required | 근거 (지침 제3조) |
-|---|---|---|---|---|
-| `major_~2016` | ~2016 | false | false | 1호 |
-| `major_2017-2021` | 2017~2021 | false | true | 2호 |
-| `major_2022-2023` | 2022~2023 | false | true | 3호 |
-| `major_2024~` | 2024~ | true | true | 3호·6호 |
+| summary_id | 학번 | core / advanced (학점) | foundation_included | internship_required | 졸업평가 근거 (지침 제3조) |
+|---|---|---|---|---|---|
+| `major_~2016` | ~2016 | 33 / 21 | true | false | 1호 |
+| `major_2017-2021` | 2017~2021 | 33 / 21 | true | true | 2호 |
+| `major_2022-2023` | 2022~2023 | 33 / 21 | true | true | 3호 |
+| `major_2024~` | 2024~ | 33 / 21 | true | true | 3호·6호 |
 
-- `foundation_included` = 전공코어 기초필수 4과목 이수 요건이 있는지, `internship_required` = 졸업평가 인턴십이 필요한지 (웹 담당과 뜻 확인 필요).
-- **`core_required`·`advanced_required` 는 비어 있다.** 출처가 서로 다르다: 2025학년도 학위과정별 학점이수표(학교 홈페이지 > 대학현황 > 요람, [ibook](https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY) 229~230쪽)는 소프트웨어학과 단일전공 전공코어 21·전공심화 33학점, GLS 학점이수표 화면은 전공코어 33·전공심화 21학점이다 (전공 합계 56·졸업 130학점은 같음). 학점이수표는 2025학년도 것만 있어 다른 학번에 맞는지도 모른다. 학과 확인 후 채운다. 웹과 단위(학점/과목 수)도 맞춰야 한다.
+- `core_required`·`advanced_required` = 전공코어·전공심화 최소 이수**학점**. 출처: GLS 학적/개인영역 > 졸업자가진단 > 졸업요건충족현황조회 기준학점 (2022학번 화면으로 12/1 확인: 심화 21, 코어 33, 실험실습 2, 전공 합계 56, 졸업 130). 학번과 관계없이 같은 기준학점이라고 백엔드 담당이 확인해 모든 줄에 같은 값을 넣었다.
+- `foundation_included` = `core_required` 에 전공코어 기초필수 4과목 학점이 포함돼 있는지 (웹 요청의 'core_required(전공코어 총수, 기초필수 4개 포함)' 뜻). 코어 33 = 기초필수 4과목 12 + 전공코어 7과목 21 이라 true 로 봤다 (2026 로드맵 과목 학점으로 계산).
+- `internship_required` = 졸업평가 인턴십이 필요한지.
+- 참고: 2025학년도 학위과정별 학점이수표(학교 홈페이지 > 대학현황 > 요람, [ibook](https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY) 229~230쪽)는 소프트웨어학과 단일전공 전공코어 21·전공심화 33학점으로 GLS 와 반대로 적혀 있다. 팀은 요람 오기로 본다 (학과 확인은 안 됨).
 - 복수전공은 진입 학기 기준이라 학번 구간 형식에 넣지 않았다 (상세 표에 있음).
 
 ## 1. Supabase 에 테이블 만들기 (처음 한 번)
