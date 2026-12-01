@@ -1,51 +1,38 @@
 # 교과목 DB + 교육과정 수집 도구
 
-담당: 김규성 (백엔드) · 기준: 2026-12-01 · 브랜치 `kyusung/crawler` (main 아님)
+담당: 김규성 (백엔드) · 기준: 2026-12-02 · 브랜치 `kyusung/crawler` (main 아님)
 
 KingoZeta 교과 추천에 쓰는 교과목 DB 를 Supabase 에 만들고, 학과 홈페이지(cse.skku.edu) 교육과정에서 학수번호·학점·개설 여부·교과목 개요를 채운다.
 로그인이 필요한 교내 시스템(GLS)은 자동·주기 수집하지 않는다. GLS 는 필요할 때 사람이 직접 로그인해서 한 번 읽는 도구(`gls/`)만 둔다.
 
-**팀이 쓸 교과목 파일은 `db/roadmap_2026_with_homepage.csv/.json` 하나다** (로드맵 76과목 + 학수번호·학점·개설 여부·개요, 학수번호 76/76). Supabase 에 넣는 SQL 은 `db/courses_2026_upsert.sql` 이다.
+**지금 기준 교과목 파일은 `db/supabase_courses.json` 이다** (Supabase `courses` 76행 사본: 학수번호 76/76, 학점, 2026-2 개설여부, 출처 포함). 웹·AI 가 가져다 쓰도록 만든 파일이다 (임시 방식. 12/2 기준 웹은 아직 예전 `roadmap_2026_with_homepage.json` 을 쓴다. [`DATA.md`](./DATA.md) 4절). `db/roadmap_2026_with_homepage.*` 는 이 사본을 만들기 전의 재료다.
 
 **추천에 쓰는 개설여부는 `courses.offered_status` 다** (2026-2 기준: confirmed 36 / not_offered 40). `homepage_offered` 는 학과 홈페이지 원본 값(학년도 전체 기준)이라 추천 필터로 쓰지 않는다. 자세한 내용은 아래 '개설여부' 절.
 
 학석공통 28과목 중 ESW5067(사회문제해결팀연구프로젝트)·ESW5068(글로벌인턴십프로젝트)은 GLS 에서 석사/박사 과정이라 `note` 에 "GLS상 석사/박사 과정. 학부생은 학석연계과정 신청 시 수강 가능" 이라고 적어 두었다. 추천에서 빼지 않는다 (12/1 팀 결정: 학석연계과정을 신청한 학부생은 수강 가능).
 
+## 파일 안내
+
+**팀원용 안내는 [`DATA.md`](./DATA.md) 를 먼저 보세요.** Supabase 와 깃의 역할, `db/` 파일마다 무엇인지(크롤링 결과 / 사람이 입력한 값 / Supabase 에 넣는 SQL / Supabase 사본 / 옛날 파일), 웹·AI 가 어떤 데이터를 쓰는지가 정리돼 있다. 이 README 는 수집 도구를 돌리는 방법과 출처의 자세한 내용을 담는다.
+
+### 수집 도구 (`crawler/`)
+
 ```
-backend/
-├─ db/
-│  ├─ schema_courses.sql                 # 테이블 만들기 (courses, course_prerequisites, course_tags) + RLS + 읽기 권한
-│  ├─ courses_2026_upsert.sql            # courses 에 로드맵 76과목 넣기 (학수번호 76, 학점·개요 73과목). 여러 번 실행해도 안전
-│  ├─ roadmap_2026_with_homepage.csv/.json  # ★ 로드맵 76과목 + 홈페이지 학수번호·학점·개설 여부·개요 (학수번호 76/76, 홈페이지 값 73)
-│  ├─ courses_offered_2026-2.csv/.sql    # 2026-2 학기 개설여부 (과목별 근거) + courses.offered_status 채우기. 여러 번 실행해도 안전
-│  ├─ supabase_courses.json              # ★ Supabase courses 76행 사본 (완성본: 학점·2026-2 개설여부·출처 포함). 웹은 이 파일을 쓴다
-│  ├─ supabase_course_prerequisites.json # Supabase course_prerequisites 30쌍 사본 (course_id 는 supabase_courses 의 id)
-│  ├─ homepage_courses_all.json          # 홈페이지 교육과정 전체 131과목 + 개요 (로드맵에 없는 과목 포함)
-│  ├─ course_prerequisites_2026.sql      # course_prerequisites 에 선수과목 30쌍 넣기. 여러 번 실행해도 안전
-│  ├─ prereqs_2026_mapping.csv           # 선이수과목 원문 → 과목 연결표 (1·2학기 합침, 43줄: 연결 30 / 제외 13, 줄마다 이유)
-│  ├─ prereqs_2026-1_premapping.csv / _report.txt  # 2026-1 수업계획서 선이수과목 원문 (도구 결과 그대로)
-│  ├─ prereqs_2026-2_premapping.csv / _report.txt  # 2026-2 수업계획서 선이수과목 원문 (도구 결과 그대로)
-│  ├─ activities_undergrad.csv/.json     # 비교과: 학생성공센터 비교과 가이드 학부 대상·진행 중·마감 전 프로그램 (AI팀 입력용)
-│  ├─ migrate_courses_field_asxw.sql     # 이미 만든 courses 표의 분야 코드 E→S, C→X (웹 마이그레이션과 같은 내용)
-│  ├─ graduation_summary.csv/.sql        # 졸업요건 요약 (웹 graduation_requirements 형식, 24학번 이후 1줄, 과목 수). build_graduation_summary.py 로 만듦
-│  ├─ graduation_requirements.csv/.sql   # 학과 졸업평가 요건 (원전공·복수전공, 학번/진입 시기별 11개 규칙) + Supabase 표 만들기·넣기
-│  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
-│  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73, 나머지 3과목은 GLS 수업계획서 목록에서 직접 확인 (76/76)
-└─ crawler/
-   ├─ requirements.txt
-   ├─ course_names.py          # 과목명 비교 규칙 (띄어쓰기·괄호 무시, 네트웍=네트워크 등)
-   ├─ to_sql.py                # courses 형식 CSV → Supabase INSERT/UPSERT 문 (--catalog 로 학점·개요 채움)
-   ├─ offered_status.py        # 수업계획서 결과 → 학기별 개설여부 CSV·SQL (courses_offered_<학기>.*)
-   ├─ export_supabase.py       # Supabase courses·course_prerequisites → supabase_*.json (anon 키로 읽기만)
-   ├─ build_graduation_summary.py  # graduation_summary.csv/.sql 만들기 (24학번 이후 1줄)
-   ├─ privacy.py               # 저장 전 개인정보 검사 (이메일·전화번호·학번 모양) — 공용
-   ├─ gls/
-   │  ├─ gls_curriculum.py     # GLS 교육과정 표 읽기 (사람이 직접 로그인, 결과 파일만 저장)
-   │  └─ gls_prereqs.py        # GLS 수업계획서의 선이수과목 칸만 읽기 (사람이 직접 로그인·계획서 열기)
-   ├─ homepage/
-   │  └─ homepage_curriculum.py  # 학과 홈페이지 교육과정 표 + 교과목 개요 수집 (로그인 없음)
-   └─ studentsuccess/
-      └─ studentsuccess_activities.py  # 학생성공센터 비교과 가이드에서 비교과 프로그램 수집 (로그인 없음)
+crawler/
+├─ requirements.txt
+├─ course_names.py          # 과목명 비교 규칙 (띄어쓰기·괄호 무시, 네트웍=네트워크 등)
+├─ to_sql.py                # courses 형식 CSV → Supabase INSERT/UPSERT 문 (--catalog 로 학점·개요 채움)
+├─ offered_status.py        # 수업계획서 결과 → 학기별 개설여부 CSV·SQL (courses_offered_<학기>.*)
+├─ export_supabase.py       # Supabase courses·course_prerequisites → supabase_*.json (anon 키로 읽기만)
+├─ build_graduation_summary.py  # graduation_summary.csv/.sql 만들기 (24학번 이후 1줄)
+├─ privacy.py               # 저장 전 개인정보 검사 (이메일·전화번호·학번 모양) — 공용
+├─ gls/
+│  ├─ gls_curriculum.py     # GLS 교육과정 표 읽기 (사람이 직접 로그인, 결과 파일만 저장)
+│  └─ gls_prereqs.py        # GLS 수업계획서의 선이수과목 칸만 읽기 (사람이 직접 로그인·계획서 열기)
+├─ homepage/
+│  └─ homepage_curriculum.py  # 학과 홈페이지 교육과정 표 + 교과목 개요 수집 (로그인 없음)
+└─ studentsuccess/
+   └─ studentsuccess_activities.py  # 학생성공센터 비교과 가이드에서 비교과 프로그램 수집 (로그인 없음)
 ```
 
 ## 데이터 출처
@@ -103,10 +90,12 @@ backend/
 
 ## Supabase 사본 (`db/supabase_courses.json`, `db/supabase_course_prerequisites.json`)
 
-깃의 다른 파일은 재료(로드맵·홈페이지 수집·GLS·손으로 확인한 값)로 나뉘어 있고, 합쳐진 완성본은 Supabase 에만 있다. 웹은 아직 Supabase 에서 과목을 직접 읽지 않고 빌드할 때 깃 파일을 넣어 쓰므로, **웹은 재료 파일 대신 이 사본을 가져간다.**
+Supabase 의 `courses`·`course_prerequisites` 표를 그 시점 그대로 깃에 파일로 복사해 둔 것이다. 사진처럼 찍어 둔 것이라 Supabase 를 고쳐도 자동으로 바뀌지 않는다.
+
+사본이 왜 필요한지, 웹·AI 가 지금 어떤 데이터를 쓰는지는 [`DATA.md`](./DATA.md) 4절.
 
 - 내용: Supabase `courses` 76행의 모든 칸(학수번호, 학점, 분야, 메모, 개요, `homepage_offered`, 2026-2 `offered_status`·`offered_term`·`offered_source`, 출처)과 `course_prerequisites` 30쌍. 칸 이름은 Supabase 와 같다.
-- 파일 맨 위 `exported_at` 이 내보낸 시각이다. 이 시각 뒤에 Supabase 를 고쳤다면 사본이 오래된 것이다.
+- 파일 맨 위 `exported_at` 이 내보낸 시각이다. 이 시각 뒤에 Supabase 를 고쳤다면 사본이 오래된 것이다. (지금 사본은 12/1 22:36 기준이라 12/2 에 추가된 웹 전용 칸 5개가 없다. 아래 명령으로 다시 만들면 들어간다.)
 - **Supabase 를 고친 뒤 다시 만드는 법** (키는 anon 키만, 환경변수로만 넣고 파일·깃에 남기지 않는다):
   ```bash
   cd backend/crawler
@@ -114,8 +103,8 @@ backend/
   export SUPABASE_ANON_KEY=<anon 키>
   python export_supabase.py ../db
   ```
-- 첫 버전(12/1)은 작업 환경에서 Supabase API 에 접속할 수 없어, 깃 원본으로 같은 행을 만든 뒤 Supabase 에서 계산한 지문(md5, 모든 행·모든 칸)과 **완전히 같은지 확인**하고 저장했다. `export_supabase.py` 를 처음 돌리면 `exported_at` 줄만 바뀌어야 정상이다.
-- 웹이 Supabase 에서 직접 읽게 바뀌면 이 사본은 필요 없어진다.
+- 첫 버전(12/1)은 작업 환경에서 Supabase API 에 접속할 수 없어, 깃 원본으로 같은 행을 만든 뒤 Supabase 에서 계산한 지문(md5, 모든 행·모든 칸)과 **완전히 같은지 확인**하고 저장했다. 그 뒤 12/2 에 웹 전용 칸 5개가 추가됐으므로, 지금 `export_supabase.py` 를 돌리면 `exported_at` 과 그 5칸만 바뀌어야 정상이다.
+- 웹과 AI 가 Supabase 에서 과목을 직접 읽게 바뀌면 이 사본은 백업 말고는 필요 없어진다. 백엔드 제안: 발표(12/11) 전에는 코드 변경이 적은 사본 방식을 유지한다 (과목 데이터는 학기에 한 번 바뀌는 정도라 실시간으로 읽을 필요가 크지 않다). 팀 확인 필요.
 
 ## 개설여부 (`courses.offered_status`, `db/courses_offered_2026-2.*`)
 
