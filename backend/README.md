@@ -1,11 +1,13 @@
 # 교과목 DB + 교육과정 수집 도구
 
-담당: 김규성 (백엔드) · 기준: 2026-11-29 · 브랜치 `kyusung/crawler` (main 아님)
+담당: 김규성 (백엔드) · 기준: 2026-12-01 · 브랜치 `kyusung/crawler` (main 아님)
 
 KingoZeta 교과 추천에 쓰는 교과목 DB 를 Supabase 에 만들고, 학과 홈페이지(cse.skku.edu) 교육과정에서 학수번호·학점·개설 여부·교과목 개요를 채운다.
 로그인이 필요한 교내 시스템(GLS)은 자동·주기 수집하지 않는다. GLS 는 필요할 때 사람이 직접 로그인해서 한 번 읽는 도구(`gls/`)만 둔다.
 
-**팀이 쓸 교과목 파일은 `db/roadmap_2026_with_homepage.csv/.json` 하나다** (로드맵 76과목 + 학수번호·학점·개설 여부·개요, 73/76 채움). Supabase 에 넣는 SQL 은 `db/courses_2026_upsert.sql` 이다.
+**팀이 쓸 교과목 파일은 `db/roadmap_2026_with_homepage.csv/.json` 하나다** (로드맵 76과목 + 학수번호·학점·개설 여부·개요, 학수번호 76/76). Supabase 에 넣는 SQL 은 `db/courses_2026_upsert.sql` 이다.
+
+**추천에 쓰는 개설여부는 `courses.offered_status` 다** (2026-2 기준: confirmed 36 / not_offered 40). `homepage_offered` 는 학과 홈페이지 원본 값(학년도 전체 기준)이라 추천 필터로 쓰지 않는다. 자세한 내용은 아래 '개설여부' 절.
 
 학석공통 28과목 중 ESW5067(사회문제해결팀연구프로젝트)·ESW5068(글로벌인턴십프로젝트)은 GLS 에서 석사/박사 과정이라 `note` 에 "GLS상 석사/박사 과정. 학부생은 학석연계과정 신청 시 수강 가능" 이라고 적어 두었다. 추천에서 빼지 않는다 (12/1 팀 결정: 학석연계과정을 신청한 학부생은 수강 가능).
 
@@ -13,8 +15,9 @@ KingoZeta 교과 추천에 쓰는 교과목 DB 를 Supabase 에 만들고, 학�
 backend/
 ├─ db/
 │  ├─ schema_courses.sql                 # 테이블 만들기 (courses, course_prerequisites, course_tags) + RLS + 읽기 권한
-│  ├─ courses_2026_upsert.sql            # courses 에 로드맵 76과목 넣기 (학수번호·학점·개요 73과목). 여러 번 실행해도 안전
-│  ├─ roadmap_2026_with_homepage.csv/.json  # ★ 로드맵 76과목 + 홈페이지 학수번호·학점·개설 여부·개요 (73/76)
+│  ├─ courses_2026_upsert.sql            # courses 에 로드맵 76과목 넣기 (학수번호 76, 학점·개요 73과목). 여러 번 실행해도 안전
+│  ├─ roadmap_2026_with_homepage.csv/.json  # ★ 로드맵 76과목 + 홈페이지 학수번호·학점·개설 여부·개요 (학수번호 76/76, 홈페이지 값 73)
+│  ├─ courses_offered_2026-2.csv/.sql    # 2026-2 학기 개설여부 (과목별 근거) + courses.offered_status 채우기. 여러 번 실행해도 안전
 │  ├─ homepage_courses_all.json          # 홈페이지 교육과정 전체 131과목 + 개요 (로드맵에 없는 과목 포함)
 │  ├─ course_prerequisites_2026.sql      # course_prerequisites 에 선수과목 30쌍 넣기. 여러 번 실행해도 안전
 │  ├─ prereqs_2026_mapping.csv           # 선이수과목 원문 → 과목 연결표 (1·2학기 합침, 43줄: 연결 30 / 제외 13, 줄마다 이유)
@@ -29,6 +32,7 @@ backend/
    ├─ requirements.txt
    ├─ course_names.py          # 과목명 비교 규칙 (띄어쓰기·괄호 무시, 네트웍=네트워크 등)
    ├─ to_sql.py                # courses 형식 CSV → Supabase INSERT/UPSERT 문 (--catalog 로 학점·개요 채움)
+   ├─ offered_status.py        # 수업계획서 결과 → 학기별 개설여부 CSV·SQL (courses_offered_<학기>.*)
    ├─ privacy.py               # 저장 전 개인정보 검사 (이메일·전화번호·학번 모양) — 공용
    ├─ gls/
    │  ├─ gls_curriculum.py     # GLS 교육과정 표 읽기 (사람이 직접 로그인, 결과 파일만 저장)
@@ -62,9 +66,10 @@ backend/
 |---|---|---|
 | `name`, `category`, `roadmap_year`, `roadmap_term` | 로드맵 이미지 | |
 | `field_main`, `modifier` | 팀 분류 (노션) | 분야 코드 **A/S/W/X** (A AI·빅데이터, S 시스템, W Web·앱, X 보안). 1128 회의 확정에 따라 12/1 에 E→S, C→X 로 바꿈 |
-| `course_code`, `credits` | 학과 홈페이지 | 못 찾은 3과목: 프로그래밍기초와실습(C)·공학컴퓨터프로그래밍(C++) (교양), 컴퓨터공학세미나 |
+| `course_code`, `credits` | 학과 홈페이지 | 홈페이지에 없던 3과목은 GLS 2026-2 수업계획서 목록에서 학수번호를 직접 확인 (12/1): 프로그래밍기초와실습(C) DASF004, 공학컴퓨터프로그래밍(C++) DASF003, 컴퓨터공학세미나 CSE3036. 이 3과목은 학점이 비어 있다 |
 | `description` | 학과 홈페이지 교과목 개요 | `description_source` 에 읽은 페이지 주소 |
-| `homepage_offered` | 학과 홈페이지 개설여부 (Yes/No) | 홈페이지에 기준 설명이 없어 `offered_status` 에는 반영하지 않음. 2026-1·2026-2 계획서가 있는 58과목이 모두 Yes 였고 No 는 없었다 → '2026학년도 개설' 로 보인다 (확정 아님) |
+| `homepage_offered` | 학과 홈페이지 개설여부 (Yes/No) | 원본 값 그대로, 바꾸지 않는다. 2026-1·2026-2 계획서가 있는 58과목이 모두 Yes 였고 No 는 없었다 → '2026학년도 개설' 로 보인다 (확정 아님) |
+| `offered_status`, `offered_term`, `offered_source` | GLS 수업계획서 (그 학기) | 기준 학기의 계획서가 있으면 confirmed, 없으면 not_offered. 아래 '개설여부' 절 |
 | `input_method`, `source`, `collected_at` | 수집 기록 | 홈페이지 값이 들어간 줄은 `crawl`, 나머지는 `manual`. `source` 에 출처 이름을 이어 적음 |
 
 ### 선이수과목 (`course_prerequisites`)
@@ -79,7 +84,7 @@ backend/
 - `course_prerequisites_2026.sql` 이 연결 30줄을 `course_prerequisites` 에 넣는다. `source` 칸에 학기·분반과 원문을, `label` 칸에 계획서 칸 이름(선이수과목 / 선이수과목(권장))을 넣는다. 권장을 필수와 같이 볼지는 팀이 정하므로 구분만 남긴다.
 - **분반마다 적힌 선수과목이 다르다.** 어느 분반이라도 적었으면 연결하고, `listed_sections`(적은 분반 수)와 `read_sections`(그 과목에서 읽은 분반 수)를 함께 넣는다. 30쌍 중 읽은 분반이 모두 적은 것은 10쌍이고(대부분 분반을 1개만 읽은 과목), 20쌍은 일부 분반만 적었다 (예: 운영체제 ← 시스템프로그램 1/4, 자료구조개론 ← 프로그래밍기초와실습(C) 1/6). `read_sections` 는 실제 전체 분반 수가 아니라 우리가 열어 본 계획서 수다.
 - 그래서 **선수과목을 추천 후보에서 빼는 기준으로 쓰지 말고, 추천 이유에 '일부 분반은 ○○ 선이수를 권장' 처럼 안내하는 데 쓰자고 제안한다** (팀 결정 필요). 그대로 필터로 쓰면 대부분 분반에 선수과목이 없는 과목도 추천에서 빠진다.
-- 학수번호가 courses 에 없는 교양 2과목(프로그래밍기초와실습(C), 공학컴퓨터프로그래밍(C++))은 과목명으로 연결한다. 공학컴퓨터프로그래밍(C++)의 GLS 학수번호 DASF003 은 성균관대 공학교육혁신센터 안내(2023)에서 확인했다.
+- 교양 2과목(프로그래밍기초와실습(C) DASF004, 공학컴퓨터프로그래밍(C++) DASF003)은 과목명으로 연결한다. 학수번호는 GLS 2026-2 수업계획서 목록에서 확인했다 (12/1. DASF003 은 그 전에 공학교육혁신센터 안내(2023)에서도 확인).
 - 2026년 1·2학기 모두 계획서가 없었던 로드맵 33과목(대부분 학석공통·전공심화)은 선이수과목을 확인하지 못했다.
 
 ### 팀 확인이 필요한 것
@@ -88,9 +93,30 @@ backend/
 - "선이수과목(권장)" 을 필수 선이수와 같이 볼지 (`course_prerequisites.label` 로 구분해 둠)
 - 선수과목을 추천 후보에서 빼는 데 쓸지, 안내로만 쓸지 (분반마다 달라 안내로 쓰는 것을 제안. `listed_sections`/`read_sections` 로 기준을 정할 수 있음)
 - 학부생 수강 가능 여부: ESW7001~7008 (GLS 2026 소프트웨어융합대학 교육과정에 없음), ESW5067·5068 (홈페이지 학위가 석사/박사 → 12/1 결정: 빼지 않고 학석연계과정 메모)
-- 컴퓨터공학세미나 학수번호 (홈페이지·GLS 모두 없음)
-- 홈페이지 개설여부의 기준 (2026학년도 개설로 보이지만 확정 아님)
+- 홈페이지 개설여부의 기준 (2026학년도 개설로 보이지만 확정 아님. 추천에는 `offered_status` 를 쓰므로 급하지 않음)
 - ABEEK(공학인증) 구분을 추천에 쓸지 (지금은 저장만)
+
+## 개설여부 (`courses.offered_status`, `db/courses_offered_2026-2.*`)
+
+12/1 팀 결정: 추천에 쓰는 개설여부는 **현재 학기(지금은 2026-2) 기준**이다. 학과 홈페이지 개설여부(Yes/No)는 1·2학기를 합친 학년도 기준으로 보여서, 1학기에만 열린 과목도 Yes 다.
+
+- 규칙: 그 학기 **GLS 수업계획서가 있으면 `confirmed`**, 학수번호가 있는데 **계획서가 없으면 `not_offered`**, 학수번호가 없으면 `unconfirmed`. 수업계획서는 실제로 열린 분반마다 올라오므로 '계획서 있음 = 개설' 로 본다.
+- 2026-2 결과 (로드맵 76과목): **confirmed 36 / not_offered 40 / unconfirmed 0**
+
+| 구분 | 과목 수 | `offered_status` |
+|---|---|---|
+| 홈페이지 Yes + 2026-2 계획서 있음 | 33 | confirmed |
+| 홈페이지에 없음 + GLS 2026-2 계획서 목록에서 직접 확인 (DASF004, DASF003, CSE3036) | 3 | confirmed |
+| 홈페이지 Yes + 2026-1 계획서만 있음 | 7 | not_offered |
+| 홈페이지 No (2026 계획서 없음) | 33 | not_offered |
+
+- 2026-1 에만 열린 7과목: SWE2020 컴퓨터개론, SWE3023 소프트웨어특강1, SWE2023 JAVA프로그래밍실습, SWE3047 모바일앱프로그래밍실습, SWE3031 네트워크프로젝트, ESW4004 분산컴퓨팅원론, ESW7004 AI및데이터기밀연산특론
+- `offered_term` 에 기준 학기(`2026-2`), `offered_source` 에 과목마다 근거를 적었다. `courses_offered_2026-2.csv` 에는 홈페이지 값과 2026-1·2026-2 계획서 유무(`syllabus_2026_1`, `syllabus_2026_2`)도 함께 있다.
+- `homepage_offered` 는 원본 기록이라 바꾸지 않았다. 웹·AI 는 개설여부로 `offered_status` 를 읽는다.
+- 계획서가 없다고 100% 미개설은 아니다 (계획서를 늦게 올렸거나 다른 학수번호로 열린 경우). 7과목은 같은 학수번호로 2026-1 계획서를 찾았으므로 검색 누락은 아니다.
+- **다음 학기에 바꾸는 법**: 그 학기 수업계획서를 `gls/gls_prereqs.py` 로 읽은 뒤
+  `cd backend/crawler && python offered_status.py ../db/roadmap_2026_with_homepage.csv --term 2027-1 --syllabus ../db/prereqs_2027-1_premapping.csv --csv ../db/courses_offered_2027-1.csv --sql ../db/courses_offered_2027-1.sql`
+  (도구로 읽지 않고 직접 확인한 과목은 `--manual 학수번호 --manual-source "출처"` 로 더한다) → 만들어진 SQL 을 Supabase 에서 실행.
 
 ## 졸업요건 데이터 (`db/graduation_requirements.*`)
 
@@ -109,11 +135,12 @@ backend/
 1. supabase.com → 팀 프로젝트 열기
 2. 왼쪽 **SQL Editor** → New query
 3. `db/schema_courses.sql` 내용을 붙여 넣고 **Run** → 테이블 3개 + RLS(누구나 읽기) + 읽기 권한(GRANT select)
-4. 새 query 에 `db/courses_2026_upsert.sql` 내용을 붙여 넣고 **Run** → `courses` 에 로드맵 76행 (학수번호·학점·개요 73행)
+4. 새 query 에 `db/courses_2026_upsert.sql` 내용을 붙여 넣고 **Run** → `courses` 에 로드맵 76행 (학수번호 76행, 학점·개요 73행)
 5. 확인: 새 query 에 `select count(*) from public.courses;` 를 Run 해서 76 이 나오면 정상. 왼쪽 **Table Editor** → `courses` 에서 표로 봐도 된다
 6. 새 query 에 `db/course_prerequisites_2026.sql` 내용을 붙여 넣고 **Run** → 마지막 줄 결과가 30 이면 정상 (선수과목 30쌍)
 - 이미 표를 만든 DB 라면 먼저 `db/migrate_courses_field_asxw.sql` 을 한 번 실행해 분야 코드 제약을 A/S/W/X 로 바꾼다 (안 하면 4번 upsert 가 S·X 값에서 실패한다).
 7. 새 query 에 `db/graduation_requirements.sql` 내용을 붙여 넣고 **Run** → `graduation_requirements` 표 생성 + 11행. 확인: `select count(*) from public.graduation_requirements;` → 11
+8. 새 query 에 `db/courses_offered_2026-2.sql` 내용을 붙여 넣고 **Run** → 마지막 줄 결과가 confirmed 36 / not_offered 40 이면 정상 (2026-2 개설여부)
 
 - `courses_2026_upsert.sql` 은 `roadmap_2026_with_homepage.csv` 에서 만든다: `cd backend/crawler && python to_sql.py ../db/roadmap_2026_with_homepage.csv --catalog ../db/homepage_courses_all.json > ../db/courses_2026_upsert.sql`
 - 여러 번 실행해도 안전하다 (같은 과목은 덮어씀). `seed_courses_2026.sql` 은 학수번호 없는 예전 시드라 따로 넣지 않아도 된다.

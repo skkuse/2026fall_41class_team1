@@ -1,0 +1,142 @@
+"""로드맵 과목의 학기별 개설여부(offered_status)를 GLS 수업계획서 목록으로 정한다.
+
+규칙 (2026-12-01 팀 결정: 추천에 쓰는 개설여부는 현재 학기 기준)
+- 그 학기 수업계획서가 있는 과목 → confirmed (개설)
+- 학수번호는 있는데 그 학기 계획서가 없는 과목 → not_offered (미개설)
+- 학수번호가 없는 과목 → unconfirmed (확인 불가)
+
+GLS 수업계획서는 실제로 열린 분반마다 올라오므로 '계획서 있음 = 그 학기 개설' 로 본다.
+학과 홈페이지 개설여부(homepage_offered, Yes/No)는 학년도 전체 기준 원본 값이라 바꾸지 않고 근거로만 적는다.
+
+사용법 (backend/crawler 에서)
+    python offered_status.py ../db/roadmap_2026_with_homepage.csv --term 2026-2 \\
+        --syllabus ../db/prereqs_2026-2_premapping.csv \\
+        --other-term 2026-1 --other-syllabus ../db/prereqs_2026-1_premapping.csv \\
+        --manual DASF003 --manual DASF004 --manual CSE3036 \\
+        --manual-source "GLS 2026-2 수업계획서 목록 직접 조회 (2026-12-01)" \\
+        --csv ../db/courses_offered_2026-2.csv --sql ../db/courses_offered_2026-2.sql
+
+--syllabus 는 gls/gls_prereqs.py 결과 CSV (course_code, term, collected_at 칸)를 쓴다.
+--manual 은 도구로 읽지 않고 사람이 GLS 에서 직접 확인한 과목의 학수번호다.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import sys
+from datetime import datetime, timedelta, timezone
+
+KST = timezone(timedelta(hours=9))
+
+
+def read_syllabus(path: str, term: str) -> tuple[set[str], str]:
+    rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
+    terms = {r["term"] for r in rows}
+    if terms != {term}:
+        sys.exit(f"{path}: 학기가 {term} 이 아니다 ({sorted(terms)})")
+    # 수집 시각(UTC)을 한국 날짜로 적는다
+    collected = sorted({datetime.fromisoformat(r["collected_at"]).astimezone(KST).date().isoformat()
+                        for r in rows if r.get("collected_at")})
+    return {r["course_code"].strip() for r in rows if r["course_code"].strip()}, ", ".join(collected)
+
+
+def q(value: str | None) -> str:
+    if value is None or value == "":
+        return "null"
+    return "'" + value.replace("'", "''") + "'"
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="학기별 개설여부 CSV·SQL 만들기")
+    ap.add_argument("roadmap")
+    ap.add_argument("--term", required=True, help="기준 학기 (예: 2026-2)")
+    ap.add_argument("--syllabus", required=True, help="기준 학기 수업계획서 결과 CSV")
+    ap.add_argument("--other-term", help="참고용 다른 학기 (예: 2026-1)")
+    ap.add_argument("--other-syllabus", help="참고용 다른 학기 수업계획서 결과 CSV")
+    ap.add_argument("--manual", action="append", default=[], help="직접 확인한 개설 과목 학수번호 (여러 번)")
+    ap.add_argument("--manual-source", default="", help="직접 확인한 과목의 출처 설명")
+    ap.add_argument("--csv", required=True)
+    ap.add_argument("--sql", required=True)
+    a = ap.parse_args()
+
+    if a.manual and not a.manual_source:
+        sys.exit("--manual 을 쓰면 --manual-source 로 출처를 적어야 한다")
+
+    this_codes, this_date = read_syllabus(a.syllabus, a.term)
+    other_codes: set[str] = set()
+    if a.other_syllabus:
+        other_codes, _ = read_syllabus(a.other_syllabus, a.other_term)
+    manual = {c.strip() for c in a.manual}
+
+    roadmap = list(csv.DictReader(open(a.roadmap, encoding="utf-8-sig")))
+    known = {r["course_code"].strip() for r in roadmap}
+    missing = manual - known
+    if missing:
+        sys.exit(f"로드맵에 없는 학수번호: {sorted(missing)} (로드맵 CSV 의 course_code 를 먼저 채울 것)")
+
+    crawl_src = f"GLS {a.term} 수업계획서 ({this_date} 수집, db/{a.syllabus.rsplit('/', 1)[-1]})"
+    out = []
+    for r in roadmap:
+        code = r["course_code"].strip()
+        hp = r.get("homepage_offered", "").strip()
+        if not code:
+            status, src = "unconfirmed", "학수번호가 없어 수업계획서로 확인할 수 없음"
+        elif code in manual:
+            status, src = "confirmed", a.manual_source
+        elif code in this_codes:
+            status, src = "confirmed", crawl_src
+        else:
+            status = "not_offered"
+            src = f"{crawl_src}에 없음"
+            if code in other_codes:
+                src += f" ({a.other_term} 계획서는 있음)"
+            if hp:
+                src += f" / 학과 홈페이지 개설여부 {hp}"
+        row = {
+            "roadmap_version": r["roadmap_version"], "name": r["name"], "category": r["category"],
+            "course_code": code, "homepage_offered": hp,
+            f"syllabus_{a.term.replace('-', '_')}": "Y" if (code in this_codes or code in manual) else ("N" if code else ""),
+        }
+        if a.other_syllabus:
+            row[f"syllabus_{a.other_term.replace('-', '_')}"] = "Y" if code in other_codes else ("N" if code else "")
+        row.update({"offered_status": status, "offered_term": a.term, "offered_source": src})
+        out.append(row)
+
+    with open(a.csv, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(out[0].keys()))
+        w.writeheader()
+        w.writerows(out)
+
+    counts = {s: sum(1 for r in out if r["offered_status"] == s) for s in ("confirmed", "not_offered", "unconfirmed")}
+    values = ",\n".join(
+        f"  ({q(r['roadmap_version'])}, {q(r['name'])}, {q(r['category'])}, {q(r['course_code'])}, "
+        f"{q(r['offered_status'])}, {q(r['offered_term'])}, {q(r['offered_source'])})"
+        for r in out
+    )
+    sql = f"""-- generated by crawler/offered_status.py from {a.roadmap} ({len(out)} rows)
+-- 개설여부를 {a.term} 학기 기준으로 정한다: confirmed {counts['confirmed']} / not_offered {counts['not_offered']} / unconfirmed {counts['unconfirmed']}
+-- homepage_offered(학과 홈페이지 원본 값)는 바꾸지 않는다. 여러 번 실행해도 안전하다.
+
+alter table public.courses add column if not exists offered_term   text;  -- offered_status 의 기준 학기 (예: 2026-2)
+alter table public.courses add column if not exists offered_source text;  -- offered_status 를 정한 근거
+
+update public.courses c
+set course_code    = coalesce(c.course_code, v.course_code),
+    offered_status = v.offered_status,
+    offered_term   = v.offered_term,
+    offered_source = v.offered_source
+from (values
+{values}
+) as v(roadmap_version, name, category, course_code, offered_status, offered_term, offered_source)
+where c.roadmap_version = v.roadmap_version and c.name = v.name and c.category = v.category;
+
+-- 확인: confirmed {counts['confirmed']} / not_offered {counts['not_offered']} / unconfirmed {counts['unconfirmed']} 이 나오면 정상
+select offered_status, count(*) from public.courses where offered_term = {q(a.term)} group by offered_status order by offered_status;
+"""
+    with open(a.sql, "w", encoding="utf-8", newline="\n") as f:
+        f.write(sql)
+    print(f"{len(out)}과목: {counts}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

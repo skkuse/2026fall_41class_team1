@@ -36,7 +36,10 @@ alter table public.courses add column if not exists gls_years text;
 -- 학과 홈페이지 교육과정에서 가져온 값 (2026-11-29 추가)
 alter table public.courses add column if not exists description        text;  -- 교과목 개요 (2~3줄)
 alter table public.courses add column if not exists description_source text;  -- 개요를 가져온 페이지 주소
-alter table public.courses add column if not exists homepage_offered   text;  -- 홈페이지 '개설여부' 값 그대로 (Yes/No). 어느 학기 기준인지 미확인이라 offered_status 에는 반영하지 않음
+alter table public.courses add column if not exists homepage_offered   text;  -- 홈페이지 '개설여부' 값 그대로 (Yes/No, 학년도 전체 기준으로 보임). 원본 기록이라 바꾸지 않는다
+-- 학기별 개설여부의 기준·근거 (2026-12-01 추가). offered_status 는 그 학기 GLS 수업계획서로 정한다 → db/courses_offered_2026-2.sql
+alter table public.courses add column if not exists offered_term   text;  -- offered_status 의 기준 학기 (예: 2026-2)
+alter table public.courses add column if not exists offered_source text;  -- offered_status 를 정한 근거
 
 -- 2) 선수과목 (과목 A 를 들으려면 과목 B 가 먼저 필요)
 create table if not exists public.course_prerequisites (
