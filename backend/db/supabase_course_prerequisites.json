@@ -1,0 +1,247 @@
+{
+ "exported_from": "Supabase public.course_prerequisites",
+ "exported_at": "2026-12-01T13:36:31Z",
+ "row_count": 30,
+ "rows": [
+  {
+   "course_id": 3,
+   "prereq_course_id": 1,
+   "source": "GLS 수업계획서 2026-1 42 | 원문: Basic Programming and Practice (프로그래밍기초와실습) (prerequisite)",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 6
+  },
+  {
+   "course_id": 4,
+   "prereq_course_id": 1,
+   "source": "GLS 수업계획서 2026-2 41 43; 2026-1 41 42 43 | 원문: 프로그래밍기초와실습 / Introduction to Programming / 프로그래밍 기초와 실습",
+   "label": "선이수과목",
+   "listed_sections": 5,
+   "read_sections": 6
+  },
+  {
+   "course_id": 4,
+   "prereq_course_id": 2,
+   "source": "GLS 수업계획서 2026-1 41 | 원문: 공학프로그래밍",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 6
+  },
+  {
+   "course_id": 4,
+   "prereq_course_id": 3,
+   "source": "GLS 수업계획서 2026-2 41 43; 2026-1 41 43 | 원문: 자료구조 / Data Structures / 자료구조",
+   "label": "선이수과목",
+   "listed_sections": 4,
+   "read_sections": 6
+  },
+  {
+   "course_id": 6,
+   "prereq_course_id": 4,
+   "source": "GLS 수업계획서 2026-2 42 | 원문: System Programming",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 4
+  },
+  {
+   "course_id": 6,
+   "prereq_course_id": 15,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 논리회로",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 4
+  },
+  {
+   "course_id": 7,
+   "prereq_course_id": 5,
+   "source": "GLS 수업계획서 2026-2 41; 2026-1 41 | 원문: 알고리즘",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 4
+  },
+  {
+   "course_id": 7,
+   "prereq_course_id": 17,
+   "source": "GLS 수업계획서 2026-2 41; 2026-1 41 | 원문: 오토마타",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 4
+  },
+  {
+   "course_id": 8,
+   "prereq_course_id": 3,
+   "source": "GLS 수업계획서 2026-1 42 | 원문: 자료구조(권장)",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 4
+  },
+  {
+   "course_id": 9,
+   "prereq_course_id": 4,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: System Software",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 4
+  },
+  {
+   "course_id": 9,
+   "prereq_course_id": 6,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: Computer Architecture (Prerequisite)",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 4
+  },
+  {
+   "course_id": 11,
+   "prereq_course_id": 3,
+   "source": "GLS 수업계획서 2026-2 42 | 원문: 자료구조",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 4
+  },
+  {
+   "course_id": 13,
+   "prereq_course_id": 3,
+   "source": "GLS 수업계획서 2026-1 41 43 | 원문: 자료구조",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 5
+  },
+  {
+   "course_id": 13,
+   "prereq_course_id": 5,
+   "source": "GLS 수업계획서 2026-1 41 43 | 원문: 알고리즘",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 5
+  },
+  {
+   "course_id": 13,
+   "prereq_course_id": 11,
+   "source": "GLS 수업계획서 2026-1 41 43 | 원문: 인공지능 / 인공지능개론",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 5
+  },
+  {
+   "course_id": 16,
+   "prereq_course_id": 1,
+   "source": "GLS 수업계획서 2026-2 41; 2026-1 41 | 원문: 프로그래밍기초와실습",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 3
+  },
+  {
+   "course_id": 33,
+   "prereq_course_id": 4,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 시스템프로그래밍",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 33,
+   "prereq_course_id": 6,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 컴퓨터구조개론",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 33,
+   "prereq_course_id": 9,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 운영체제",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 38,
+   "prereq_course_id": 1,
+   "source": "GLS 수업계획서 2026-1 42 | 원문: 프로그래밍기초와실습(C)",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 38,
+   "prereq_course_id": 2,
+   "source": "GLS 수업계획서 2026-1 42 | 원문: 공학컴퓨터프로그래밍(C++)",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 39,
+   "prereq_course_id": 1,
+   "source": "GLS 수업계획서 2026-2 41; 2026-1 41 | 원문: Basis and Practice in Programming (C)",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 2
+  },
+  {
+   "course_id": 39,
+   "prereq_course_id": 2,
+   "source": "GLS 수업계획서 2026-2 41; 2026-1 41 | 원문: Computer Programming for Engineers (C++)",
+   "label": "선이수과목",
+   "listed_sections": 2,
+   "read_sections": 2
+  },
+  {
+   "course_id": 40,
+   "prereq_course_id": 38,
+   "source": "GLS 수업계획서 2026-1 41 | 원문: Java 프로그래밍 실습",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 42,
+   "prereq_course_id": 12,
+   "source": "GLS 수업계획서 2026-1 41 | 원문: Computer networks",
+   "label": "선이수과목",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 49,
+   "prereq_course_id": 7,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: Programming Languages (undergrad)",
+   "label": "선이수과목(권장)",
+   "listed_sections": 1,
+   "read_sections": 1
+  },
+  {
+   "course_id": 53,
+   "prereq_course_id": 3,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 자료구조",
+   "label": "선이수과목(권장)",
+   "listed_sections": 1,
+   "read_sections": 2
+  },
+  {
+   "course_id": 53,
+   "prereq_course_id": 5,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 알고리즘",
+   "label": "선이수과목(권장)",
+   "listed_sections": 1,
+   "read_sections": 2
+  },
+  {
+   "course_id": 53,
+   "prereq_course_id": 11,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 인공지능",
+   "label": "선이수과목(권장)",
+   "listed_sections": 1,
+   "read_sections": 2
+  },
+  {
+   "course_id": 53,
+   "prereq_course_id": 28,
+   "source": "GLS 수업계획서 2026-2 41 | 원문: 심층신경망",
+   "label": "선이수과목(권장)",
+   "listed_sections": 1,
+   "read_sections": 2
+  }
+ ]
+}

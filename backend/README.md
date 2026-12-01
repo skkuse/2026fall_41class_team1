@@ -18,6 +18,8 @@ backend/
 │  ├─ courses_2026_upsert.sql            # courses 에 로드맵 76과목 넣기 (학수번호 76, 학점·개요 73과목). 여러 번 실행해도 안전
 │  ├─ roadmap_2026_with_homepage.csv/.json  # ★ 로드맵 76과목 + 홈페이지 학수번호·학점·개설 여부·개요 (학수번호 76/76, 홈페이지 값 73)
 │  ├─ courses_offered_2026-2.csv/.sql    # 2026-2 학기 개설여부 (과목별 근거) + courses.offered_status 채우기. 여러 번 실행해도 안전
+│  ├─ supabase_courses.json              # ★ Supabase courses 76행 사본 (완성본: 학점·2026-2 개설여부·출처 포함). 웹은 이 파일을 쓴다
+│  ├─ supabase_course_prerequisites.json # Supabase course_prerequisites 30쌍 사본 (course_id 는 supabase_courses 의 id)
 │  ├─ homepage_courses_all.json          # 홈페이지 교육과정 전체 131과목 + 개요 (로드맵에 없는 과목 포함)
 │  ├─ course_prerequisites_2026.sql      # course_prerequisites 에 선수과목 30쌍 넣기. 여러 번 실행해도 안전
 │  ├─ prereqs_2026_mapping.csv           # 선이수과목 원문 → 과목 연결표 (1·2학기 합침, 43줄: 연결 30 / 제외 13, 줄마다 이유)
@@ -34,6 +36,7 @@ backend/
    ├─ course_names.py          # 과목명 비교 규칙 (띄어쓰기·괄호 무시, 네트웍=네트워크 등)
    ├─ to_sql.py                # courses 형식 CSV → Supabase INSERT/UPSERT 문 (--catalog 로 학점·개요 채움)
    ├─ offered_status.py        # 수업계획서 결과 → 학기별 개설여부 CSV·SQL (courses_offered_<학기>.*)
+   ├─ export_supabase.py       # Supabase courses·course_prerequisites → supabase_*.json (anon 키로 읽기만)
    ├─ privacy.py               # 저장 전 개인정보 검사 (이메일·전화번호·학번 모양) — 공용
    ├─ gls/
    │  ├─ gls_curriculum.py     # GLS 교육과정 표 읽기 (사람이 직접 로그인, 결과 파일만 저장)
@@ -96,6 +99,22 @@ backend/
 - 학부생 수강 가능 여부: ESW7001~7008 (GLS 2026 소프트웨어융합대학 교육과정에 없음), ESW5067·5068 (홈페이지 학위가 석사/박사 → 12/1 결정: 빼지 않고 학석연계과정 메모)
 - 홈페이지 개설여부의 기준 (2026학년도 개설로 보이지만 확정 아님. 추천에는 `offered_status` 를 쓰므로 급하지 않음)
 - ABEEK(공학인증) 구분을 추천에 쓸지 (지금은 저장만)
+
+## Supabase 사본 (`db/supabase_courses.json`, `db/supabase_course_prerequisites.json`)
+
+깃의 다른 파일은 재료(로드맵·홈페이지 수집·GLS·손으로 확인한 값)로 나뉘어 있고, 합쳐진 완성본은 Supabase 에만 있다. 웹은 아직 Supabase 에서 과목을 직접 읽지 않고 빌드할 때 깃 파일을 넣어 쓰므로, **웹은 재료 파일 대신 이 사본을 가져간다.**
+
+- 내용: Supabase `courses` 76행의 모든 칸(학수번호, 학점, 분야, 메모, 개요, `homepage_offered`, 2026-2 `offered_status`·`offered_term`·`offered_source`, 출처)과 `course_prerequisites` 30쌍. 칸 이름은 Supabase 와 같다.
+- 파일 맨 위 `exported_at` 이 내보낸 시각이다. 이 시각 뒤에 Supabase 를 고쳤다면 사본이 오래된 것이다.
+- **Supabase 를 고친 뒤 다시 만드는 법** (키는 anon 키만, 환경변수로만 넣고 파일·깃에 남기지 않는다):
+  ```bash
+  cd backend/crawler
+  export SUPABASE_URL=https://<project-ref>.supabase.co
+  export SUPABASE_ANON_KEY=<anon 키>
+  python export_supabase.py ../db
+  ```
+- 첫 버전(12/1)은 작업 환경에서 Supabase API 에 접속할 수 없어, 깃 원본으로 같은 행을 만든 뒤 Supabase 에서 계산한 지문(md5, 모든 행·모든 칸)과 **완전히 같은지 확인**하고 저장했다. `export_supabase.py` 를 처음 돌리면 `exported_at` 줄만 바뀌어야 정상이다.
+- 웹이 Supabase 에서 직접 읽게 바뀌면 이 사본은 필요 없어진다.
 
 ## 개설여부 (`courses.offered_status`, `db/courses_offered_2026-2.*`)
 
