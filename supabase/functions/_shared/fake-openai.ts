@@ -2,14 +2,14 @@
 // createProvider({fetchImpl}) 에 넣으면 지원 님 invoke·검증 코드가 그대로 돈다 (실제 호출 없음).
 export interface FakeOpts {
   /** 단계별 출력을 바꿔치기해 오류 상황을 만든다. 기본 출력을 받아 새 출력을 돌려준다 */
-  mutate?: Partial<Record<'select' | 'plan' | 'explain' | 'chat', (out: any, input: any, request: any) => any>>;
-  status?: Partial<Record<'select' | 'plan' | 'explain' | 'chat', number | 'incomplete' | 'throw'>>;
+  mutate?: Partial<Record<'select' | 'plan' | 'explain' | 'activities' | 'chat', (out: any, input: any, request: any) => any>>;
+  status?: Partial<Record<'select' | 'plan' | 'explain' | 'activities' | 'chat', number | 'incomplete' | 'throw'>>;
 }
 export function makeFakeFetch(opts: FakeOpts = {}) {
   const calls: { stage: string; request: any; input: any }[] = [];
   const fn = async (_url: string, init: any) => {
     const request = JSON.parse(init.body);
-    const stage = request.text.format.name.replace('senior_v3_', '') as 'select' | 'plan' | 'explain' | 'chat';
+    const stage = request.text.format.name.replace('senior_v3_', '') as 'select' | 'plan' | 'explain' | 'activities' | 'chat';
     const input = JSON.parse(request.input[request.input.length - 1].content);
     calls.push({ stage, request, input });
     const st = opts.status?.[stage];
@@ -50,12 +50,28 @@ function baseOutput(stage: string, request: any, input: any) {
     const reasons = (['industry', 'grad'] as const).flatMap((p) =>
       (input.neighborhood[p].current?.course_ids ?? []).map((id: string) => ({ course_id: id, persona: p, why_course: `${id} 설명입니다`, why_you: `${id} 학생 연결입니다`, why_now: `${id} 이 학기 이유입니다`, evidence_refs: [refs[0]] })),
     );
-    const act = schema.properties.activities.properties.industry.items.properties.activity_id.enum[0];
+    const actSchema = schema.properties.activities.properties.industry;
+    const act = actSchema.items.properties.activity_id.enum[0];
+    // 활동 최대 개수가 0 이면(비교과 전용 단계를 쓰는 설명 호출) 비운다
+    const industry = actSchema.maxItems === 0 ? [] : [{ activity_id: act, priority: 'primary', purpose: '활동 목적 설명입니다', evidence_refs: [refs[0]] }];
     return {
       summary: `${input.semester} 요약`,
       difference_summary: '두 선배의 차이 요약입니다',
       course_reasons: reasons,
-      activities: { industry: [{ activity_id: act, priority: 'primary', purpose: '활동 목적 설명입니다', evidence_refs: [refs[0]] }], grad: [] },
+      activities: { industry, grad: [] },
+    };
+  }
+  if (stage === 'activities') {
+    const refs = input.student_context.evidence.map((e: any) => e.id);
+    const ids: string[] = input.activities.map((a: any) => a.activity_id);
+    const { min } = input.per_persona_per_semester;
+    let k = 0;
+    return {
+      semesters: input.planning_semesters.map((t: string) => ({
+        semester: t,
+        industry: Array.from({ length: min }, () => ({ activity_id: ids[k++ % ids.length], priority: 'primary', purpose: `${t} 활동 목적 설명입니다`, evidence_refs: [refs[0]] })),
+        grad: Array.from({ length: min }, () => ({ activity_id: ids[k++ % ids.length], priority: 'primary', purpose: `${t} 활동 목적 설명입니다`, evidence_refs: [refs[0]] })),
+      })),
     };
   }
   return { answer: '답변입니다 충분히 깁니다', proposal: null };

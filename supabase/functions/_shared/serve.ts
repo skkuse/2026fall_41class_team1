@@ -13,7 +13,7 @@ export const CORS = {
 };
 const err = (status: number, code: string, message: string) => Response.json({ error: { code, message, retryable: false } }, { status, headers: CORS });
 
-export function serveStage(stage: 'select' | 'plan' | 'explain') {
+export function serveStage(stage: 'select' | 'plan' | 'activities' | 'explain') {
   return async (req: Request): Promise<Response> => {
     if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
     if (req.method !== 'POST') return new Response('Method Not Allowed', { status: 405, headers: CORS });

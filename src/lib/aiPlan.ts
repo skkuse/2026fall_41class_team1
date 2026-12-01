@@ -4,7 +4,7 @@
 //  - 단계 결과는 서버 DB 에도 있으므로 재시도하면 끝난 단계는 다시 계산하지 않는다.
 import { SCENES } from '../data/survey';
 import { TYPES, type Persona } from '../data/profiles';
-import { buildAiSeniorPlan, mergeAiPlan, type AiStageViews, type ExplainView, type PlanView, type SelectView } from '../logic/aiPlan';
+import { buildAiSeniorPlan, mergeAiPlan, type ActView, type AiStageViews, type ExplainView, type PlanView, type SelectView } from '../logic/aiPlan';
 import type { Profile } from '../logic/plan';
 import { getState, setState, type AiRunState, type AppState } from '../state/store';
 import { accessToken, FUNCTIONS_URL, LIVE } from './supabase';
@@ -35,7 +35,7 @@ export class AiStageError extends Error {
   }
 }
 
-async function call(fn: 'ai-select' | 'ai-plan' | 'ai-explain', stage: string, body: unknown) {
+async function call(fn: 'ai-select' | 'ai-plan' | 'ai-activities' | 'ai-explain', stage: string, body: unknown) {
   const token = await accessToken();
   const t0 = performance.now();
   let res: Response;
@@ -55,6 +55,8 @@ async function call(fn: 'ai-select' | 'ai-plan' | 'ai-explain', stage: string, b
   return { json, ms };
 }
 
+/** 비교과 전용 단계 결과가 있으면 설명 view 의 activities 를 그 값으로 바꾼다. */
+const withActs = (d: ExplainView, acts?: AiRunState['acts']): ExplainView => (acts?.[d.term] ? { ...d, activities: acts[d.term] } : d);
 const patchAi = (fn: (a: AiRunState) => Partial<AiRunState>) => setState((s) => ({ ai: s.ai ? { ...s.ai, ...fn(s.ai) } : s.ai }));
 const views = (a: AiRunState): AiStageViews | null =>
   a.select && a.paths.industry && a.paths.grad ? { select: a.select, paths: { industry: a.paths.industry, grad: a.paths.grad }, details: a.details } : null;
@@ -122,6 +124,21 @@ export function runAiPlan(opts: { onPhase?: (p: AiPhase) => void; fresh?: boolea
       }
       refreshPlan(!wasReady);
       opts.onPhase?.('ready');
+      // 비교과 전용 단계: 모든 학기의 활동을 한 번에 정한다(설명 단계와 병렬). 끝나면 학기별 설명에 합친다.
+      let actsErr: unknown = null;
+      const actsDone = (async () => {
+        if (getState().ai!.acts) return;
+        try {
+          const { json, ms } = await call('ai-activities', 'activities', { run_id: getState().ai!.runId });
+          const acts: Record<string, Record<Persona, ActView[]>> = {};
+          for (const t of json.view.terms as { term: string; industry: ActView[]; grad: ActView[] }[]) acts[t.term] = { industry: t.industry, grad: t.grad };
+          patchAi((a) => ({ acts, details: Object.fromEntries(Object.entries(a.details).map(([k, d]) => [k, withActs(d, acts)])) }));
+          time('activities', ms);
+          refreshPlan(false);
+        } catch (e) {
+          actsErr = e;
+        }
+      })();
       // 학기별 상세 설명 (2개씩 병렬). 한 학기가 실패해도 나머지는 계속하고, 마지막에 오류로 알린다.
       const terms = getState().ai!.terms;
       let next = 0;
@@ -133,7 +150,7 @@ export function runAiPlan(opts: { onPhase?: (p: AiPhase) => void; fresh?: boolea
             if (getState().ai!.details[term]) continue;
             try {
               const { json, ms } = await call('ai-explain', `explain:${term}`, { run_id: getState().ai!.runId, term });
-              patchAi((a) => ({ details: { ...a.details, [term]: json.view as ExplainView } }));
+              patchAi((a) => ({ details: { ...a.details, [term]: withActs(json.view as ExplainView, a.acts) } }));
               time(`explain:${term}`, ms);
               refreshPlan(false);
             } catch (e) {
@@ -142,7 +159,9 @@ export function runAiPlan(opts: { onPhase?: (p: AiPhase) => void; fresh?: boolea
           }
         }),
       );
+      await actsDone;
       if (firstErr) throw firstErr;
+      if (actsErr) throw actsErr;
     } catch (e) {
       fail(e);
     }

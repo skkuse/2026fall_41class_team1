@@ -6,7 +6,7 @@ const list=(items,maxItems,minItems=0)=>({type:'array',items,minItems,maxItems})
 export const rationaleSchema=refs=>object({why_course:string(220),why_you:string(220),why_now:string(220),evidence_refs:list(id(refs),4,1)});
 export const selectionSchema=(ids,n,minimum=1)=>object({courses:list(object({course_id:id(ids),fit_reason:string(260),priority:{type:'string',enum:['core','support','explore']},description_evidence:list(string(160,8),2)}),n,minimum)});
 export const pathSchema=(ids,semesters)=>object({goal:string(240),semesters:list(object({semester:id(semesters),intent:string(220),course_ids:list(id(ids),4),note:string(350,0)}),semesters.length,semesters.length)});
-export const semesterSchema=(ids,activityIds,refs,count)=>object({summary:string(300),difference_summary:string(450),course_reasons:list(object({course_id:id(ids),persona:{type:'string',enum:['industry','grad']},...rationaleSchema(refs).properties}),count,count),activities:object(Object.fromEntries(['industry','grad'].map(p=>[p,list(object({activity_id:id(activityIds),priority:{type:'string',enum:['primary','optional']},purpose:string(260),evidence_refs:list(id(refs),4,1)}),2)])))});
+export const semesterSchema=(ids,activityIds,refs,count,activityMax=2)=>object({summary:string(300),difference_summary:string(450),course_reasons:list(object({course_id:id(ids),persona:{type:'string',enum:['industry','grad']},...rationaleSchema(refs).properties}),count,count),activities:object(Object.fromEntries(['industry','grad'].map(p=>[p,list(object({activity_id:id(activityIds),priority:{type:'string',enum:['primary','optional']},purpose:string(260),evidence_refs:list(id(refs),4,1)}),activityMax)])))});
 export const chatSchema=(ids,replacements,semesters,refs)=>object({answer:string(2600),proposal:replacements.length?{anyOf:[{type:'null'},object({from_id:id(ids),to_id:id(replacements),semester:id(semesters),scope:{type:'string',enum:['persona','both']},reasons:list(object({persona:{type:'string',enum:['industry','grad']},...rationaleSchema(refs).properties}),2,1)})]}:{type:'null'}});
 export const pathIds=path=>(path?.semesters||[]).flatMap(s=>s.course_ids);
 export const selectedIds=plan=>[...new Set(['industry','grad'].flatMap(p=>pathIds(plan.paths?.[p])))];
@@ -48,3 +48,15 @@ export function validateSemester(output,paths,semester,activities,refs){
 }
 const validRefs=(values,refs)=>Array.isArray(values)&&values.length>=1&&values.length<=4&&values.every(id=>refs.includes(id));
 export function validateRationale(r,refs){if(['why_course','why_you','why_now'].some(k=>typeof r[k]!=='string'||r[k].length<5)||!validRefs(r.evidence_refs,refs))fail('과목·학생·학기를 연결하는 설명과 실제 입력 근거가 필요합니다.');}
+
+// 비교과 전용 단계: 모든 계획 학기의 활동을 한 번에 정한다(학기 간 반복·다양성을 한 호출에서 조절).
+export const activityPlanSchema=(activityIds,semesters,refs,min=1,max=1)=>{const item=object({activity_id:id(activityIds),priority:{type:'string',enum:['primary','optional']},purpose:string(260),evidence_refs:list(id(refs),4,1)});return object({semesters:list(object({semester:id(semesters),industry:list(item,max,min),grad:list(item,max,min)}),semesters.length,semesters.length)});};
+export function validateActivityPlan(output,semesters,activityIds,refs,min=1,max=1){
+  if(!output||!Array.isArray(output.semesters)||JSON.stringify(output.semesters.map(s=>s.semester))!==JSON.stringify(semesters))fail('비교과 계획의 대상 학기가 일치하지 않습니다.');
+  for(const s of output.semesters)for(const p of ['industry','grad']){
+    const a=s[p];
+    if(!Array.isArray(a)||a.length<min||a.length>max||new Set(a.map(v=>v.activity_id)).size!==a.length)fail('비교과 개수 또는 중복을 확인해 주세요.');
+    for(const v of a)if(!activityIds.includes(v.activity_id)||typeof v.purpose!=='string'||v.purpose.length<10||!validRefs(v.evidence_refs,refs))fail('비교과 목적과 근거를 확인해 주세요.');
+  }
+  return output;
+}

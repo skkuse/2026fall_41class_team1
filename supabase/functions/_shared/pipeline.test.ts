@@ -25,23 +25,24 @@ async function runAll(deps: Deps, input = sampleInput()) {
   const terms = prepareRun(input).terms;
   const results = [await runStage(deps, run, { kind: 'select' })];
   for (const p of PERSONAS) results.push(await runStage(deps, run, { kind: 'plan', persona: p }));
+  results.push(await runStage(deps, run, { kind: 'activities' }));
   for (const t of terms) results.push(await runStage(deps, run, { kind: 'explain', term: t }));
   return { run, terms, results };
 }
 const meta = (input: any, id: string) => input.course_metadata.find((c: any) => c.course_id === id);
 
 describe('정상 흐름 (가짜 OpenAI, 지원 님 검증 코드 그대로)', () => {
-  it('select → plan×2 → explain×4 가 모두 ok 이고 view 는 웹 slug 를 쓴다', async () => {
+  it('select → plan×2 → activities → explain×4 가 모두 ok 이고 view 는 웹 slug 를 쓴다', async () => {
     const { deps, store, fetchImpl } = setup();
     const { run, terms, results } = await runAll(deps);
     expect(results.every((r) => r.ok)).toBe(true);
     expect(terms).toEqual(['3-1', '3-2', '4-1', '4-2']);
-    expect(fetchImpl.calls.map((c) => c.stage)).toEqual(['select', 'plan', 'plan', 'explain', 'explain', 'explain', 'explain']);
+    expect(fetchImpl.calls.map((c) => c.stage)).toEqual(['select', 'plan', 'plan', 'activities', 'explain', 'explain', 'explain', 'explain']);
     const sel = (results[0] as any).view;
     for (const c of sel.courses) expect(BY_SLUG[c.id]).toBeTruthy();
     const plan = (results[1] as any).view;
     for (const s of plan.semesters) for (const id of s.courses) expect(BY_SLUG[id]).toBeTruthy();
-    expect((await store.getSteps(run.id)).map((s) => s.stage).sort()).toEqual(['explain:3-1', 'explain:3-2', 'explain:4-1', 'explain:4-2', 'plan:grad', 'plan:industry', 'select']);
+    expect((await store.getSteps(run.id)).map((s) => s.stage).sort()).toEqual(['activities', 'explain:3-1', 'explain:3-2', 'explain:4-1', 'explain:4-2', 'plan:grad', 'plan:industry', 'select']);
     // 요청에 우리 규칙·졸업요건·개설 정보가 실제로 실렸는지
     const selReq = fetchImpl.calls[0];
     expect(selReq.request.model).toBe('gpt-6.1-terra');
@@ -236,10 +237,17 @@ describe('handler (HTTP 경계)', () => {
     const st = await handleStage(deps, 'u1', 'select', body({ action: 'status' }));
     expect((st.json as any).next).toEqual({ kind: 'plan', persona: 'industry' });
     for (const persona of ['industry', 'grad'] as Persona[]) expect((await handleStage(deps, 'u1', 'plan', { run_id: runId, persona })).status).toBe(200);
+    const st2 = await handleStage(deps, 'u1', 'select', body({ action: 'status' }));
+    expect((st2.json as any).next).toEqual({ kind: 'activities' });
+    const a = await handleStage(deps, 'u1', 'activities', { run_id: runId });
+    expect(a.status).toBe(200);
+    expect((a.json as any).view.terms.length).toBe(4);
     const e = await handleStage(deps, 'u1', 'explain', { run_id: runId, term: '3-1' });
     expect(e.status).toBe(200);
     expect((e.json as any).view.term).toBe('3-1');
+    // 비교과 전용 단계가 끝났으므로 설명 view 의 활동은 그 결과다 (학기마다 선배별 1개)
     expect((e.json as any).view.activities.industry.length).toBe(1);
+    expect((e.json as any).view.activities.grad.length).toBe(1);
     expect((await store.getRun(runId))!.participant_code).toBe('P01');
     expect((await store.getSteps(runId)).every((x) => x.participant_code === 'P01' && x.latency_ms >= 0)).toBe(true);
   });
@@ -261,5 +269,53 @@ describe('handler (HTTP 경계)', () => {
     const runId = ((await handleStage(deps, 'u1', 'select', body())).json as any).run_id;
     expect((await handleStage(deps, 'u1', 'explain', { run_id: runId, term: '1-1' })).status).toBe(400);
     expect(() => parseInput({ ...body().input, scenes: [] })).toThrow();
+  });
+});
+
+describe('비교과 전용 단계 (activities)', () => {
+  it('설명 호출에는 활동 목록을 보내지 않고, 활동은 전용 단계 결과를 쓴다', async () => {
+    const { deps, fetchImpl } = setup();
+    const { results } = await runAll(deps);
+    const exp = fetchImpl.calls.filter((c) => c.stage === 'explain');
+    expect(exp.length).toBe(4);
+    for (const c of exp) {
+      expect(c.input.activities).toBeUndefined();
+      expect(c.request.text.format.schema.properties.activities.properties.industry.maxItems).toBe(0);
+    }
+    const act = fetchImpl.calls.find((c) => c.stage === 'activities')!;
+    expect(act.input.activities.length).toBeGreaterThanOrEqual(27);
+    expect(act.input.planning_semesters).toEqual(['3-1', '3-2', '4-1', '4-2']);
+    // 입력에 두 선배의 학기별 경로(과목 이름 포함)가 실렸다
+    const firstCourse = act.input.paths.industry.semesters.flatMap((x: any) => x.courses)[0];
+    expect(firstCourse.course_name).toBeTruthy();
+    const view = (results.find((r) => r.ok && r.step.stage === 'activities') as any).view;
+    for (const t of view.terms) {
+      expect(t.industry.length).toBe(1);
+      expect(t.grad.length).toBe(1);
+      expect(t.industry[0].name).toBeTruthy();
+    }
+  });
+  it('이전 단계(두 선배 경로) 없이 부르면 막는다', async () => {
+    const { deps } = setup();
+    const run = await startRun(deps, 'u1', sampleInput());
+    const r = await runStage(deps, run, { kind: 'activities' });
+    expect(r.ok).toBe(false);
+    expect((r as any).error.code).toBe('PREVIOUS_STAGE_MISSING');
+  });
+  it('목록 밖 활동·개수 위반은 실패로 기록한다 (가짜 결과로 채우지 않는다)', async () => {
+    const { deps, store } = setup({ mutate: { activities: (out) => ({ semesters: out.semesters.map((s: any) => ({ ...s, industry: [...s.industry, ...s.grad] })) }) } });
+    const run = await startRun(deps, 'u1', sampleInput());
+    await runStage(deps, run, { kind: 'select' });
+    for (const p of PERSONAS) await runStage(deps, run, { kind: 'plan', persona: p });
+    const r = await runStage(deps, run, { kind: 'activities' });
+    expect(r.ok).toBe(false);
+    expect((await store.getSteps(run.id)).find((x) => x.stage === 'activities')!.status).toBe('failed');
+  });
+  it('전용 단계가 끝나기 전에 만든 설명 view 도 다시 불러오면 전용 단계 결과로 합쳐진다 (cached)', async () => {
+    const { deps } = setup();
+    const { run } = await runAll(deps);
+    const again = await runStage(deps, run, { kind: 'explain', term: '3-1' });
+    expect(again.ok && again.cached).toBe(true);
+    expect((again as any).view.activities.industry.length).toBe(1);
   });
 });

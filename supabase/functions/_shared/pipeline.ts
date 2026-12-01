@@ -17,8 +17,8 @@ export interface Deps {
   newId(): string;
   config: { model: string; effort: string };
 }
-export type StageSpec = { kind: 'select' } | { kind: 'plan'; persona: Persona } | { kind: 'explain'; term: string };
-export const stageKey = (s: StageSpec) => (s.kind === 'select' ? 'select' : s.kind === 'plan' ? `plan:${s.persona}` : `explain:${s.term}`);
+export type StageSpec = { kind: 'select' } | { kind: 'plan'; persona: Persona } | { kind: 'activities' } | { kind: 'explain'; term: string };
+export const stageKey = (s: StageSpec) => (s.kind === 'select' ? 'select' : s.kind === 'plan' ? `plan:${s.persona}` : s.kind === 'activities' ? 'activities' : `explain:${s.term}`);
 
 async function sha256Hex(text: string) {
   const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
@@ -84,29 +84,38 @@ export function planView(persona: Persona, out: { path: PathOut; dropped: Droppe
     dropped: out.dropped.map((d) => ({ term: d.semester, id: slugOf(d.course_id), reason: d.reason })),
   };
 }
-export function explainView(term: string, out: any) {
-  const act = (a: any) => ({ id: a.activity_id, name: ACTIVITIES.find((x) => x.activity_id === a.activity_id)?.name ?? a.activity_id, priority: a.priority, purpose: a.purpose });
+const actView = (a: any) => ({ id: a.activity_id, name: ACTIVITIES.find((x) => x.activity_id === a.activity_id)?.name ?? a.activity_id, kind: ACTIVITIES.find((x) => x.activity_id === a.activity_id)?.kind ?? '', priority: a.priority, purpose: a.purpose });
+/** 비교과 단계 결과 -> 학기별 활동. 설명 단계 view 가 이 값을 합쳐서 쓴다. */
+export function activitiesView(out: any) {
+  return { terms: out.semesters.map((s: any) => ({ term: s.semester, industry: s.industry.map(actView), grad: s.grad.map(actView) })) };
+}
+export function explainView(term: string, out: any, acts?: any) {
+  const own = { industry: (out.activities?.industry ?? []).map(actView), grad: (out.activities?.grad ?? []).map(actView) };
+  // 비교과 전용 단계가 끝났으면 그 결과를 쓰고, 없으면(예전 실행) 설명 단계가 만든 활동을 쓴다.
+  const fromStage = acts?.terms?.find((t: any) => t.term === term);
   return {
     term,
     summary: out.summary,
     difference: out.difference_summary,
     courses: out.course_reasons.map((r: any) => ({ persona: r.persona, id: slugOf(r.course_id), why_course: r.why_course, why_you: r.why_you, why_now: r.why_now })),
-    activities: { industry: out.activities.industry.map(act), grad: out.activities.grad.map(act) },
+    activities: fromStage ? { industry: fromStage.industry, grad: fromStage.grad } : own,
   };
 }
-export function viewOf(stage: string, output: any) {
+export function viewOf(stage: string, output: any, acts?: any) {
   if (stage === 'select') return selectView(output);
   if (stage.startsWith('plan:')) return planView(stage.slice(5) as Persona, output);
-  return explainView(stage.slice(8), output);
+  if (stage === 'activities') return activitiesView(output);
+  return explainView(stage.slice(8), output, acts ? activitiesView(acts) : undefined);
 }
 
 // ───────── 진행 상태·재개 ─────────
-export type Progress = { select: string; plan: Record<Persona, string>; explain: Record<string, string> };
+export type Progress = { select: string; plan: Record<Persona, string>; activities: string; explain: Record<string, string> };
 const stat = (steps: StepRecord[], k: string) => steps.find((s) => s.stage === k)?.status ?? 'pending';
 export function progressOf(steps: StepRecord[], terms: string[]): Progress {
   return {
     select: stat(steps, 'select'),
     plan: { industry: stat(steps, 'plan:industry'), grad: stat(steps, 'plan:grad') },
+    activities: stat(steps, 'activities'),
     explain: Object.fromEntries(terms.map((t) => [t, stat(steps, `explain:${t}`)])),
   };
 }
@@ -114,6 +123,7 @@ export function progressOf(steps: StepRecord[], terms: string[]): Progress {
 export function nextStep(steps: StepRecord[], terms: string[]): StageSpec | null {
   if (stat(steps, 'select') !== 'ok') return { kind: 'select' };
   for (const p of PERSONAS) if (stat(steps, `plan:${p}`) !== 'ok') return { kind: 'plan', persona: p };
+  if (stat(steps, 'activities') !== 'ok') return { kind: 'activities' };
   for (const t of terms) if (stat(steps, `explain:${t}`) !== 'ok') return { kind: 'explain', term: t };
   return null;
 }
@@ -136,7 +146,8 @@ export async function runStage(deps: Deps, run: RunRecord, spec: StageSpec): Pro
   const terms: string[] = prepared instanceof Error ? [] : prepared.terms;
   const steps = await deps.store.getSteps(run.id);
   const existing = steps.find((s) => s.stage === key);
-  if (existing?.status === 'ok') return { ok: true, cached: true, step: existing, view: viewOf(key, existing.output), progress: progressOf(steps, terms) };
+  const actsOut = () => steps.find((x) => x.stage === 'activities' && x.status === 'ok')?.output;
+  if (existing?.status === 'ok') return { ok: true, cached: true, step: existing, view: viewOf(key, existing.output, actsOut()), progress: progressOf(steps, terms) };
 
   const started = deps.now();
   const usage: unknown[] = [];
@@ -156,14 +167,18 @@ export async function runStage(deps: Deps, run: RunRecord, spec: StageSpec): Pro
         const fixed = enforcePath(raw, terms, prepared.takenAiIds);
         if (!fixed.path.semesters.some((s) => s.course_ids.length)) throw new StageError('RULES_EMPTY', '학기 규칙을 적용하니 남는 과목이 없습니다. 다시 시도해 주세요.');
         output = fixed;
+      } else if (spec.kind === 'activities') {
+        const paths = { industry: needOk(steps, 'plan:industry').path, grad: needOk(steps, 'plan:grad').path };
+        output = await provider.planActivities({ ...prepared, pool, metadata, paths, semesters: terms });
       } else {
         const paths = { industry: needOk(steps, 'plan:industry').path, grad: needOk(steps, 'plan:grad').path };
-        output = await provider.explainSemester({ ...prepared, pool, metadata, paths, semester: spec.term });
+        // 비교과는 전용 단계가 만들므로 설명 호출에는 활동 목록을 보내지 않는다.
+        output = await provider.explainSemester({ ...prepared, pool, metadata, paths, semester: spec.term, withActivities: false });
       }
     }
     const step = await deps.store.saveStep({ ...base, status: 'ok', output, error: null, latency_ms: deps.now() - started, updated_at: new Date(deps.now()).toISOString() });
     const all = await deps.store.getSteps(run.id);
-    return { ok: true, cached: false, step, view: viewOf(key, output), progress: progressOf(all, terms) };
+    return { ok: true, cached: false, step, view: viewOf(key, output, all.find((x) => x.stage === 'activities' && x.status === 'ok')?.output), progress: progressOf(all, terms) };
   } catch (e) {
     const err = e as StageError & { code?: string; status?: number };
     const error = { code: err.code ?? 'INTERNAL', message: err.message || '알 수 없는 오류', retryable: (err as StageError).retryable ?? true, status: err.status ?? 502 };

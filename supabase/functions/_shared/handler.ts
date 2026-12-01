@@ -32,8 +32,8 @@ export interface HttpOut {
   json: unknown;
 }
 
-/** stage: 'select' | 'plan' | 'explain'. userId 는 JWT 검증을 마친 값이어야 한다. */
-export async function handleStage(deps: Deps, userId: string, stage: 'select' | 'plan' | 'explain', body: any): Promise<HttpOut> {
+/** stage: 'select' | 'plan' | 'activities' | 'explain'. userId 는 JWT 검증을 마친 값이어야 한다. */
+export async function handleStage(deps: Deps, userId: string, stage: 'select' | 'plan' | 'activities' | 'explain', body: any): Promise<HttpOut> {
   try {
     let run;
     if (stage === 'select') {
@@ -54,7 +54,9 @@ export async function handleStage(deps: Deps, userId: string, stage: 'select' | 
         ? ({ kind: 'select' } as const)
         : stage === 'plan'
           ? PERSONAS.includes(body.persona) ? ({ kind: 'plan', persona: body.persona as Persona } as const) : (() => { throw bad('persona 가 올바르지 않습니다.'); })()
-          : isStr(body.term, 5) ? ({ kind: 'explain', term: body.term } as const) : (() => { throw bad('term 이 필요합니다.'); })();
+          : stage === 'activities'
+            ? ({ kind: 'activities' } as const)
+            : isStr(body.term, 5) ? ({ kind: 'explain', term: body.term } as const) : (() => { throw bad('term 이 필요합니다.'); })();
     const r = await runStage(deps, run, spec);
     const terms = prepareRun(run.input).terms;
     if (r.ok) return { status: 200, json: { run_id: run.id, stage: r.step.stage, cached: r.cached, latency_ms: r.step.latency_ms, view: r.view, progress: r.progress, terms } };
