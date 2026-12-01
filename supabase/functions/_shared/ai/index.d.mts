@@ -6,6 +6,7 @@ export interface AiProvider {
   selectCourses(a: any): Promise<any>;
   planPath(a: any): Promise<any>;
   explainSemester(a: any): Promise<any>;
+  planActivities(a: any): Promise<any>;
   chat(a: any): Promise<any>;
 }
 export function createProvider(opts?: {
@@ -18,7 +19,7 @@ export function createProvider(opts?: {
   timeoutMs?: number;
 }): AiProvider;
 export function prepareStudent(a: any): any;
-export const ACTIVITIES: { activity_id: string; name: string; kind: string; purpose: string }[];
+export const ACTIVITIES: { activity_id: string; name: string; kind: string; group?: string; purpose: string; timing?: string; mode?: string; effort?: string; deliverable?: string }[];
 export function buildSelectionRequest(a: any, b?: any): Promise<any>;
 export function buildPlanRequest(a: any, b?: any): Promise<any>;
 export function compactCourse(c: any): any;

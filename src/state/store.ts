@@ -3,7 +3,7 @@ import { useSyncExternalStore } from 'react';
 import type { Persona } from '../data/profiles';
 import type { Field } from '../data/survey';
 import type { PlanItem, Profile, Ref, SeniorPlan } from '../logic/plan';
-import type { ExplainView, PlanView, SelectView } from '../logic/aiPlan';
+import type { ActView, ExplainView, PlanView, SelectView } from '../logic/aiPlan';
 import { emptyAnswers, type Answers, type Result } from '../logic/scoring';
 
 export interface Proposal {
@@ -37,6 +37,8 @@ export interface AiRunState {
   select?: SelectView;
   paths: Partial<Record<Persona, PlanView>>;
   details: Record<string, ExplainView>;
+  /** 비교과 전용 단계 결과 (학기별). 설명 단계 결과와 합쳐서 쓴다 */
+  acts?: Record<string, Record<Persona, ActView[]>>;
   error: { stage: string; message: string; retryable: boolean } | null;
   /** 단계별 걸린 시간(ms, 브라우저에서 잰 값) — 리허설용 */
   timings: Record<string, number>;

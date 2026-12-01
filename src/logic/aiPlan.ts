@@ -34,7 +34,7 @@ export interface AiStageViews {
   details: Record<string, ExplainView | undefined>;
 }
 
-/** AI 비교과 id -> 웹 비교과 slug. 대응이 없는 것(STUDY, SEMINAR, INTERN, TEAM)은 AI 이름·설명을 그대로 쓴다. */
+/** AI 비교과 id -> 웹 비교과 slug. 대응이 없는 것(STUDY, SEMINAR, INTERN, TEAM 등)은 AI 이름·설명을 그대로 쓴다. */
 export const ACT_TO_WEB: Record<string, string> = {
   ACT_HACK: 'hackathon',
   ACT_OSS: 'oss_contrib',
@@ -42,6 +42,13 @@ export const ACT_TO_WEB: Record<string, string> = {
   ACT_CTF: 'ctf',
   ACT_URP: 'intern_lab',
   ACT_PAPER: 'paper_repro',
+  // 활동 목록 v2(27개)에서 웹 예시 활동과 뜻이 같은 것
+  ACT_AI_CONTEST: 'ai_comp',
+  ACT_ALGO: 'icpc',
+  ACT_SERVICE_CONTEST: 'sw_contest',
+  ACT_MAKER: 'maker',
+  ACT_STARTUP: 'startup',
+  ACT_INDUSTRY_PROJECT: 'sanhak_co',
 };
 
 const trimEnd = (s: string) => s.replace(/\s+$/, '');
