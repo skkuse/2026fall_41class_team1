@@ -1,7 +1,7 @@
 -- generated from ../db/courses_2026_gls.csv (76 rows)
 insert into public.courses (roadmap_version, name, category, course_code, name_en, credits, gls_years, roadmap_year, roadmap_term, field_main, modifier, input_method, source, collected_at, note, description, description_source, homepage_offered) values
-  ('2026', '프로그래밍기초와실습(C)', '교양', null, null, null, null, 1, 1, null, null, 'manual', '2026 로드맵 이미지', null, 'DS/교양', null, null, null),
-  ('2026', '공학컴퓨터프로그래밍(C++)', '교양', null, null, null, null, 1, 2, null, null, 'manual', '2026 로드맵 이미지', null, 'DS/교양', null, null, null),
+  ('2026', '프로그래밍기초와실습(C)', '교양', 'DASF004', null, 3, null, 1, 1, null, null, 'manual', '2026 로드맵 이미지 + GLS 2026-2 수업계획서 목록(학수번호·학점, 2026-12-01 직접 조회)', null, 'DS/교양', null, null, null),
+  ('2026', '공학컴퓨터프로그래밍(C++)', '교양', 'DASF003', null, 3, null, 1, 2, null, null, 'manual', '2026 로드맵 이미지 + GLS 2026-2 수업계획서 목록(학수번호·학점, 2026-12-01 직접 조회)', null, 'DS/교양', null, null, null),
   ('2026', '자료구조개론', '기초필수', 'SWE2015', 'Data Structures', 3, '2', 1, 2, null, null, 'crawl', '2026 로드맵 이미지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', null, null, null, null),
   ('2026', '시스템프로그램', '기초필수', 'SWE2001', 'System Program', 3, '2', 2, 1, null, null, 'crawl', '2026 로드맵 이미지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', null, null, null, null),
   ('2026', '알고리즘개론', '기초필수', 'SWE2016', 'Algorithms', 3, '2', 2, 2, null, null, 'crawl', '2026 로드맵 이미지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', null, null, null, null),
@@ -18,7 +18,7 @@ insert into public.courses (roadmap_version, name, category, course_code, name_e
   ('2026', '문제해결', '전공심화', 'SWE2026', 'Problem Solving Techniques', 3, '2', 2, 1, null, 'common', 'crawl', '2026 로드맵 이미지 + 교과목 커버리지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', null, null, null, null),
   ('2026', '오토마타', '전공심화', 'SWE2003', 'Automata', 3, '2-4', 2, 2, null, 'theory', 'crawl', '2026 로드맵 이미지 + 교과목 커버리지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', null, null, null, null),
   ('2026', '소프트웨어세미나', '전공심화', 'SWE3018', 'Seminar in Software', 1, '3-4', 3, null, null, 'common', 'crawl', '2026 로드맵 이미지 + 교과목 커버리지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', '3학년 1·2학기에 걸쳐 표시', null, null, null),
-  ('2026', '컴퓨터공학세미나', '전공심화', null, null, null, null, 3, null, null, 'common', 'manual', '2026 로드맵 이미지 + 교과목 커버리지', null, 'CSE-C/L; 3학년 1·2학기에 걸쳐 표시', null, null, null),
+  ('2026', '컴퓨터공학세미나', '전공심화', 'CSE3036', null, 1, null, 3, null, null, 'common', 'manual', '2026 로드맵 이미지 + 교과목 커버리지 + GLS 2026-2 수업계획서 목록(학수번호·학점, 2026-12-01 직접 조회)', null, 'CSE-C/L; 3학년 1·2학기에 걸쳐 표시', null, null, null),
   ('2026', '확률과랜덤프로세스', '전공심화', 'SWE3026', 'Probability and Random Process', 3, '3', 3, 1, 'A', null, 'crawl', '2026 로드맵 이미지 + 교과목 커버리지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', null, null, null, null),
   ('2026', '정보보호개론', '전공심화', 'SWE3025', 'Computer Security', 3, '3', 3, 2, 'X', null, 'crawl', '2026 로드맵 이미지 + 교과목 커버리지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', '학석공통에도 같은 이름 있음 (SWE·ESW)', null, null, null),
   ('2026', '실시간시스템개론', '전공심화', 'SWE3060', 'Introduction to Real-Time Systems', 3, '3-4', 3, 2, 'S', null, 'crawl', '2026 로드맵 이미지 + 교과목 커버리지 + GLS 교육과정', '2026-11-24T08:37:27.784764+00:00', null, null, null, null),

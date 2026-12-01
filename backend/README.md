@@ -27,7 +27,7 @@ backend/
 │  ├─ migrate_courses_field_asxw.sql     # 이미 만든 courses 표의 분야 코드 E→S, C→X (웹 마이그레이션과 같은 내용)
 │  ├─ graduation_requirements.csv/.sql   # 학과 졸업평가 요건 (원전공·복수전공, 학번/진입 시기별 11개 규칙) + Supabase 표 만들기·넣기
 │  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
-│  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73/76
+│  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73, 나머지 3과목은 GLS 수업계획서 목록에서 직접 확인 (76/76)
 └─ crawler/
    ├─ requirements.txt
    ├─ course_names.py          # 과목명 비교 규칙 (띄어쓰기·괄호 무시, 네트웍=네트워크 등)
@@ -66,7 +66,7 @@ backend/
 |---|---|---|
 | `name`, `category`, `roadmap_year`, `roadmap_term` | 로드맵 이미지 | |
 | `field_main`, `modifier` | 팀 분류 (노션) | 분야 코드 **A/S/W/X** (A AI·빅데이터, S 시스템, W Web·앱, X 보안). 1128 회의 확정에 따라 12/1 에 E→S, C→X 로 바꿈 |
-| `course_code`, `credits` | 학과 홈페이지 | 홈페이지에 없던 3과목은 GLS 2026-2 수업계획서 목록에서 학수번호를 직접 확인 (12/1): 프로그래밍기초와실습(C) DASF004, 공학컴퓨터프로그래밍(C++) DASF003, 컴퓨터공학세미나 CSE3036. 이 3과목은 학점이 비어 있다 |
+| `course_code`, `credits` | 학과 홈페이지 | 홈페이지에 없던 3과목은 GLS 2026-2 수업계획서 목록에서 학수번호를 직접 확인 (12/1): 프로그래밍기초와실습(C) DASF004, 공학컴퓨터프로그래밍(C++) DASF003, 컴퓨터공학세미나 CSE3036. 이 3과목의 학점(3·3·1)도 같은 목록에서 확인해 `courses_2026_gls.csv` 에 적었다 (`courses_2026_upsert.sql` 에는 학점이 없다. Supabase 에는 12/1 에 직접 넣음. DB 를 새로 만들면 이 파일 값으로 채울 것) |
 | `description` | 학과 홈페이지 교과목 개요 | `description_source` 에 읽은 페이지 주소 |
 | `homepage_offered` | 학과 홈페이지 개설여부 (Yes/No) | 원본 값 그대로, 바꾸지 않는다. 2026-1·2026-2 계획서가 있는 58과목이 모두 Yes 였고 No 는 없었다 → '2026학년도 개설' 로 보인다 (확정 아님) |
 | `offered_status`, `offered_term`, `offered_source` | GLS 수업계획서 (그 학기) | 기준 학기의 계획서가 있으면 confirmed, 없으면 not_offered. 아래 '개설여부' 절 |
