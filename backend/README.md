@@ -27,7 +27,7 @@ backend/
 │  ├─ prereqs_2026-2_premapping.csv / _report.txt  # 2026-2 수업계획서 선이수과목 원문 (도구 결과 그대로)
 │  ├─ activities_undergrad.csv/.json     # 비교과: 학생성공센터 비교과 가이드 학부 대상·진행 중·마감 전 프로그램 (AI팀 입력용)
 │  ├─ migrate_courses_field_asxw.sql     # 이미 만든 courses 표의 분야 코드 E→S, C→X (웹 마이그레이션과 같은 내용)
-│  ├─ graduation_summary.csv/.sql        # 졸업요건 요약 (웹 getGraduationRequirement 형식, 원전공 학번 구간별 4줄). 값은 graduation_requirements 에서
+│  ├─ graduation_summary.csv/.sql        # 졸업요건 요약 (웹 graduation_requirements 형식, 24학번 이후 1줄, 과목 수). build_graduation_summary.py 로 만듦
 │  ├─ graduation_requirements.csv/.sql   # 학과 졸업평가 요건 (원전공·복수전공, 학번/진입 시기별 11개 규칙) + Supabase 표 만들기·넣기
 │  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
 │  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73, 나머지 3과목은 GLS 수업계획서 목록에서 직접 확인 (76/76)
@@ -37,6 +37,7 @@ backend/
    ├─ to_sql.py                # courses 형식 CSV → Supabase INSERT/UPSERT 문 (--catalog 로 학점·개요 채움)
    ├─ offered_status.py        # 수업계획서 결과 → 학기별 개설여부 CSV·SQL (courses_offered_<학기>.*)
    ├─ export_supabase.py       # Supabase courses·course_prerequisites → supabase_*.json (anon 키로 읽기만)
+   ├─ build_graduation_summary.py  # graduation_summary.csv/.sql 만들기 (24학번 이후 1줄)
    ├─ privacy.py               # 저장 전 개인정보 검사 (이메일·전화번호·학번 모양) — 공용
    ├─ gls/
    │  ├─ gls_curriculum.py     # GLS 교육과정 표 읽기 (사람이 직접 로그인, 결과 파일만 저장)
@@ -150,20 +151,19 @@ backend/
 
 ### 요약 표 `graduation_summary` (웹 형식)
 
-웹(`getGraduationRequirement`)이 읽는 형식에 맞춘 요약이다 (12/1 웹 요청). 상세 표 `graduation_requirements` 는 그대로 두고, 그 값을 원전공 학번 구간별 한 줄로 묶었다. 세부 조건(지정 과목, 최소 학점, 면제)은 상세 표에만 있으므로 `rule_ids` 로 이어 본다.
+웹 마이그레이션 `20261201000400_graduation_requirements.sql` 과 같은 열로 맞춘 요약이다 (12/1 팀 결정에 따라 24학번 이후 1줄). 표 이름만 `graduation_summary` 로 했다 (`graduation_requirements` 는 위 상세 규칙 표 이름이라 겹치지 않게). 세부 조건(지정 과목, 최소 학점, 면제)은 상세 표 `graduation_requirements` 에만 있다.
 
-| summary_id | 학번 | core / advanced (학점) | foundation_included | internship_required | 졸업평가 근거 (지침 제3조) |
+| entry_year_from | entry_year_to | core_required | foundation_included | advanced_required | internship_required |
 |---|---|---|---|---|---|
-| `major_~2016` | ~2016 | 33 / 21 | true | false | 1호 |
-| `major_2017-2021` | 2017~2021 | 33 / 21 | true | true | 2호 |
-| `major_2022-2023` | 2022~2023 | 33 / 21 | true | true | 3호 |
-| `major_2024~` | 2024~ | 33 / 21 | true | true | 3호·6호 |
+| 24 | (없음) | 7 | true | 11 | true |
 
-- `core_required`·`advanced_required` = 전공코어·전공심화 최소 이수**학점**. 출처: GLS 학적/개인영역 > 졸업자가진단 > 졸업요건충족현황조회 기준학점 (2022학번 화면으로 12/1 확인: 심화 21, 코어 33, 실험실습 2, 전공 합계 56, 졸업 130). 학번과 관계없이 같은 기준학점이라고 백엔드 담당이 확인해 모든 줄에 같은 값을 넣었다.
-- `foundation_included` = `core_required` 에 전공코어 기초필수 4과목 학점이 포함돼 있는지 (웹 요청의 'core_required(전공코어 총수, 기초필수 4개 포함)' 뜻). 코어 33 = 기초필수 4과목 12 + 전공코어 7과목 21 이라 true 로 봤다 (2026 로드맵 과목 학점으로 계산).
-- `internship_required` = 졸업평가 인턴십이 필요한지.
-- 참고: 2025학년도 학위과정별 학점이수표(학교 홈페이지 > 대학현황 > 요람, [ibook](https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY) 229~230쪽)는 소프트웨어학과 단일전공 전공코어 21·전공심화 33학점으로 GLS 와 반대로 적혀 있다. 팀은 요람 오기로 본다 (학과 확인은 안 됨).
-- 복수전공은 진입 학기 기준이라 학번 구간 형식에 넣지 않았다 (상세 표에 있음).
+- 학번은 뒤 2자리 (24 = 2024학번). `entry_year_to` 가 비어 있으면 상한 없음.
+- `core_required`·`advanced_required` = 전공코어·전공심화 이수 **과목 수**. 팀 결정(코어 7, 심화 11)이고, 2025학년도 학위과정별 학점이수표(요람 229~230쪽, [ibook](https://ibook.skku.edu/Viewer/9Z7PQRUQAWJY))의 전공코어 21·전공심화 33학점을 3학점 과목으로 나눈 값과 같다.
+- `foundation_included` = 기초필수 4과목(SWE2015, SWE2001, SWE2016, SWE3005)이 코어 7개에 포함된다 (팀 결정, 확정). 자유 선택 코어 = 7 - 4 = 3.
+- `internship_required` = 졸업평가 인턴십이 필요한지 (true/false). 웹 마이그레이션은 글자(text)였지만 백엔드 담당 판단으로 true/false 로 바꿨다. 인턴십 내용은 `notes` 와 상세 표 `intern_major_2022~` 에 있다.
+- 참고: GLS 학적/개인영역 > 졸업자가진단 > 졸업요건충족현황조회의 기준학점은 코어 33·심화 21학점으로 학점이수표와 반대다. 학과 확인이 필요하다.
+- 만들기: `cd backend/crawler && python build_graduation_summary.py ../db` (상세 표에 근거 규칙이 있는지 확인한 뒤 CSV·SQL 을 쓴다)
+- 예전 4줄 형식(학번 구간별, 학점 기준)과 열이 달라서 SQL 은 표를 지우고 다시 만든다.
 
 ## 1. Supabase 에 테이블 만들기 (처음 한 번)
 
@@ -177,7 +177,7 @@ backend/
 6. 새 query 에 `db/course_prerequisites_2026.sql` 내용을 붙여 넣고 **Run** → 마지막 줄 결과가 30 이면 정상 (선수과목 30쌍)
 - 이미 표를 만든 DB 라면 먼저 `db/migrate_courses_field_asxw.sql` 을 한 번 실행해 분야 코드 제약을 A/S/W/X 로 바꾼다 (안 하면 4번 upsert 가 S·X 값에서 실패한다).
 7. 새 query 에 `db/graduation_requirements.sql` 내용을 붙여 넣고 **Run** → `graduation_requirements` 표 생성 + 11행. 확인: `select count(*) from public.graduation_requirements;` → 11
-   이어서 `db/graduation_summary.sql` 을 **Run** → `graduation_summary` 표 생성 + 4행 (마지막 줄 결과 4)
+   이어서 `db/graduation_summary.sql` 을 **Run** → `graduation_summary` 표 생성 + 1행 (마지막 줄 결과 1)
 8. 새 query 에 `db/courses_offered_2026-2.sql` 내용을 붙여 넣고 **Run** → 마지막 줄 결과가 confirmed 36 / not_offered 40 이면 정상 (2026-2 개설여부)
 
 - `courses_2026_upsert.sql` 은 `roadmap_2026_with_homepage.csv` 에서 만든다: `cd backend/crawler && python to_sql.py ../db/roadmap_2026_with_homepage.csv --catalog ../db/homepage_courses_all.json > ../db/courses_2026_upsert.sql`
