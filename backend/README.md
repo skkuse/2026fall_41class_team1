@@ -21,6 +21,7 @@ backend/
 │  ├─ prereqs_2026-1_premapping.csv / _report.txt  # 2026-1 수업계획서 선이수과목 원문 (도구 결과 그대로)
 │  ├─ prereqs_2026-2_premapping.csv / _report.txt  # 2026-2 수업계획서 선이수과목 원문 (도구 결과 그대로)
 │  ├─ activities_undergrad.csv/.json     # 비교과: 학생성공센터 비교과 가이드 학부 대상·진행 중·마감 전 프로그램 (AI팀 입력용)
+│  ├─ migrate_courses_field_asxw.sql     # 이미 만든 courses 표의 분야 코드 E→S, C→X (웹 마이그레이션과 같은 내용)
 │  ├─ graduation_requirements.csv/.sql   # 학과 졸업평가 요건 (원전공·복수전공, 학번/진입 시기별 11개 규칙) + Supabase 표 만들기·넣기
 │  ├─ seed_courses_2026.csv/.sql         # 로드맵 이미지에서 옮긴 76과목 원본 (학수번호 없음)
 │  └─ courses_2026_gls.csv/.sql          # 같은 76과목을 GLS 열 형식(영문명·GLS 학년 포함)으로. 11/24 GLS 결과(56)에 홈페이지 학수번호를 채워 73/76
@@ -60,7 +61,7 @@ backend/
 | 칸 | 출처 | 비고 |
 |---|---|---|
 | `name`, `category`, `roadmap_year`, `roadmap_term` | 로드맵 이미지 | |
-| `field_main`, `modifier` | 팀 분류 (노션) | 지금 값은 A/E/W/C. 1128 회의에서 분야 코드를 **A/S/W/X** 로 확정했으므로 바꿔야 한다 (E→S, C→X) |
+| `field_main`, `modifier` | 팀 분류 (노션) | 분야 코드 **A/S/W/X** (A AI·빅데이터, S 시스템, W Web·앱, X 보안). 1128 회의 확정에 따라 12/1 에 E→S, C→X 로 바꿈 |
 | `course_code`, `credits` | 학과 홈페이지 | 못 찾은 3과목: 프로그래밍기초와실습(C)·공학컴퓨터프로그래밍(C++) (교양), 컴퓨터공학세미나 |
 | `description` | 학과 홈페이지 교과목 개요 | `description_source` 에 읽은 페이지 주소 |
 | `homepage_offered` | 학과 홈페이지 개설여부 (Yes/No) | 홈페이지에 기준 설명이 없어 `offered_status` 에는 반영하지 않음. 2026-1·2026-2 계획서가 있는 58과목이 모두 Yes 였고 No 는 없었다 → '2026학년도 개설' 로 보인다 (확정 아님) |
@@ -111,6 +112,7 @@ backend/
 4. 새 query 에 `db/courses_2026_upsert.sql` 내용을 붙여 넣고 **Run** → `courses` 에 로드맵 76행 (학수번호·학점·개요 73행)
 5. 확인: 새 query 에 `select count(*) from public.courses;` 를 Run 해서 76 이 나오면 정상. 왼쪽 **Table Editor** → `courses` 에서 표로 봐도 된다
 6. 새 query 에 `db/course_prerequisites_2026.sql` 내용을 붙여 넣고 **Run** → 마지막 줄 결과가 30 이면 정상 (선수과목 30쌍)
+- 이미 표를 만든 DB 라면 먼저 `db/migrate_courses_field_asxw.sql` 을 한 번 실행해 분야 코드 제약을 A/S/W/X 로 바꾼다 (안 하면 4번 upsert 가 S·X 값에서 실패한다).
 7. 새 query 에 `db/graduation_requirements.sql` 내용을 붙여 넣고 **Run** → `graduation_requirements` 표 생성 + 11행. 확인: `select count(*) from public.graduation_requirements;` → 11
 
 - `courses_2026_upsert.sql` 은 `roadmap_2026_with_homepage.csv` 에서 만든다: `cd backend/crawler && python to_sql.py ../db/roadmap_2026_with_homepage.csv --catalog ../db/homepage_courses_all.json > ../db/courses_2026_upsert.sql`

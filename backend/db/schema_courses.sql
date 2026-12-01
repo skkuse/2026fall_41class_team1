@@ -15,8 +15,8 @@ create table if not exists public.courses (
   gls_years        text,                                      -- GLS 이수학년 표기 그대로 (예: '3-4')
   roadmap_year     smallint check (roadmap_year between 1 and 4),
   roadmap_term     smallint check (roadmap_term in (1, 2)),   -- 비어 있으면 두 학기 모두에 걸친 과목
-  field_main       text check (field_main in ('A','E','W','C')),  -- 주 분야: A AI·데이터 / E 시스템 / W 서비스 / C 보안
-  field_sub        text check (field_sub  in ('A','E','W','C')),  -- 보조 분야 (선택)
+  field_main       text check (field_main in ('A','S','W','X')),  -- 주 분야: A AI·빅데이터 / S 시스템 / W Web·앱 / X 보안 (1128 회의 확정)
+  field_sub        text check (field_sub  in ('A','S','W','X')),  -- 보조 분야 (선택)
   modifier         text check (modifier in ('common','theory')),  -- 분야가 아닌 과목: 공통·진로 / 이론
   offered_status   text not null default 'unconfirmed'
                      check (offered_status in ('confirmed','unconfirmed','not_offered')),  -- 개설 확인 / 미확인 / 미개설
