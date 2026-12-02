@@ -1,4 +1,5 @@
-import { useEffect } from 'react';
+import { useEffect, useSyncExternalStore } from 'react';
+import { flushUserState, getSyncError, subscribeSyncError } from './lib/supabase';
 import { Navigate, Route, Routes, useLocation, useNavigationType } from 'react-router-dom';
 import { useApp } from './state/store';
 import Intro from './screens/Intro';
@@ -43,6 +44,8 @@ function Need({ result, plan, children }: { result?: boolean; plan?: boolean; ch
 }
 
 export default function App() {
+  const syncError = useSyncExternalStore(subscribeSyncError, getSyncError);
+  const user = useApp((s) => s.user);
   const location = useLocation();
   const navType = useNavigationType();
   // 화면이 바뀔 때마다 새로 그려서 들어오는 모션을 준다. 뒤로 가기는 반대 방향.
@@ -51,6 +54,12 @@ export default function App() {
   return (
     <div className="app">
       <ScrollTop />
+      {syncError && (
+        <aside role="alert" style={{ padding: '12px 16px', background: '#fff3e0', color: '#794300', fontSize: 14 }}>
+          {syncError}{' '}
+          {user && <button className="btn-link" onClick={() => void flushUserState().catch(() => undefined)}>저장 다시 시도</button>}
+        </aside>
+      )}
       <div key={location.pathname} className={motion}>
       <Routes location={location}>
         <Route path="/" element={<Intro />} />

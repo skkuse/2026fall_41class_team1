@@ -40,6 +40,9 @@ export interface AiRunState {
   error: { stage: string; message: string; retryable: boolean } | null;
   /** 단계별 걸린 시간(ms, 브라우저에서 잰 값) — 리허설용 */
   timings: Record<string, number>;
+  /** 지금 기다리는 단계와 시작 시각(ms) — 기다리는 화면 안내용 */
+  stage?: string;
+  stageAt?: number;
 }
 
 export interface AppState {
