@@ -29,7 +29,7 @@
 | `course_prerequisites` | 선수과목 짝 | 30 | `db/course_prerequisites_2026.sql` → 사본 `db/supabase_course_prerequisites.json` |
 | `course_tags` | 과목 태그 (만들어만 둠) | 0 | `db/schema_courses.sql` |
 | `graduation_requirements` | 학과 졸업평가 지침의 상세 규칙 (원전공 8 · 복수전공 3) | 11 | `db/graduation_requirements.csv/.sql` |
-| `graduation_summary` | 졸업요건 요약, 웹 형식 (24학번 이후 · 코어 7 · 심화 11 · 인턴십 true) | 1 | `db/graduation_summary.csv/.sql` |
+| `graduation_summary` | 졸업요건 요약, 웹 형식. 원전공 학번 구간별 (~16 / 17~21 / 22~23: 코어 11·심화 7 · 24~: 코어 7·심화 11) | 4 | `db/graduation_summary.csv/.sql` |
 
 - 모두 누구나 **읽기만** 할 수 있다 (RLS). 고치는 건 대시보드 SQL Editor 나 백엔드 담당이 한다.
 - `courses` 의 `lean`, `ten_k`, `subs`, `why`, `short_text` 다섯 칸은 웹팀이 만든 값이다 (`jiwon/integration` 의 `supabase/migrations/20261201000200`·`…0300`, 12/2 적용). 62과목에 채워져 있다.
@@ -79,7 +79,7 @@
 | `db/prereqs_2026_mapping.csv` | 선이수과목 원문 → 과목 연결 (연결 30 / 제외 13, 줄마다 이유) |
 | `db/courses_2026_gls.csv` | 76과목 GLS 열 형식. 11/24 GLS 결과(56)에 홈페이지 학수번호를 붙였고(73), 크롤링으로 못 찾은 3과목(프로그래밍기초와실습, 공학컴퓨터프로그래밍, 컴퓨터공학세미나)의 학수번호·학점은 GLS 수업계획서 목록에서 직접 확인해 입력 (`source` 칸에 표시) |
 | `db/graduation_requirements.csv` | 학과 졸업평가 지침 PDF 를 학번별 규칙 11줄로 옮김 |
-| `db/graduation_summary.csv` | 졸업요건 요약 1줄. 값은 `crawler/build_graduation_summary.py` 안에 적혀 있다 |
+| `db/graduation_summary.csv` | 졸업요건 요약 4줄 (학번 구간별). 값은 `crawler/build_graduation_summary.py` 안에 적혀 있다. 24학번 이후는 팀 결정, 24학번 전은 GLS 기준학점으로 백엔드 담당이 정함 |
 
 ### ④ Supabase 에 넣는 SQL — 위 CSV 에서 만든 실행용 파일
 
@@ -90,7 +90,7 @@
 | `db/course_prerequisites_2026.sql` | 선수과목 30쌍 넣기 |
 | `db/courses_offered_2026-2.sql` | 2026-2 개설여부 넣기 |
 | `db/graduation_requirements.sql` | 졸업평가 상세 11줄 표 만들기·넣기 |
-| `db/graduation_summary.sql` | 졸업요건 요약 1줄 표 만들기·넣기 |
+| `db/graduation_summary.sql` | 졸업요건 요약 4줄 표 만들기·넣기 |
 | `db/courses_2026_gls.sql` | `courses_2026_gls.csv` 를 넣는 SQL |
 | `db/migrate_courses_field_asxw.sql` | 분야 코드 E→S, C→X (Supabase 에는 이미 적용됨) |
 
@@ -110,7 +110,7 @@
 | 채팅·AI 추천 기록 | AI 함수가 쓴다 | `chat_logs`, `recommendation_*` |
 | 과목 목록 — 웹 화면 | **안 읽는다** | 빌드할 때 `scripts/build-catalog.mjs` 가 만든 `catalog.generated.json` |
 | 과목 목록 — AI 함수 | **안 읽는다** | 함수 안의 `ai-data.generated.ts` |
-| 졸업요건 | **안 읽는다** | 웹 코드의 상수 (`src/data/graduation.ts`, 코어 7·심화 11). `graduation_summary` 와 값은 같다 |
+| 졸업요건 | **안 읽는다** | 웹 코드의 상수 (`src/data/graduation.ts`, AI 는 같은 내용의 `graduation.generated.ts`). 24학번 이후만 있고 값은 `graduation_summary` 의 24~ 줄과 같다. 학번 선택지도 24~26 으로 코드에 박혀 있다 |
 | 비교과 | **안 읽는다** | AI 코드 안의 활동 종류 목록과 웹 코드의 예시 활동 (실제 공고 아님) |
 
 그래서 **Supabase 의 과목 데이터를 웹·AI 에 넣는 길은 깃 파일뿐**이고, 그 파일이 ① Supabase 사본이다.
@@ -138,6 +138,8 @@
 ## 7. 아직 남은 것
 
 - [ ] 웹 빌드 입력을 `supabase_courses.json` 으로 바꾸기 (웹팀)
+- [ ] 웹·AI 가 `graduation_summary` 를 읽게 바꾸고 학번 선택지 넓히기 (웹팀·AI팀, 두 파일 모두)
+- [ ] 24학번 전후로 코어·심화 양이 반대인 것 학과 확인 (팀)
 - [ ] 비교과 방향 결정 (활동 종류 / 실제 공고 / 둘 다) → 정해지면 Supabase 표 만들기 (백엔드)
 - [ ] Supabase 사본 다시 만들기 (웹 전용 칸 5개 포함) (백엔드)
 - [ ] `courses_2026_upsert.sql` 에 3과목 학점이 없다 → DB 를 새로 만들면 `courses_2026_gls.csv` 값으로 채워야 함 (백엔드)
