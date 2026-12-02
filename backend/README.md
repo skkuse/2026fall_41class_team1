@@ -5,7 +5,7 @@
 KingoZeta 교과 추천에 쓰는 교과목 DB 를 Supabase 에 만들고, 학과 홈페이지(cse.skku.edu) 교육과정에서 학수번호·학점·개설 여부·교과목 개요를 채운다.
 로그인이 필요한 교내 시스템(GLS)은 자동·주기 수집하지 않는다. GLS 는 필요할 때 사람이 직접 로그인해서 한 번 읽는 도구(`gls/`)만 둔다.
 
-**지금 기준 교과목 파일은 `db/supabase_courses.json` 이다** (Supabase `courses` 76행 사본: 학수번호 76/76, 학점, 2026-2 개설여부, 출처 포함). 웹·AI 가 가져다 쓰도록 만든 파일이다 (임시 방식. 12/2 기준 웹은 아직 예전 `roadmap_2026_with_homepage.json` 을 쓴다. [`DATA.md`](./DATA.md) 4절). `db/roadmap_2026_with_homepage.*` 는 이 사본을 만들기 전의 재료다.
+**지금 기준 교과목 데이터는 Supabase `courses` 이고, 깃 사본은 `db/supabase_courses.json` 이다** (76행: 학수번호 76/76, 학점, 2026-2 개설여부, 출처 포함). 웹·AI 는 빌드할 때 Supabase 에서 직접 받는다 ([`DATA.md`](./DATA.md) 4절). `db/roadmap_2026_with_homepage.*` 는 이 데이터를 만들기 전의 재료다.
 
 **추천에 쓰는 개설여부는 `courses.offered_status` 다** (2026-2 기준: confirmed 36 / not_offered 40). `homepage_offered` 는 학과 홈페이지 원본 값(학년도 전체 기준)이라 추천 필터로 쓰지 않는다. 자세한 내용은 아래 '개설여부' 절.
 

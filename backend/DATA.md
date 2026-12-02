@@ -9,9 +9,9 @@
 **완성본은 Supabase, 깃은 그 재료·기록·백업이다.**
 
 ```
-크롤링 결과 ─┐
-             ├─> 깃 CSV ─> 깃 SQL ─> Supabase (완성본) ─> Supabase 사본 (깃 JSON) ─> 웹·AI 빌드
-사람이 입력 ─┘
+크롤링 결과 ─┐                                        ┌─> 웹·AI 빌드 (빌드할 때 받기, 4절)
+             ├─> 깃 CSV ─> 깃 SQL ─> Supabase (완성본) ┤
+사람이 입력 ─┘                                        └─> Supabase 사본 (깃 JSON, 기록·백업)
 ```
 
 - 과목·선수과목·졸업요건의 최종 값은 Supabase 에 있다.
@@ -54,7 +54,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| ⭐ `db/supabase_courses.json` | Supabase `courses` 76행. **웹·AI 가 과목 데이터를 가져갈 파일 (임시 방식, 4절)** |
+| ⭐ `db/supabase_courses.json` | Supabase `courses` 76행. 백엔드 기록·백업용 (웹은 같은 형식으로 Supabase 에서 직접 받는다, 4절) |
 | ⭐ `db/supabase_course_prerequisites.json` | Supabase `course_prerequisites` 30쌍 (`course_id` 는 위 파일의 `id`) |
 
 - 12/1 22:36 에 만든 사본이라 2-1 의 웹 전용 칸 다섯 개는 없다. 다시 만드는 법은 README 'Supabase 사본' 절.
@@ -100,24 +100,30 @@
 |---|---|
 | `db/seed_courses_2026.sql` | 학수번호 없는 예전 시드 SQL. 지금은 넣지 않아도 된다 (원본 `seed_courses_2026.csv` 는 ③에서 계속 씀) |
 
-## 4. 웹·AI 는 어떤 데이터를 쓰나 (12/2 기준, 임시)
+## 4. 웹·AI 는 어떤 데이터를 쓰나 (12/2 15시 이후)
 
-> **임시 구조다.** 웹·AI 가 과목 데이터를 Supabase 에서 직접 읽지 않고 깃 파일(사본)로 가져가는 것은 발표 일정 때문에 당장 쓰는 방식이고, 최종 구조가 아니다. 웹·AI 가 Supabase 에서 직접 읽게 바뀌면 이 절과 ① Supabase 사본의 역할(백업만 남음)이 바뀐다.
+12/2 부터 웹·AI 는 과목·선수과목·개설여부·졸업요건을 **빌드할 때 Supabase 에서 받아서** 쓴다 (실시간으로 읽지는 않는다).
 
-| 데이터 | Supabase 에서 읽나 | 실제로 쓰는 것 |
+| 데이터 | 어디서 | 방식 |
 |---|---|---|
-| 로그인, 검사 결과·플랜 저장 | 읽고 쓴다 | `user_state`, `plans` |
-| 채팅·AI 추천 기록 | AI 함수가 쓴다 | `chat_logs`, `recommendation_*` |
-| 과목 목록 — 웹 화면 | **안 읽는다** | 빌드할 때 `scripts/build-catalog.mjs` 가 만든 `catalog.generated.json` |
-| 과목 목록 — AI 함수 | **안 읽는다** | 함수 안의 `ai-data.generated.ts` |
-| 졸업요건 | **안 읽는다** | 웹 코드의 상수 (`src/data/graduation.ts`, AI 는 같은 내용의 `graduation.generated.ts`). 24학번 이후만 있고 값은 `graduation_summary` 의 24~ 줄과 같다. 학번 선택지도 24~26 으로 코드에 박혀 있다 |
-| 비교과 | **안 읽는다** | AI 코드 안의 활동 종류 목록과 웹 코드의 예시 활동 (실제 공고 아님) |
+| 로그인, 검사 결과·플랜 저장 | Supabase `user_state`, `plans` | 웹이 실시간으로 읽고 쓴다 |
+| 채팅·AI 추천 기록 | Supabase `chat_logs`, `recommendation_*` | AI 함수가 실시간으로 쓴다 |
+| 과목·선수과목·개설여부 | Supabase `courses`, `course_prerequisites` | **빌드할 때 받는다.** 웹 `scripts/pull-supabase-data.mjs` 가 받아 `scripts/data/supabase_*.json` 으로 저장 → `build-catalog.mjs` 가 웹 목록(`catalog.generated.json`), `build-ai-data.mjs` 가 AI 데이터(`ai-data.generated.ts`)를 만든다 |
+| 졸업요건 | Supabase `graduation_summary` | **빌드할 때 받는다.** `build-catalog.mjs` 가 웹 `src/data/graduation.ts` 의 생성 구역을 채우고, AI 는 그 복사본(`graduation.generated.ts`)을 쓴다. 서비스 대상은 24학번 이후 그대로(학번 선택지 24~26) |
+| 비교과 | Supabase 안 씀 | AI 코드 안의 활동 종류 목록과 웹 코드의 예시 활동 (실제 공고 아님) |
+| 웹 전용 문구 (추천 이유 등) | 웹 `scripts/data/web-extra.json` | Supabase `courses` 의 웹 전용 칸 5개와 같은 내용이지만 빌드는 아직 이 파일을 쓴다 |
 
-그래서 **Supabase 의 과목 데이터를 웹·AI 에 넣는 길은 깃 파일뿐**이고, 그 파일이 ① Supabase 사본이다.
+**반영된 곳:** 은수 님 사이트 저장소 `eunsucho/kingozeta-web` main 8999513 (사이트 배포 12/2 15:17), AI 함수 4개 버전 3 (12/2 15:23 배포, 같은 코드). 팀 저장소 `jiwon/integration` 에는 아직 없다.
 
-**지금 상태:** 웹의 빌드 스크립트는 이 브랜치의 예전 커밋(1e582cf)에서 복사해 간 `roadmap_2026_with_homepage.json`·`prereqs_2026_mapping.csv` 를 읽는다. 그래서 웹에는 2026-2 개설여부(개설 36 / 미개설 40)와 직접 확인한 3과목 학수번호가 빠져 있다. 빌드 입력을 `supabase_courses.json` 으로 바꾸면 반영된다 (웹팀 작업).
+**Supabase 데이터를 바꾼 뒤 사이트·AI 에 반영하는 순서**
 
-**백엔드 제안 (임시):** 발표(12/11) 전에는 사본 방식을 유지하고, Supabase 에서 직접 읽는 구조는 그 뒤 개선 과제로 둔다. 웹·AI 가 Supabase 에서 직접 읽게 바꾸려면 두 쪽 코드를 모두 고쳐야 하고, 과목 데이터는 학기에 한 번 바뀌는 정도라 실시간으로 읽을 필요가 크지 않다. 팀 확인 필요.
+1. 사이트 저장소에서 `npm run data:refresh` (Supabase 에서 받기 → 웹 데이터 → AI 데이터, `.env` 의 주소·anon 키 사용)
+2. `npm test` → 빌드 → `gh-pages` 배포 (사이트 저장소 담당)
+3. 같은 코드로 AI 함수 다시 배포: `npx supabase functions deploy --project-ref hpyjjdsvccxwgefklizj --no-verify-jwt` (Supabase 담당)
+
+> **아직 임시인 점:** 실시간으로 읽는 게 아니라서 Supabase 를 고친 뒤 위 순서를 사람이 해야 반영된다. 웹·AI 가 Supabase 에서 직접 읽는 구조는 발표(12/11) 뒤 개선 과제로 둔다 (과목 데이터는 학기에 한 번 바뀌는 정도라 빌드할 때 받는 것으로 충분하다).
+
+**백엔드 깃의 ① Supabase 사본**(`backend/db/supabase_*.json`)은 같은 형식의 파일이다. 웹은 이 사본을 직접 가져가지 않고 Supabase 에서 직접 받는다. 백엔드 쪽 기록·백업용이다.
 
 ## 5. 규칙
 
@@ -129,7 +135,7 @@
 
 ## 6. 자주 묻는 질문
 
-- **과목 데이터는 어떤 파일을 쓰면 되나요?** `db/supabase_courses.json` 과 `db/supabase_course_prerequisites.json`.
+- **과목 데이터는 어디서 가져오나요?** Supabase 에서 받는다 (웹은 `npm run pull:data`). 깃에서 보려면 `db/supabase_courses.json` 과 `db/supabase_course_prerequisites.json`.
 - **개설여부는 어떤 칸인가요?** `offered_status` (2026-2 기준, 근거는 `offered_source`). `homepage_offered` 는 홈페이지 원본 값이라 추천에 쓰지 않는다.
 - **졸업요건 표가 두 개인 이유는요?** `graduation_requirements` 는 학과 지침을 그대로 옮긴 상세 규칙(인턴십 조건, 지정 과목 등)이고, `graduation_summary` 는 웹이 쓰는 형식으로 줄인 요약이다.
 - **비교과 실제 공고는 어디 있나요?** `db/activities_undergrad.csv/.json` (깃에만 있음). 추천에 실제 공고를 쓸지, 활동 종류만 쓸지는 팀 결정 대기.
@@ -137,8 +143,9 @@
 
 ## 7. 아직 남은 것
 
-- [ ] 웹 빌드 입력을 `supabase_courses.json` 으로 바꾸기 (웹팀)
-- [ ] 웹·AI 가 `graduation_summary` 를 읽게 바꾸고 학번 선택지 넓히기 (웹팀·AI팀, 두 파일 모두)
+- [x] 웹·AI 가 과목·선수과목·개설여부·졸업요건을 Supabase 에서 받아 빌드 (12/2, 사이트·AI 함수 반영)
+- [ ] 같은 변경을 팀 저장소 `jiwon/integration` 에도 반영 (사이트 저장소와 맞추기)
+- [ ] 23학번 이전도 서비스할지 결정 → 하면 학번 선택지와 `SERVICE_FROM_YEAR` 바꾸기 (팀·웹팀)
 - [ ] 24학번 전후로 코어·심화 양이 반대인 것 학과 확인 (팀)
 - [ ] 비교과 방향 결정 (활동 종류 / 실제 공고 / 둘 다) → 정해지면 Supabase 표 만들기 (백엔드)
 - [ ] Supabase 사본 다시 만들기 (웹 전용 칸 5개 포함) (백엔드)
