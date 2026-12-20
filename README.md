@@ -164,6 +164,6 @@ npm run dev
     <td align="center"><a href="https://github.com/iamasuperrat"><img src="https://github.com/iamasuperrat.png?size=160" width="80" alt=""><br>iamasuperrat</a><br>최수진<br><sub>비교과 카탈로그, 서버</sub></td>
     <td align="center"><a href="https://github.com/badim1235"><img src="https://github.com/badim1235.png?size=160" width="80" alt=""><br>badim1235</a><br>김지원<br><sub>교과 추천 프롬프트</sub></td>
     <td align="center"><a href="https://github.com/kunghun-jeong"><img src="https://github.com/kunghun-jeong.png?size=160" width="80" alt=""><br>kunghun-jeong</a><br>정경훈<br><sub>비교과 AI 평가</sub></td>
-    <td align="center"><a href="https://github.com/terabrain316"><img src="https://github.com/terabrain316.png?size=160" width="80" alt=""><br>terabrain316</a><br>규성<br><sub>DB, 교과 데이터</sub></td>
+    <td align="center"><a href="https://github.com/terabrain316"><img src="https://github.com/terabrain316.png?size=160" width="80" alt=""><br>terabrain316</a><br>김규성<br><sub>DB, 교과 데이터</sub></td>
   </tr>
 </table>
