@@ -88,8 +88,8 @@ AI는 정해진 후보 안에서 고르고 설명한다. 학사 규칙은 코드
 Node.js 20.6 이상이 필요하다.
 
 ```bash
-git clone https://github.com/eunsucho/senior-advice.git
-cd senior-advice
+git clone https://github.com/skkuse/2026fall_41class_team1.git
+cd 2026fall_41class_team1
 npm install
 npm run dev
 ```
@@ -115,7 +115,7 @@ npm run dev
 ## 폴더 구조
 
 ```text
-senior-advice/
+2026fall_41class_team1/
 ├─ src/
 │  ├─ screens/       화면
 │  ├─ components/    공통 UI
@@ -138,6 +138,8 @@ senior-advice/
 | --- | --- |
 | [프론트엔드 구조](src/README.md) | 파일별 역할과 설계 근거 |
 | [데이터베이스](supabase/README.md) | 테이블, 권한, 마이그레이션 |
+| [DB 스키마 관리](docs/database.md) | 현재 테이블 구성과 스키마 갱신 절차 |
+| [서버 공통 모듈](supabase/functions/_shared/README.md) | Edge Function 공통 코드 구조와 설계 근거 |
 | [데이터 생성](scripts/README.md) | 생성 스크립트와 [데이터 출처](scripts/data/README.md) |
 | [강의계획서 DB](docs/강의계획서_DB.md) | 강의계획서 구조와 검색 |
 | [이수 선호 API](docs/taken-preference-api.md) | 이수 과목 선호 입력 규격 |
@@ -158,10 +160,10 @@ senior-advice/
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/eunsucho"><img src="https://github.com/eunsucho.png?size=160" width="80" alt=""><br>eunsucho</a></td>
-    <td align="center"><a href="https://github.com/iamasuperrat"><img src="https://github.com/iamasuperrat.png?size=160" width="80" alt=""><br>iamasuperrat</a></td>
-    <td align="center"><a href="https://github.com/badim1235"><img src="https://github.com/badim1235.png?size=160" width="80" alt=""><br>badim1235</a></td>
-    <td align="center"><a href="https://github.com/kunghun-jeong"><img src="https://github.com/kunghun-jeong.png?size=160" width="80" alt=""><br>kunghun-jeong</a></td>
-    <td align="center"><a href="https://github.com/terabrain316"><img src="https://github.com/terabrain316.png?size=160" width="80" alt=""><br>terabrain316</a></td>
+    <td align="center"><a href="https://github.com/eunsucho"><img src="https://github.com/eunsucho.png?size=160" width="80" alt=""><br>eunsucho</a><br>조은수<br><sub>SW-MBTI 설계</sub></td>
+    <td align="center"><a href="https://github.com/iamasuperrat"><img src="https://github.com/iamasuperrat.png?size=160" width="80" alt=""><br>iamasuperrat</a><br>최수진<br><sub>비교과 카탈로그, 서버</sub></td>
+    <td align="center"><a href="https://github.com/badim1235"><img src="https://github.com/badim1235.png?size=160" width="80" alt=""><br>badim1235</a><br>김지원<br><sub>교과 추천 프롬프트</sub></td>
+    <td align="center"><a href="https://github.com/kunghun-jeong"><img src="https://github.com/kunghun-jeong.png?size=160" width="80" alt=""><br>kunghun-jeong</a><br>정경훈<br><sub>비교과 AI 평가</sub></td>
+    <td align="center"><a href="https://github.com/terabrain316"><img src="https://github.com/terabrain316.png?size=160" width="80" alt=""><br>terabrain316</a><br>규성<br><sub>DB, 교과 데이터</sub></td>
   </tr>
 </table>
