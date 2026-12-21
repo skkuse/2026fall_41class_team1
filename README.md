@@ -1,8 +1,8 @@
-<a href="https://eunsucho.github.io/senior-advice/"><img src="docs/images/cover.webp" alt="KingoZeta, 두 선배와 함께 짜는 학기 계획" width="100%"></a>
+<a href="https://skkuse.github.io/2026fall_41class_team1/"><img src="docs/images/cover.webp" alt="KingoZeta, 두 선배와 함께 짜는 학기 계획" width="100%"></a>
 
 # KingoZeta
 
-[서비스 열기](https://eunsucho.github.io/senior-advice/)
+[서비스 열기](https://skkuse.github.io/2026fall_41class_team1/)
 
 과목 정보, 졸업요건, 비교과 공고는 여러 곳에 흩어져 있다. 무엇을 언제 왜 들을지는 학생이 혼자 맞춰 봐야 한다.
 

@@ -21,7 +21,7 @@ npx --yes supabase@3.5.0 functions deploy ai-select ai-plan ai-explain senior-ch
 같은 소스 커밋에서 `.env.production.local`에 팀 프로젝트의 `VITE_SUPABASE_URL`, 공개용 `VITE_SUPABASE_ANON_KEY`를 설정합니다. 공개 publishable key도 이 변수에 사용할 수 있습니다. 서비스 역할 키나 비밀 키를 넣으면 안 됩니다. 이 파일은 Git에서 제외됩니다.
 
 ```powershell
-$env:VITE_BASE='/senior-advice/'
+$env:VITE_BASE='/2026fall_41class_team1/'
 npm run build
 npx --yes gh-pages@6.3.0 -d dist --nojekyll
 ```
@@ -29,7 +29,7 @@ npx --yes gh-pages@6.3.0 -d dist --nojekyll
 macOS, Linux, Git Bash에서는 아래처럼 실행합니다. Windows Git Bash에서는 앞에 `MSYS_NO_PATHCONV=1`을 붙입니다.
 
 ```bash
-VITE_BASE=/senior-advice/ npm run build
+VITE_BASE=/2026fall_41class_team1/ npm run build
 npx --yes gh-pages@6.3.0 -d dist --nojekyll
 ```
 
